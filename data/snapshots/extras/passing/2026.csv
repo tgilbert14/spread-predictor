@@ -2567,17 +2567,155 @@
 401871081,2026,12,"Sam Houston","5384797","Brett Holloway",2,4,-1
 401871101,2026,12,"South Alabama","4869553","Bishop Davenport",20,28,267
 401871101,2026,12,"Southern Miss","5079628","John White",21,35,294
+401856756,2026,13,"Texas","4870906","Arch Manning",18,34,143
+401856756,2026,13,"Texas A&M","5295969","Brady Hart",22,35,201
+401856757,2026,13,"Alabama","5141629","Keelon Russell",19,31,216
+401856757,2026,13,"Auburn","4880272","Byrum Brown",8,11,134
+401856758,2026,13,"Arkansas","5079516","KJ Jackson",18,35,203
+401856758,2026,13,"LSU","5078810","Sam Leavitt",23,34,231
+401856758,2026,13,"LSU","5141563","Husan Longstreet",1,3,17
+401856759,2026,13,"Florida","5132812","Aaron Philo",9,12,127
+401856759,2026,13,"Florida","5295814","Tramell Jones Jr.",2,4,9
+401856759,2026,13,"Florida State","4838679","Ashton Daniels",18,32,183
+401856759,2026,13,"Florida State","5141661","Kevin Sperry",2,2,9
+401856760,2026,13,"Georgia","4685578","Gunner Stockton",20,26,233
+401856760,2026,13,"Georgia","5079679","Ryan Puglisi",10,11,94
+401856760,2026,13,"Georgia Tech","5146575","Graham Knowles",3,12,23
+401856761,2026,13,"Kentucky","4918099","Kenny Minchey",10,15,124
+401856761,2026,13,"Louisville","5078278","Lincoln Kienholz",23,36,150
 401856762,2026,13,"Mississippi State","5294646","Parker Puckett",22,27,201
 401856762,2026,13,"Ole Miss","4911529","Trinidad Chambliss",23,36,237
+401856763,2026,13,"Missouri","5141684","Austin Simmons",19,27,385
+401856763,2026,13,"Oklahoma","4915980","John Mateer",24,30,258
+401856764,2026,13,"Clemson","5081434","Trent Pearman",17,27,197
+401856764,2026,13,"South Carolina","4875127","Lanorris Sellers",17,29,124
+401856765,2026,13,"Tennessee","5141571","George MacIntyre",19,29,165
+401856765,2026,13,"Vanderbilt","5158948","Jared Curtis",17,36,171
+401856873,2026,13,"Arizona","4801717","Noah Fifita",13,18,232
+401856873,2026,13,"Arizona State","5209295","Jake Fette",30,53,369
+401856873,2026,13,"Arizona State","5219054","Nick McLarty",0,1,0
+401856874,2026,13,"Baylor","5079555","D.J. Lagway",20,39,266
+401856874,2026,13,"Houston","5159035","Keisean Henderson",20,30,265
+401856875,2026,13,"Colorado","5079771","Isaac Wilson",11,16,116
+401856875,2026,13,"Colorado","5214655","Kaneal Sweetwyne",4,6,35
+401856875,2026,13,"UCF","4911929","Alonza Barnett",11,18,114
+401856875,2026,13,"UCF","5209923","Rocco Marriott",3,6,33
+401856875,2026,13,"UCF","5085337","Keyone Jenkins",3,4,56
+401856876,2026,13,"BYU","5141367","Bear Bachmeier",21,28,332
+401856876,2026,13,"Cincinnati","4685345","JC French",11,23,100
+401856877,2026,13,"Kansas","5079604","Isaiah Marshall",15,24,196
+401856877,2026,13,"Kansas","5216559","Tate Nagy",0,1,0
+401856877,2026,13,"Oklahoma State","5219834","Drew Mestemaker",23,44,393
+401856878,2026,13,"Iowa State","5080403","Jaylen Raynor",10,17,229
+401856878,2026,13,"Kansas State","5124584","Blake Barnett",14,18,198
+401856878,2026,13,"Kansas State","5078916","Joe Jackson",2,2,8
 401856879,2026,13,"TCU","5141643","Adam Schobel",24,37,218
 401856879,2026,13,"Texas Tech","4773919","Thomas Castellanos",20,25,374
 401856879,2026,13,"Texas Tech","5126468","Will Hammond",1,1,4
 401856879,2026,13,"Texas Tech","5086393","J'Koby Williams",1,1,-6
+401856880,2026,13,"Utah","5105849","Devon Dampier",17,21,393
+401856880,2026,13,"Utah","5294263","Byrd Ficklin",3,9,27
+401856880,2026,13,"Utah","4804885","Brandon Rose",0,1,0
+401856880,2026,13,"West Virginia","5164314","Scotty Fox Jr.",15,27,253
+401856880,2026,13,"West Virginia","5161828","Jyron Hughley",0,1,0
+401858311,2026,13,"Boston College","5307005","Mason McKenzie",7,19,67
+401858311,2026,13,"Boston College","5276589","Femi Babalola",2,2,-7
+401858311,2026,13,"Miami","5121169","Darian Mensah",29,40,431
+401858312,2026,13,"Duke","5185699","Dan Mahan",12,18,109
+401858312,2026,13,"Duke","4694149","Walker Eget",6,11,50
+401858312,2026,13,"Wake Forest","4920227","Giovanni Lopez",13,22,216
+401858313,2026,13,"NC State","5079301","CJ Bailey",22,37,166
+401858313,2026,13,"NC State","5148611","Will Wilson",1,2,22
+401858313,2026,13,"North Carolina","5199937","Travis Burgess",22,32,373
+401858313,2026,13,"North Carolina","4592532","Billy Edwards",0,1,0
+401858314,2026,13,"Notre Dame","5079369","C.J. Carr",15,23,269
+401858314,2026,13,"Notre Dame","5159115","Noah Grubbs",2,3,24
+401858314,2026,13,"Syracuse","4870928","Malachi Nelson",12,23,211
+401858315,2026,13,"California","5164313","Jaron-Keawe Sagapolutele",31,42,347
+401858315,2026,13,"California","5296106","Dominic Ingrassia",4,4,46
+401858315,2026,13,"California","5054036","Jackson Brousseau",0,2,0
+401858315,2026,13,"Pittsburgh","5207640","Corey Dailey",15,27,180
+401858316,2026,13,"SMU","5084084","Kevin Jennings",26,39,325
+401858316,2026,13,"Stanford","4878681","Davis Warren",31,46,389
+401858317,2026,13,"Virginia","4685696","Beau Pribula",11,22,111
+401858317,2026,13,"Virginia Tech","5144078","Ethan Grunkemeyer",24,43,221
+401858317,2026,13,"Virginia Tech","5141366","Bryce Baker",3,3,29
+401858317,2026,13,"Virginia Tech","5138451","Luke Reynolds",1,1,10
 401858536,2026,13,"Iowa","5089314","Hank Brown",13,18,173
 401858536,2026,13,"Nebraska","5044387","Anthony Colandrea",19,29,153
+401858537,2026,13,"Illinois","5369892","Dane Eisenmenger",10,13,140
+401858537,2026,13,"Illinois","5196352","Carson Boyd",7,11,35
+401858537,2026,13,"Northwestern","4685459","Nicco Marchiol",14,20,133
+401858538,2026,13,"Indiana","4685401","Josh Hoover",17,22,284
+401858538,2026,13,"Purdue","5104738","Ryan Browne",17,24,116
+401858538,2026,13,"Purdue","5149006","Evans Chuba",5,7,60
+401858539,2026,13,"Maryland","5141695","Malik Washington",22,30,265
+401858539,2026,13,"Penn State","4801299","Rocco Becht",22,35,239
+401858540,2026,13,"Michigan","5141741","Bryce Underwood",9,17,86
+401858540,2026,13,"Ohio State","5214646","Luke Fahey",18,36,253
+401858541,2026,13,"Oregon","5079572","Dylan Raiola",21,35,214
+401858541,2026,13,"Oregon","4922988","Jamari Johnson",1,1,10
+401858541,2026,13,"Washington","5079653","Demond Williams Jr.",28,39,270
+401858541,2026,13,"Washington","5166797","Dezmen Roebuck",1,1,26
+401858542,2026,13,"Michigan State","5266583","Kayd Coffman",24,34,249
+401858542,2026,13,"Rutgers","5079717","AJ Surace",11,24,182
+401858543,2026,13,"UCLA","5092275","Ty Dieffenbach",18,35,196
+401858543,2026,13,"USC","4685454","Jayden Maiava",16,22,179
+401858543,2026,13,"USC","5161854","Jonas Williams",0,1,0
+401858544,2026,13,"Minnesota","5144959","Drake Lindsey",14,28,104
+401858544,2026,13,"Wisconsin","5125715","Colton Joseph",12,18,217
+401860926,2026,13,"Boise State","4870513","Maddux Madsen",20,27,301
+401860926,2026,13,"Boise State","5239556","Cash Herrera",1,1,39
+401860926,2026,13,"Colorado State","5079443","Hauss Hejny",23,38,259
+401860926,2026,13,"Colorado State","5077803","Jackson Harper",0,1,0
+401860926,2026,13,"Colorado State","5193168","Terrence Smith Jr.",0,1,0
+401860927,2026,13,"Fresno State","5010409","Jayden Mandal",16,30,187
+401860927,2026,13,"Fresno State","5146667","Khristian Martin",5,14,58
+401860927,2026,13,"Oregon State","4685497","Maalik Murphy",20,26,258
+401860928,2026,13,"Texas State","5148803","Brad Jackson",27,45,394
+401860928,2026,13,"Utah State","4923285","McCae Hillstead",18,31,326
+401860928,2026,13,"Utah State","5151339","Anthony Garcia",0,1,0
+401860929,2026,13,"San Diego State","5141664","Stone Saunders",7,25,113
+401860929,2026,13,"Washington State","5155864","Julian Dugger",5,6,36
+401860929,2026,13,"Washington State","5263246","Owen Eshelman",0,1,0
+401861969,2026,13,"UConn","5079619","Kalieb Osborne",13,21,194
+401861969,2026,13,"Wyoming","5296625","Landon Sims",23,34,164
+401862837,2026,13,"East Carolina","4433829","Mitch Griffis",14,29,169
+401862837,2026,13,"East Carolina","5075800","Emory Williams",8,13,76
+401862837,2026,13,"East Carolina","5291709","Trey Burke",3,6,37
+401862837,2026,13,"Florida Atlantic","4869991","Caden Veltkamp",20,30,253
+401862838,2026,13,"Memphis","5165807","Marcus Stokes",13,19,260
+401862838,2026,13,"Temple","5077787","Jaxon Smolik",20,34,200
+401862839,2026,13,"South Florida","5079542","Luke Kromenhoek",23,35,216
+401862839,2026,13,"South Florida","5146576","Joshua Porter",0,1,0
+401862839,2026,13,"South Florida","4870941","Cameron Seldon",1,1,-1
+401862839,2026,13,"Tulane","5291713","Trace Johnson",21,36,236
 401862840,2026,13,"Tulsa","5224011","Baylor Hayes",17,26,217
 401862840,2026,13,"UTSA","4775136","Owen McCown",22,32,353
 401862840,2026,13,"UTSA","5323455","Jarvse Dickerson",1,1,11
+401862841,2026,13,"Army","5150297","Cale Hellums",1,5,9
+401862841,2026,13,"Rice","5145788","Gael Ochoa",5,9,86
+401862841,2026,13,"Rice","5265447","Patrick Crayton Jr.",2,6,24
+401862841,2026,13,"Rice","5265445","Jordan Clark",0,1,0
+401862842,2026,13,"Charlotte","4801306","Conner Harrell",21,27,335
+401862842,2026,13,"Navy","5220473","Jackson Gutierrez",7,11,90
+401862843,2026,13,"North Texas","5159360","James Tyre",9,10,122
+401862843,2026,13,"UAB","5057381","Ryder Burton",11,24,132
+401864546,2026,13,"Air Force","5306440","Evan Medders",11,22,193
+401864546,2026,13,"Air Force","5223108","Josh Johnson",0,4,0
+401864546,2026,13,"Air Force","5449066","Howard Fisher IV",2,2,43
+401864546,2026,13,"New Mexico","5122887","Luke Moga",19,26,248
+401864546,2026,13,"New Mexico","5326947","Bailen George",0,1,0
+401864547,2026,13,"Hawai'i","5211117","Bjorn Jurgensen",34,50,288
+401864547,2026,13,"Sacramento State","5401458","Brian Salazar",9,20,122
+401864547,2026,13,"Sacramento State","5225866","Luke Slater",1,1,29
+401864548,2026,13,"Nevada","4819250","AJ Bianco",16,24,162
+401864548,2026,13,"Nevada","5265060","Reeve Slone",1,1,3
+401864548,2026,13,"UNLV","4870607","Jackson Arnold",15,22,234
+401864549,2026,13,"North Dakota State","5297927","Preston Brown",12,23,226
+401864549,2026,13,"San José State","5295238","Luke Weaver",26,50,306
+401864550,2026,13,"Northern Illinois","4881032","Taron Dickens",20,34,212
+401864550,2026,13,"UTEP","5232049","Raymond Moore III",15,34,194
 401866470,2026,13,"Eastern Michigan","5094040","Brogan McCaughey",12,27,95
 401866470,2026,13,"Kent State","5388310","Ethan Thanthanavong",16,27,234
 401866471,2026,13,"Miami (OH)","5280838","Drew Bellisari",13,26,214
@@ -2588,3 +2726,47 @@
 401866473,2026,13,"Ohio","5244755","Levi Davis",17,28,288
 401866473,2026,13,"Ohio","5228762","Nick Poulos",4,8,40
 401866473,2026,13,"Toledo","5082330","John Alan Richter",18,31,211
+401866474,2026,13,"Ball State","5075392","Keldric Luster",14,25,107
+401866474,2026,13,"Central Michigan","5149056","Jadyn Glasser",13,21,148
+401869930,2026,13,"App State","4870999","Malachi Singleton",22,28,240
+401869930,2026,13,"App State","5146664","Henry Hasselbeck",1,1,11
+401869930,2026,13,"App State","5092352","Chris Lofton",0,1,0
+401869930,2026,13,"South Alabama","4869553","Bishop Davenport",15,25,211
+401869939,2026,13,"Arkansas State","4713649","Drew Dickey",10,13,179
+401869939,2026,13,"Arkansas State","5123665","Trey Owens",6,8,36
+401869939,2026,13,"Troy","4431633","Will Crowder",14,25,133
+401869947,2026,13,"Coastal Carolina","5211952","Osiris Lopez",9,27,124
+401869947,2026,13,"James Madison","5172036","JC Evans",17,21,199
+401869947,2026,13,"James Madison","5153978","Camden Coleman",6,7,68
+401869954,2026,13,"Georgia Southern","4685740","Max Johnson",18,25,176
+401869954,2026,13,"Georgia Southern","5212641","Weston Bryan",4,4,26
+401869954,2026,13,"Georgia Southern","5079736","Alex Taylor",1,1,26
+401869954,2026,13,"Louisiana Tech","5150998","Blake Baker",10,13,123
+401869954,2026,13,"Louisiana Tech","5296376","Trey Kukuk",4,8,78
+401869954,2026,13,"Louisiana Tech","5224217","Marcus Calwise Jr.",1,1,14
+401869959,2026,13,"Georgia State","5083490","Ayden Pereira",24,38,330
+401869959,2026,13,"Georgia State","5193926","Cameran Brown",0,2,0
+401869959,2026,13,"Louisiana","4871091","D'Wayne' Winfield",11,16,111
+401870804,2026,13,"Kennesaw State","5382898","Landon Varnes",22,34,311
+401870804,2026,13,"Western Kentucky","4920158","Brock Glenn",25,34,265
+401870804,2026,13,"Western Kentucky","5196864","Rodney Tisdale Jr.",2,2,3
+401870804,2026,13,"Western Kentucky","5155579","Cameron Flowers",1,1,4
+401871062,2026,13,"Delaware","5153846","Nick Minicucci",30,46,282
+401871062,2026,13,"Jacksonville State","5122157","Caden Creel",18,28,243
+401871062,2026,13,"Jacksonville State","5069231","Deondre Johnson",0,1,0
+401871063,2026,13,"Liberty","5138131","Deshawn Purdie",21,25,361
+401871063,2026,13,"Missouri State","4685252","Henry Belin IV",22,38,262
+401871082,2026,13,"Florida International","4870883","J.J. Kohl",19,30,238
+401871082,2026,13,"Florida International","5158421","Zachary Waters",1,2,-4
+401871082,2026,13,"Sam Houston","5384798","Shaan Patel",6,13,68
+401871082,2026,13,"Sam Houston","5384797","Brett Holloway",6,10,106
+401871082,2026,13,"Sam Houston","5212648","Mason Holtzclaw",3,7,10
+401871083,2026,13,"Middle Tennessee","5194626","Roman Gagliano",16,18,305
+401871083,2026,13,"New Mexico State","5224084","Trey Hedden",17,29,197
+401871083,2026,13,"New Mexico State","5384718","Kalani McLeod",10,17,163
+401871102,2026,13,"Marshall","4432691","Carlos Del Rio-Wilson",11,17,83
+401871102,2026,13,"Marshall","4685697","Zion Turner",4,5,61
+401871102,2026,13,"UL Monroe","5207934","Austin Carlisle",18,25,180
+401871103,2026,13,"Old Dominion","5091836","Jaxon Potter",36,53,287
+401871103,2026,13,"Old Dominion","5193346","Quinn Henicle",6,9,69
+401871103,2026,13,"Southern Miss","5079628","John White",21,33,289
