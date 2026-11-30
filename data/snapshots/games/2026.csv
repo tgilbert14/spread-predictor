@@ -890,13 +890,14 @@
 401860928,2026,13,"regular","2026-11-29T02:30:00.000Z",TRUE,FALSE,328,"Utah State","fbs",37,1358,326,"Texas State","fbs",31,1693
 401860927,2026,13,"regular","2026-11-29T03:00:00.000Z",TRUE,FALSE,278,"Fresno State","fbs",10,1610,204,"Oregon State","fbs",38,1526
 401864547,2026,13,"regular","2026-11-29T04:00:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",16,1388,16,"Sacramento State","fbs",13,1036
-401869535,2026,14,"regular","2026-12-05T00:00:00.000Z",FALSE,FALSE,2335,"Liberty","fbs",,1852,55,"Jacksonville State","fbs",,1504
-401869546,2026,14,"regular","2026-12-05T00:00:00.000Z",FALSE,FALSE,290,"Georgia Southern","fbs",,,2348,"Louisiana Tech","fbs",,
-401869533,2026,14,"regular","2026-12-05T01:00:00.000Z",FALSE,TRUE,254,"Utah","fbs",,1961,2641,"Texas Tech","fbs",,
-401869542,2026,14,"regular","2026-12-05T01:00:00.000Z",FALSE,FALSE,68,"Boise State","fbs",,1712,21,"San Diego State","fbs",,1340
-401858318,2026,14,"regular","2026-12-05T17:00:00.000Z",FALSE,TRUE,2390,"Miami","fbs",,2027,154,"Wake Forest","fbs",,2024
-401869536,2026,14,"regular","2026-12-05T17:00:00.000Z",FALSE,TRUE,2084,"Buffalo","fbs",,,2649,"Toledo","fbs",,
-401869545,2026,14,"regular","2026-12-05T21:00:00.000Z",FALSE,TRUE,61,"Georgia","fbs",,,251,"Texas","fbs",,
-401869532,2026,14,"regular","2026-12-06T01:00:00.000Z",FALSE,FALSE,2636,"UTSA","fbs",,,249,"North Texas","fbs",,
-401869534,2026,14,"regular","2026-12-06T01:00:00.000Z",FALSE,TRUE,26,"UCLA","fbs",,,84,"Indiana","fbs",,
-401862844,2026,15,"regular","2026-12-12T20:00:00.000Z",FALSE,TRUE,349,"Army","fbs",,1519,2426,"Navy","fbs",,1493
+401869535,2026,14,"regular","2026-12-04T23:00:00.000Z",FALSE,FALSE,2335,"Liberty","fbs",,1819,55,"Jacksonville State","fbs",,1497
+401869546,2026,14,"regular","2026-12-05T00:00:00.000Z",FALSE,FALSE,290,"Georgia Southern","fbs",,1723,2348,"Louisiana Tech","fbs",,1549
+401869533,2026,14,"regular","2026-12-05T01:00:00.000Z",FALSE,TRUE,254,"Utah","fbs",,1936,2641,"Texas Tech","fbs",,1890
+401869542,2026,14,"regular","2026-12-05T01:00:00.000Z",FALSE,FALSE,68,"Boise State","fbs",,1676,21,"San Diego State","fbs",,1342
+401874049,2026,14,"regular","2026-12-05T02:00:00.000Z",FALSE,FALSE,167,"New Mexico","fbs",,,2449,"North Dakota State","fbs",,
+401858318,2026,14,"regular","2026-12-05T17:00:00.000Z",FALSE,TRUE,2390,"Miami","fbs",,1999,154,"Wake Forest","fbs",,2016
+401869536,2026,14,"regular","2026-12-05T17:00:00.000Z",FALSE,TRUE,2084,"Buffalo","fbs",,1399,2649,"Toledo","fbs",,1552
+401869545,2026,14,"regular","2026-12-05T21:00:00.000Z",FALSE,TRUE,61,"Georgia","fbs",,2266,251,"Texas","fbs",,2017
+401869532,2026,14,"regular","2026-12-06T01:00:00.000Z",FALSE,FALSE,2636,"UTSA","fbs",,1531,249,"North Texas","fbs",,1615
+401869534,2026,14,"regular","2026-12-06T01:00:00.000Z",FALSE,TRUE,26,"UCLA","fbs",,1657,84,"Indiana","fbs",,2052
+401862844,2026,15,"regular","2026-12-12T20:00:00.000Z",FALSE,TRUE,349,"Army","fbs",,1497,2426,"Navy","fbs",,1485
