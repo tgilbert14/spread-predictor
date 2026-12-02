@@ -1,8 +1,8 @@
-_Generated file: written by scripts/audit.R on 2026-12-01 from cfb.sqlite (1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats). Do not edit by hand; rerun the script._
+_Generated file: written by scripts/audit.R on 2026-12-02 from cfb.sqlite (1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats). Do not edit by hand; rerun the script._
 
 # Data audit
 
-Checked on 2026-12-01. Rows checked: 1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats.
+Checked on 2026-12-02. Rows checked: 1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats.
 
 No check that could corrupt the model found anything.
 6 other check(s) flagged rows worth a look.
