@@ -1,8 +1,8 @@
-_Generated file: written by scripts/audit.R on 2026-12-02 from cfb.sqlite (1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats). Do not edit by hand; rerun the script._
+_Generated file: written by scripts/audit.R on 2026-12-03 from cfb.sqlite (1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats). Do not edit by hand; rerun the script._
 
 # Data audit
 
-Checked on 2026-12-02. Rows checked: 1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats.
+Checked on 2026-12-03. Rows checked: 1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats.
 
 No check that could corrupt the model found anything.
 6 other check(s) flagged rows worth a look.
@@ -34,8 +34,8 @@ Severity: **error** would corrupt the model, **warning** is worth a look, **info
 | lines_null_spread | Line rows with no spread (skipped by the pipeline). | info | For information |  |
 | lines_absurd_spread | Spreads bigger than 70 points either way. | error | Pass | 0 |
 | lines_providers_per_game | How many sportsbooks quote each game, per season. | info | For information |  |
-| lines_provider_disagreement | Games where sportsbooks disagree by more than 7 points. | warning | Worth a look | 25 |
-| lines_flipped_sign | A provider's spread that matches the other books' line for the other team (home and away swapped). | warning | Worth a look | 21 |
+| lines_provider_disagreement | Games where sportsbooks disagree by more than 7 points. | warning | Worth a look | 26 |
+| lines_flipped_sign | A provider's spread that matches the other books' line for the other team (home and away swapped). | warning | Worth a look | 23 |
 | lines_missing_for_fbs_games | Completed FBS-vs-FBS games with no usable line, per season. | warning | Pass | 0 |
 | lines_sign | Seasons where minus the closing spread does not track the home margin (correlation under 0.5). | error | Pass | 0 |
 | lines_worst_misses | Games where the closing line missed the final margin by more than 45 points. | info | For information |  |
@@ -203,11 +203,12 @@ Showing the first 25 of 40 rows.
 ### lines_provider_disagreement (warning)
 
 Games where sportsbooks disagree by more than 7 points.
-25 row(s).
+Showing the first 25 of 26 rows.
 
 | game_id | season | season_type | week | neutral_site | home_team | away_team | n_providers | lowest_spread | highest_spread | gap |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 401237105 | 2020 | regular | 6 | 0 | LSU | Missouri | 5 | -20.5 | 14 | 34.5 |
+| 401869534 | 2026 | regular | 14 | 1 | Indiana | UCLA | 2 | -14 | 14 | 28 |
 | 401677085 | 2024 | postseason | 1 | 0 | UTSA | Coastal Carolina | 3 | -12.5 | 13.5 | 26 |
 | 401331447 | 2021 | regular | 14 | 1 | Iowa | Michigan | 4 | -12 | 12 | 24 |
 | 401249003 | 2020 | regular | 9 | 0 | New Mexico | San José State | 6 | -13.5 | 9.5 | 23 |
@@ -231,12 +232,11 @@ Games where sportsbooks disagree by more than 7 points.
 | 401551749 | 2023 | postseason | 1 | 1 | Oklahoma State | Texas A&M | 3 | -4.5 | 4.5 | 9 |
 | 401331239 | 2021 | postseason | 1 | 1 | Ohio State | Utah | 4 | -4.5 | 4 | 8.5 |
 | 401643701 | 2024 | regular | 1 | 0 | Troy | Nevada | 3 | -15.5 | -7.5 | 8 |
-| 401778316 | 2025 | postseason | 1 | 1 | East Carolina | Pittsburgh | 2 | 6 | 13.5 | 7.5 |
 
 ### lines_flipped_sign (warning)
 
 A provider's spread that matches the other books' line for the other team (home and away swapped).
-21 row(s).
+23 row(s).
 
 | game_id | season | season_type | week | neutral_site | home_team | away_team | home_points | away_points | provider | spread | others_median | closing_line |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -261,6 +261,8 @@ A provider's spread that matches the other books' line for the other team (home 
 | 401677085 | 2024 | postseason | 1 | 0 | UTSA | Coastal Carolina | 44 | 15 | ESPN Bet | 13.5 | -12.5 | -12.5 |
 | 401677093 | 2024 | postseason | 1 | 1 | USC | Texas A&M | 35 | 31 | ESPN Bet | -3.5 | 3.5 | 3.5 |
 | 401777325 | 2025 | regular | 15 | 0 | Jacksonville State | Kennesaw State | 15 | 19 | ESPN Bet | -1.5 | 3 | 3 |
+| 401869534 | 2026 | regular | 14 | 1 | Indiana | UCLA |  |  | Bovada | 14 | -14 | 0 |
+| 401869534 | 2026 | regular | 14 | 1 | Indiana | UCLA |  |  | DraftKings | -14 | 14 | 0 |
 
 ### lines_worst_misses (info)
 
