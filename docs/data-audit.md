@@ -1,11 +1,11 @@
-_Generated file: written by scripts/audit.R on 2026-12-06 from cfb.sqlite (1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats). Do not edit by hand; rerun the script._
+_Generated file: written by scripts/audit.R on 2026-12-07 from cfb.sqlite (1,320 teams, 8,705 games, 28,077 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,298 game_stats). Do not edit by hand; rerun the script._
 
 # Data audit
 
-Checked on 2026-12-06. Rows checked: 1,320 teams, 8,665 games, 28,068 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,278 game_stats.
+Checked on 2026-12-07. Rows checked: 1,320 teams, 8,705 games, 28,077 lines, 6,881 ratings, 1,318 talent, 1,307 returning_production, 17,298 game_stats.
 
 No check that could corrupt the model found anything.
-7 other check(s) flagged rows worth a look.
+6 other check(s) flagged rows worth a look.
 
 Severity: **error** would corrupt the model, **warning** is worth a look, **info** is a table to read.
 
@@ -23,7 +23,7 @@ Severity: **error** would corrupt the model, **warning** is worth a look, **info
 | games_fbs_team_not_in_teams | Teams marked FBS in a game but missing from that season's teams table. | error | Pass | 0 |
 | games_class_vs_teams | Teams in the FBS teams table but marked as another class in a game (left out of the fit). | warning | Pass | 0 |
 | games_unexpected_class | Class values other than fbs, fcs, ii or iii. | error | Pass | 0 |
-| games_missing_elo | Completed FBS-vs-FBS games missing a pregame Elo (they drop out of the Elo fit). | warning | Worth a look | 1 |
+| games_missing_elo | Completed FBS-vs-FBS games missing a pregame Elo (they drop out of the Elo fit). | warning | Pass | 0 |
 | games_elo_out_of_range | Pregame Elo below 500 or above 2600. | error | Pass | 0 |
 | games_team_twice_same_day | A team listed in two games on the same date. | error | Pass | 0 |
 | games_per_team_season | FBS teams with fewer than 8 or more than 16 completed games in a finished season. | warning | Worth a look | 43 |
@@ -62,15 +62,6 @@ Severity: **error** would corrupt the model, **warning** is worth a look, **info
 | game_stats_missing_for_fbs_games | Seasons where over 3% of completed FBS-vs-FBS games have no stats for the home team. | warning | Pass | 0 |
 
 ## Details
-
-### games_missing_elo (warning)
-
-Completed FBS-vs-FBS games missing a pregame Elo (they drop out of the Elo fit).
-1 row(s).
-
-| game_id | season | week | season_type | start_date | home_team | home_pregame_elo | away_team | away_pregame_elo |
-|---|---|---|---|---|---|---|---|---|
-| 401874049 | 2026 | 14 | regular | 2026-12-05T02:00:00.000Z | New Mexico |  | North Dakota State |  |
 
 ### games_per_team_season (warning)
 
@@ -118,7 +109,7 @@ Regular-season weeks outside 1 to 16, postseason games not in week 1, or an unkn
 ### games_neutral_by_season (info)
 
 Neutral-site games per season, so a sudden change stands out.
-20 row(s).
+21 row(s).
 
 | season | season_type | n_neutral | n_games |
 |---|---|---|---|
@@ -141,12 +132,13 @@ Neutral-site games per season, so a sudden change stands out.
 | 2024 | regular | 28 | 874 |
 | 2025 | postseason | 41 | 46 |
 | 2025 | regular | 23 | 888 |
+| 2026 | postseason | 35 | 40 |
 | 2026 | regular | 16 | 902 |
 
 ### lines_null_spread (info)
 
 Line rows with no spread (skipped by the pipeline).
-Showing the first 25 of 56 rows.
+Showing the first 25 of 57 rows.
 
 | game_id | provider | season | home_team | away_team |
 |---|---|---|---|---|

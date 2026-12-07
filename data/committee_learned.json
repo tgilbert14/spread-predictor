@@ -1,29 +1,29 @@
 {
   "season": 2026,
-  "written": "2026-12-06",
+  "written": "2026-12-07",
   "rankings_used": {
-    "resume": 5,
-    "update": 4
+    "resume": 6,
+    "update": 5
   },
   "learned": {
     "resume": {
-      "losses": -1.1887,
-      "record_strength": 2.30758,
-      "power": 0.21326,
-      "tier": 3.26102
+      "losses": -1.25453,
+      "record_strength": 2.25885,
+      "power": 0.20628,
+      "tier": 3.46999
     },
     "update": {
-      "losses": -1.22088,
-      "record_strength": 0.61288,
-      "power": 0.09116,
-      "tier": 2.58452,
-      "prev_points": 0.46904,
-      "was_ranked": 2.09065,
-      "new_losses": -1.69326,
-      "strength_gain": 3.20061,
-      "held_top": 1.98537,
-      "conf_champ": -0.13596,
-      "ranked_wins": 0.48739
+      "losses": -1.27314,
+      "record_strength": 0.65682,
+      "power": 0.08942,
+      "tier": 2.62032,
+      "prev_points": 0.47838,
+      "was_ranked": 1.9599,
+      "new_losses": -1.27229,
+      "strength_gain": 3.37564,
+      "held_top": 2.03689,
+      "conf_champ": -0.63069,
+      "ranked_wins": 0.48596
     }
   },
   "prior": {
