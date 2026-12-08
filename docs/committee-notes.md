@@ -1,4 +1,4 @@
-_Generated file: written by scripts/refresh.R on 2026-12-07. Do not edit by hand; it is rewritten on every refresh._
+_Generated file: written by scripts/refresh.R on 2026-12-08. Do not edit by hand; it is rewritten on every refresh._
 
 # What we have learned about the playoff committee
 
@@ -11,7 +11,7 @@ Season 2026. The weights below start from what earlier committees did and are pu
 - **Teams that do not lose move up about 1 place on average, mostly into gaps left by teams that lost.** The biggest climb without a loss: Oregon, from No. 23 to No. 16 in week 11.
 - **A No. 1 that wins has stayed No. 1.** Georgia won and kept the top spot in week 12. Miami lost as No. 1 and fell to No. 7.
 - **An unbeaten record does not settle it.** In week 15, unbeaten Utah is No. 2, behind 1 team with a loss, including Georgia.
-- **Looking strong is not enough without the record.** We rate Ohio State No. 4 on who would win. With 4 losses, the committee has it No. 20 in week 15.
+- **Looking strong is not enough without the record.** We rate Ohio State No. 3 on who would win. With 4 losses, the committee has it No. 20 in week 15.
 - **Head-to-head does not always decide it.** In week 15, No. 4 Wake Forest is ahead of No. 7 Miami, which beat it.
 - **Most ranked teams move 1 place or fewer from one ranking to the next.** Of the teams ranked in back-to-back rankings, 59 of 115 did. In week 15, Georgia, Utah and BYU kept the exact same spot.
 

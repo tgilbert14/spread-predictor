@@ -1,0 +1,2 @@
+"game_id","season","week","start_date","home_id","home_team","away_id","away_team","neutral_site","sp","fpi","srs","elo","power","blend","win_prob_home","sigma","market_spread_home","fit_date","frozen_at"
+401862844,2026,15,"2026-12-12T20:00:00.000Z",349,"Army",2426,"Navy",1,0.47,1.21,4.14,0.46,-1.36,0.99,0.5247,15.9049,2,"2026-11-11","2026-12-08T13:06:56Z"
