@@ -133,7 +133,7 @@
 401858440,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",35,1468,2199,"Eastern Michigan","fbs",7,1353
 401858444,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,41,"UConn","fbs",14,1484,120,"Maryland","fbs",38,1424
 401858446,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,264,"Washington","fbs",16,1762,328,"Utah State","fbs",14,1376
-401859184,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",52,2021,242,"Rice","fbs",0,1196
+401859184,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",52,2015,242,"Rice","fbs",0,1196
 401860884,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,326,"Texas State","fbs",26,1441,2636,"UTSA","fbs",31,1522
 401862708,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,5,"UAB","fbs",26,1411,2433,"UL Monroe","fbs",20,1071
 401866412,2026,2,"regular","2026-09-12T19:30:00.000Z",TRUE,FALSE,2006,"Akron","fbs",45,905,2523,"Robert Morris","fcs",10,
@@ -172,8 +172,8 @@
 401862703,2026,2,"regular","2026-09-12T23:30:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",38,1189,2426,"Navy","fbs",30,1550
 401867796,2026,2,"regular","2026-09-12T23:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",45,1745,2348,"Louisiana Tech","fbs",14,1454
 401868008,2026,2,"regular","2026-09-12T23:30:00.000Z",TRUE,FALSE,324,"Coastal Carolina","fbs",45,1270,2230,"Fordham","fcs",7,
-401856671,2026,2,"regular","2026-09-12T23:45:00.000Z",TRUE,FALSE,2,"Auburn","fbs",43,1613,2572,"Southern Miss","fbs",8,1350
-401856676,2026,2,"regular","2026-09-12T23:45:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",41,1837,2429,"Charlotte","fbs",9,1182
+401856671,2026,2,"regular","2026-09-12T23:45:00.000Z",TRUE,FALSE,2,"Auburn","fbs",43,1611,2572,"Southern Miss","fbs",8,1350
+401856676,2026,2,"regular","2026-09-12T23:45:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",41,1835,2429,"Charlotte","fbs",9,1182
 401856789,2026,2,"regular","2026-09-13T00:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",63,1598,2755,"Grambling","fcs",7,
 401856784,2026,2,"regular","2026-09-13T00:08:00.000Z",TRUE,FALSE,239,"Baylor","fbs",44,1509,2504,"Prairie View A&M","fcs",3,
 401864504,2026,2,"regular","2026-09-13T01:00:00.000Z",TRUE,FALSE,23,"San José State","fbs",30,1407,13,"Cal Poly","fcs",20,
@@ -194,12 +194,12 @@
 401856798,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",55,1588,189,"Bowling Green","fbs",7,1227
 401856812,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,TRUE,2305,"Kansas","fbs",17,1485,9,"Arizona State","fbs",24,1531
 401858228,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",44,1503,2382,"Mercer","fcs",11,
-401858229,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",28,1558,153,"North Carolina","fbs",20,1398
+401858229,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",28,1558,153,"North Carolina","fbs",20,1402
 401858451,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,135,"Minnesota","fbs",41,1452,2006,"Akron","fbs",7,929
 401858454,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,194,"Ohio State","fbs",59,1983,2309,"Kent State","fbs",3,1056
 401858456,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,213,"Penn State","fbs",55,1880,2084,"Buffalo","fbs",13,1341
 401860889,2026,3,"regular","2026-09-19T16:00:00.000Z",TRUE,FALSE,326,"Texas State","fbs",49,1438,249,"North Texas","fbs",35,1699
-401858460,2026,3,"regular","2026-09-19T16:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",54,1475,2199,"Eastern Michigan","fbs",10,1293
+401858460,2026,3,"regular","2026-09-19T16:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",54,1481,2199,"Eastern Michigan","fbs",10,1293
 401856695,2026,3,"regular","2026-09-19T16:45:00.000Z",TRUE,FALSE,238,"Vanderbilt","fbs",35,1746,152,"NC State","fbs",31,1506
 401864508,2026,3,"regular","2026-09-19T17:00:00.000Z",TRUE,FALSE,2117,"Central Michigan","fbs",24,1259,2751,"Wyoming","fbs",10,1300
 401858227,2026,3,"regular","2026-09-19T18:00:00.000Z",TRUE,FALSE,103,"Boston College","fbs",22,1379,311,"Maine","fcs",16,
@@ -209,7 +209,7 @@
 401856694,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,245,"Texas A&M","fbs",21,1890,96,"Kentucky","fbs",31,1440
 401856797,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,2132,"Cincinnati","fbs",35,1516,193,"Miami (OH)","fbs",31,1259
 401856801,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,254,"Utah","fbs",33,1874,328,"Utah State","fbs",0,1381
-401858230,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,97,"Louisville","fbs",41,1668,2567,"SMU","fbs",31,1728
+401858230,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,97,"Louisville","fbs",41,1670,2567,"SMU","fbs",31,1728
 401858233,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,25,"California","fbs",49,1353,2681,"Wagner","fcs",7,
 401858450,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,130,"Michigan","fbs",52,1702,2638,"UTEP","fbs",17,1163
 401858457,2026,3,"regular","2026-09-19T19:30:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",35,1371,30,"USC","fbs",42,1837
@@ -219,20 +219,20 @@
 401858449,2026,3,"regular","2026-09-19T20:00:00.000Z",TRUE,FALSE,84,"Indiana","fbs",38,2113,98,"Western Kentucky","fbs",0,1250
 401858471,2026,3,"regular","2026-09-19T20:00:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",55,1841,2460,"Northern Iowa","fcs",0,
 401866422,2026,3,"regular","2026-09-19T20:00:00.000Z",TRUE,FALSE,2335,"Liberty","fbs",51,1697,2050,"Ball State","fbs",15,1112
-401867804,2026,3,"regular","2026-09-19T20:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",36,1506,2348,"Louisiana Tech","fbs",19,1405
+401867804,2026,3,"regular","2026-09-19T20:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",36,1508,2348,"Louisiana Tech","fbs",19,1405
 401856691,2026,3,"regular","2026-09-19T20:15:00.000Z",TRUE,FALSE,2579,"South Carolina","fbs",34,1742,344,"Mississippi State","fbs",41,1642
 401868317,2026,3,"regular","2026-09-19T20:30:00.000Z",TRUE,FALSE,2433,"UL Monroe","fbs",35,1076,2545,"SE Louisiana","fcs",38,
 401862710,2026,3,"regular","2026-09-19T22:00:00.000Z",TRUE,FALSE,295,"Old Dominion","fbs",17,1289,151,"East Carolina","fbs",20,1462
 401862771,2026,3,"regular","2026-09-19T22:00:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",16,1226,2229,"Florida International","fbs",10,1409
 401864574,2026,3,"regular","2026-09-19T22:00:00.000Z",TRUE,FALSE,2026,"App State","fbs",26,1325,2429,"Charlotte","fbs",21,1168
 401871047,2026,3,"regular","2026-09-19T22:30:00.000Z",TRUE,FALSE,2623,"Missouri State","fbs",24,1284,276,"Marshall","fbs",30,1388
-401856687,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,2,"Auburn","fbs",39,1678,57,"Florida","fbs",44,1658
+401856687,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,2,"Auburn","fbs",39,1676,57,"Florida","fbs",44,1658
 401856689,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,142,"Missouri","fbs",27,1691,2653,"Troy","fbs",17,1420
 401856800,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,2116,"UCF","fbs",44,1468,2247,"Georgia State","fbs",30,1287
 401856803,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",59,1247,93,"Murray State","fcs",0,
 401861963,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,2572,"Southern Miss","fbs",20,1285,41,"UConn","fbs",48,1413
 401862772,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,235,"Memphis","fbs",45,1529,2630,"UT Martin","fcs",21,
-401862773,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,242,"Rice","fbs",21,1147,2711,"Western Michigan","fbs",28,1534
+401862773,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,242,"Rice","fbs",21,1146,2711,"Western Michigan","fbs",28,1534
 401862777,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,58,"South Florida","fbs",59,1682,2169,"Delaware State","fcs",17,
 401864443,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",27,1277,2440,"Nevada","fbs",20,1462
 401866423,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,6,"South Alabama","fbs",41,1391,195,"Ohio","fbs",36,1320
@@ -240,16 +240,16 @@
 401870764,2026,3,"regular","2026-09-19T23:00:00.000Z",TRUE,FALSE,2534,"Sam Houston","fbs",59,1155,2447,"Nicholls","fcs",0,
 401858452,2026,3,"regular","2026-09-19T23:15:00.000Z",TRUE,FALSE,158,"Nebraska","fbs",34,1715,155,"North Dakota","fcs",7,
 401858459,2026,3,"regular","2026-09-19T23:15:00.000Z",TRUE,FALSE,264,"Washington","fbs",48,1752,331,"Eastern Washington","fcs",16,
-401856688,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",32,1851,99,"LSU","fbs",24,1794
+401856688,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",32,1849,99,"LSU","fbs",24,1794
 401856690,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",14,1783,167,"New Mexico","fbs",6,1558
 401856795,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,36,"Colorado State","fbs",23,1336,252,"BYU","fbs",41,1683
 401856796,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",41,1549,38,"Colorado","fbs",7,1406
 401856802,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,TRUE,258,"Virginia","fbs",27,1655,277,"West Virginia","fbs",38,1365
 401858232,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,120,"Maryland","fbs",26,1495,259,"Virginia Tech","fbs",35,1468
-401858453,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",27,2070,127,"Michigan State","fbs",10,1528
+401858453,2026,3,"regular","2026-09-19T23:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",27,2065,127,"Michigan State","fbs",10,1528
 401856692,2026,3,"regular","2026-09-19T23:45:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",42,1729,338,"Kennesaw State","fbs",9,1327
 401856693,2026,3,"regular","2026-09-20T00:00:00.000Z",TRUE,FALSE,251,"Texas","fbs",30,1916,2636,"UTSA","fbs",6,1525
-401856799,2026,3,"regular","2026-09-20T00:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",31,1595,2032,"Arkansas State","fbs",7,1353
+401856799,2026,3,"regular","2026-09-20T00:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",31,1591,2032,"Arkansas State","fbs",7,1353
 401862775,2026,3,"regular","2026-09-20T00:00:00.000Z",TRUE,FALSE,202,"Tulsa","fbs",42,1277,2837,"East Texas A&M","fcs",0,
 401862776,2026,3,"regular","2026-09-20T00:00:00.000Z",TRUE,FALSE,309,"Louisiana","fbs",21,1387,5,"UAB","fbs",14,1403
 401860885,2026,3,"regular","2026-09-20T02:00:00.000Z",TRUE,FALSE,68,"Boise State","fbs",38,1606,233,"South Dakota","fcs",24,
@@ -264,13 +264,13 @@
 401858468,2026,4,"regular","2026-09-25T23:00:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",58,1373,47,"Howard","fcs",7,
 401862778,2026,4,"regular","2026-09-25T23:00:00.000Z",TRUE,FALSE,5,"UAB","fbs",24,1393,2426,"Navy","fbs",20,1513
 401858461,2026,4,"regular","2026-09-26T00:00:00.000Z",TRUE,FALSE,84,"Indiana","fbs",29,2121,77,"Northwestern","fbs",23,1625
-401858234,2026,4,"regular","2026-09-26T02:30:00.000Z",TRUE,FALSE,25,"California","fbs",10,1350,228,"Clemson","fbs",24,1560
+401858234,2026,4,"regular","2026-09-26T02:30:00.000Z",TRUE,FALSE,25,"California","fbs",10,1350,228,"Clemson","fbs",24,1561
 401856704,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",17,1771,251,"Texas","fbs",20,1935
 401856805,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",49,1841,2534,"Sam Houston","fbs",14,1161
-401856813,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",23,1534,38,"Colorado","fbs",13,1330
+401856813,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",23,1536,38,"Colorado","fbs",13,1330
 401858236,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,221,"Pittsburgh","fbs",59,1687,2083,"Bucknell","fcs",0,
 401858242,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,103,"Boston College","fbs",14,1380,259,"Virginia Tech","fbs",21,1489
-401858243,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,97,"Louisville","fbs",27,1690,154,"Wake Forest","fbs",30,1514
+401858243,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,97,"Louisville","fbs",27,1691,154,"Wake Forest","fbs",30,1514
 401858465,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,194,"Ohio State","fbs",42,2032,356,"Illinois","fbs",19,1589
 401860893,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,2649,"Toledo","fbs",41,1561,21,"San Diego State","fbs",16,1468
 401860896,2026,4,"regular","2026-09-26T16:00:00.000Z",TRUE,FALSE,2636,"UTSA","fbs",59,1506,36,"Colorado State","fbs",45,1327
@@ -279,13 +279,13 @@
 401864576,2026,4,"regular","2026-09-26T16:45:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",45,1506,6,"South Alabama","fbs",21,1393
 401866427,2026,4,"regular","2026-09-26T17:00:00.000Z",TRUE,FALSE,2199,"Eastern Michigan","fbs",29,1182,2815,"Lindenwood","fcs",3,
 401858462,2026,4,"regular","2026-09-26T17:30:00.000Z",TRUE,FALSE,120,"Maryland","fbs",3,1474,26,"UCLA","fbs",54,1502
-401858467,2026,4,"regular","2026-09-26T18:00:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",10,1311,87,"Notre Dame","fbs",49,2061
+401858467,2026,4,"regular","2026-09-26T18:00:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",10,1311,87,"Notre Dame","fbs",49,2056
 401864511,2026,4,"regular","2026-09-26T18:00:00.000Z",TRUE,FALSE,2247,"Georgia State","fbs",35,1274,2459,"Northern Illinois","fbs",14,1240
 401858237,2026,4,"regular","2026-09-26T19:00:00.000Z",TRUE,FALSE,52,"Florida State","fbs",34,1544,2110,"Central Arkansas","fcs",7,
 401864510,2026,4,"regular","2026-09-26T19:00:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",27,1268,62,"Hawai'i","fbs",10,1432
-401856699,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,57,"Florida","fbs",52,1668,145,"Ole Miss","fbs",28,1859
+401856699,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,57,"Florida","fbs",52,1668,145,"Ole Miss","fbs",28,1858
 401856700,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",41,1972,201,"Oklahoma","fbs",13,1782
-401856815,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",21,1481,2628,"TCU","fbs",13,1629
+401856815,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",21,1481,2628,"TCU","fbs",13,1625
 401856816,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",17,1683,254,"Utah","fbs",31,1907
 401858244,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,150,"Duke","fbs",62,1667,2729,"William & Mary","fcs",7,
 401858463,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,130,"Michigan","fbs",19,1735,2294,"Iowa","fbs",20,1845
@@ -297,11 +297,11 @@
 401868188,2026,4,"regular","2026-09-26T19:30:00.000Z",TRUE,FALSE,276,"Marshall","fbs",36,1397,2241,"Gardner-Webb","fcs",35,
 401856806,2026,4,"regular","2026-09-26T20:00:00.000Z",TRUE,FALSE,290,"Georgia Southern","fbs",28,1358,248,"Houston","fbs",42,1518
 401862781,2026,4,"regular","2026-09-26T20:00:00.000Z",TRUE,FALSE,151,"East Carolina","fbs",42,1462,2428,"North Carolina Central","fcs",9,
-401856698,2026,4,"regular","2026-09-26T20:15:00.000Z",TRUE,FALSE,2,"Auburn","fbs",21,1668,238,"Vanderbilt","fbs",15,1742
+401856698,2026,4,"regular","2026-09-26T20:15:00.000Z",TRUE,FALSE,2,"Auburn","fbs",21,1666,238,"Vanderbilt","fbs",15,1742
 401858464,2026,4,"regular","2026-09-26T21:00:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",13,1537,158,"Nebraska","fbs",31,1705
-401858466,2026,4,"regular","2026-09-26T21:00:00.000Z",TRUE,FALSE,213,"Penn State","fbs",20,1933,275,"Wisconsin","fbs",24,1580
+401858466,2026,4,"regular","2026-09-26T21:00:00.000Z",TRUE,FALSE,213,"Penn State","fbs",20,1933,275,"Wisconsin","fbs",24,1586
 401862785,2026,4,"regular","2026-09-26T21:00:00.000Z",TRUE,FALSE,189,"Bowling Green","fbs",6,1132,58,"South Florida","fbs",14,1676
-401858239,2026,4,"regular","2026-09-26T22:00:00.000Z",TRUE,FALSE,258,"Virginia","fbs",42,1612,48,"Delaware","fbs",3,1414
+401858239,2026,4,"regular","2026-09-26T22:00:00.000Z",TRUE,FALSE,258,"Virginia","fbs",42,1607,48,"Delaware","fbs",3,1414
 401860892,2026,4,"regular","2026-09-26T22:00:00.000Z",TRUE,FALSE,326,"Texas State","fbs",63,1475,2916,"Incarnate Word","fcs",10,
 401867909,2026,4,"regular","2026-09-26T22:00:00.000Z",TRUE,FALSE,2229,"Florida International","fbs",20,1397,2341,"Long Island University","fcs",3,
 401869961,2026,4,"regular","2026-09-26T22:00:00.000Z",TRUE,FALSE,295,"Old Dominion","fbs",20,1295,256,"James Madison","fbs",46,1777
@@ -309,12 +309,12 @@
 401862780,2026,4,"regular","2026-09-26T22:30:00.000Z",TRUE,FALSE,2429,"Charlotte","fbs",7,1169,309,"Louisiana","fbs",34,1397
 401856696,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,333,"Alabama","fbs",49,1863,2579,"South Carolina","fbs",18,1721
 401856814,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,2132,"Cincinnati","fbs",31,1512,2306,"Kansas State","fbs",26,1692
-401856881,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",24,1408,197,"Oklahoma State","fbs",41,1274
+401856881,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",24,1413,197,"Oklahoma State","fbs",41,1274
 401862784,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,2655,"Tulane","fbs",24,1520,2572,"Southern Miss","fbs",21,1224
 401869931,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,2032,"Arkansas State","fbs",17,1319,338,"Kennesaw State","fbs",14,1285
 401870745,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,98,"Western Kentucky","fbs",52,1202,2385,"Mercyhurst","fcs",7,
 401871048,2026,4,"regular","2026-09-26T23:00:00.000Z",TRUE,FALSE,55,"Jacksonville State","fbs",23,1427,2393,"Middle Tennessee","fbs",13,1298
-401856702,2026,4,"regular","2026-09-26T23:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",35,1786,245,"Texas A&M","fbs",6,1824
+401856702,2026,4,"regular","2026-09-26T23:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",35,1785,245,"Texas A&M","fbs",6,1824
 401856804,2026,4,"regular","2026-09-26T23:30:00.000Z",TRUE,FALSE,265,"Washington State","fbs",24,1533,12,"Arizona","fbs",34,1634
 401858469,2026,4,"regular","2026-09-26T23:30:00.000Z",TRUE,FALSE,30,"USC","fbs",27,1817,2483,"Oregon","fbs",41,1811
 401860894,2026,4,"regular","2026-09-26T23:30:00.000Z",TRUE,FALSE,328,"Utah State","fbs",21,1348,2653,"Troy","fbs",10,1421
@@ -323,38 +323,38 @@
 401856703,2026,4,"regular","2026-09-26T23:45:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",31,1663,142,"Missouri","fbs",24,1690
 401856697,2026,4,"regular","2026-09-27T00:00:00.000Z",TRUE,FALSE,8,"Arkansas","fbs",34,1466,202,"Tulsa","fbs",6,1271
 401862782,2026,4,"regular","2026-09-27T00:00:00.000Z",TRUE,FALSE,2433,"UL Monroe","fbs",17,1079,2226,"Florida Atlantic","fbs",45,1243
-401858241,2026,4,"regular","2026-09-27T01:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",34,1706,2623,"Missouri State","fbs",24,1281
+401858241,2026,4,"regular","2026-09-27T01:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",34,1707,2623,"Missouri State","fbs",24,1281
 401860895,2026,4,"regular","2026-09-27T01:00:00.000Z",TRUE,FALSE,2638,"UTEP","fbs",7,1130,204,"Oregon State","fbs",33,1285
 401866429,2026,4,"regular","2026-09-27T01:00:00.000Z",TRUE,FALSE,16,"Sacramento State","fbs",6,1297,113,"Massachusetts","fbs",35,1076
-401860891,2026,4,"regular","2026-09-27T02:00:00.000Z",TRUE,FALSE,278,"Fresno State","fbs",38,1611,242,"Rice","fbs",24,1162
+401860891,2026,4,"regular","2026-09-27T02:00:00.000Z",TRUE,FALSE,278,"Fresno State","fbs",38,1611,242,"Rice","fbs",24,1161
 401858240,2026,4,"regular","2026-09-27T02:30:00.000Z",TRUE,FALSE,24,"Stanford","fbs",34,1311,59,"Georgia Tech","fbs",27,1515
 401864509,2026,4,"regular","2026-09-27T02:30:00.000Z",TRUE,FALSE,2440,"Nevada","fbs",33,1441,2005,"Air Force","fbs",36,1423
 401858470,2026,4,"regular","2026-09-27T03:00:00.000Z",TRUE,FALSE,264,"Washington","fbs",24,1757,135,"Minnesota","fbs",27,1484
 401871049,2026,5,"regular","2026-10-02T00:00:00.000Z",TRUE,FALSE,166,"New Mexico State","fbs",34,1231,98,"Western Kentucky","fbs",13,1242
 401862786,2026,5,"regular","2026-10-02T01:00:00.000Z",TRUE,FALSE,202,"Tulsa","fbs",44,1221,249,"North Texas","fbs",45,1646
 401858245,2026,5,"regular","2026-10-02T23:00:00.000Z",TRUE,FALSE,259,"Virginia Tech","fbs",33,1494,221,"Pittsburgh","fbs",35,1675
-401871050,2026,5,"regular","2026-10-02T23:00:00.000Z",TRUE,FALSE,48,"Delaware","fbs",14,1328,2335,"Liberty","fbs",30,1725
+401871050,2026,5,"regular","2026-10-02T23:00:00.000Z",TRUE,FALSE,48,"Delaware","fbs",14,1327,2335,"Liberty","fbs",30,1725
 401858476,2026,5,"regular","2026-10-03T00:00:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",34,1640,213,"Penn State","fbs",13,1901
 401862787,2026,5,"regular","2026-10-03T15:00:00.000Z",TRUE,FALSE,2429,"Charlotte","fbs",8,1123,235,"Memphis","fbs",59,1526
 401856707,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",23,1674,333,"Alabama","fbs",56,1929
-401856807,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",55,1481,2393,"Middle Tennessee","fbs",0,1290
-401856819,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,248,"Houston","fbs",27,1535,2116,"UCF","fbs",17,1503
-401856822,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",45,1672,277,"West Virginia","fbs",42,1352
-401858246,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",25,1695,103,"Boston College","fbs",16,1375
-401858250,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",26,1396,87,"Notre Dame","fbs",37,2084
+401856807,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",55,1477,2393,"Middle Tennessee","fbs",0,1290
+401856819,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,248,"Houston","fbs",27,1535,2116,"UCF","fbs",17,1502
+401856822,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",45,1672,277,"West Virginia","fbs",42,1357
+401858246,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",25,1696,103,"Boston College","fbs",16,1375
+401858250,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",26,1399,87,"Notre Dame","fbs",37,2079
 401858251,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,154,"Wake Forest","fbs",57,1530,24,"Stanford","fbs",3,1333
 401858252,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,41,"UConn","fbs",41,1470,183,"Syracuse","fbs",42,1290
 401858474,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,135,"Minnesota","fbs",20,1506,130,"Michigan","fbs",14,1739
 401862791,2026,5,"regular","2026-10-03T16:00:00.000Z",TRUE,FALSE,2005,"Air Force","fbs",14,1429,2426,"Navy","fbs",9,1506
-401858479,2026,5,"regular","2026-10-03T16:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",31,1612,127,"Michigan State","fbs",3,1510
+401858479,2026,5,"regular","2026-10-03T16:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",31,1618,127,"Michigan State","fbs",3,1510
 401856705,2026,5,"regular","2026-10-03T16:45:00.000Z",TRUE,FALSE,61,"Georgia","fbs",38,2023,238,"Vanderbilt","fbs",14,1731
 401866432,2026,5,"regular","2026-10-03T17:00:00.000Z",TRUE,FALSE,2084,"Buffalo","fbs",17,1288,2711,"Western Michigan","fbs",20,1463
 401866431,2026,5,"regular","2026-10-03T18:00:00.000Z",TRUE,FALSE,2050,"Ball State","fbs",24,1049,2649,"Toledo","fbs",39,1614
 401856708,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,142,"Missouri","fbs",45,1679,57,"Florida","fbs",17,1751
-401856710,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",24,1776,2,"Auburn","fbs",14,1679
+401856710,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",24,1776,2,"Auburn","fbs",14,1677
 401858247,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,2439,"UNLV","fbs",39,1491,25,"California","fbs",31,1338
-401858248,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,152,"NC State","fbs",31,1514,97,"Louisville","fbs",28,1674
-401858253,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,52,"Florida State","fbs",38,1553,258,"Virginia","fbs",7,1698
+401858248,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,152,"NC State","fbs",31,1514,97,"Louisville","fbs",28,1675
+401858253,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,52,"Florida State","fbs",38,1553,258,"Virginia","fbs",7,1694
 401858473,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",14,1841,194,"Ohio State","fbs",31,2044
 401862793,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,5,"UAB","fbs",33,1400,2535,"Samford","fcs",14,
 401864515,2026,5,"regular","2026-10-03T19:30:00.000Z",TRUE,FALSE,2449,"North Dakota State","fbs",28,1594,2751,"Wyoming","fbs",0,1322
@@ -371,12 +371,12 @@
 401860899,2026,5,"regular","2026-10-03T22:00:00.000Z",TRUE,FALSE,36,"Colorado State","fbs",26,1314,204,"Oregon State","fbs",56,1337
 401862790,2026,5,"regular","2026-10-03T22:00:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",66,1314,2640,"Texas Southern","fcs",10,
 401856711,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,245,"Texas A&M","fbs",34,1742,8,"Arkansas","fbs",7,1516
-401856818,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",10,1607,252,"BYU","fbs",17,1692
-401862788,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,242,"Rice","fbs",14,1169,2636,"UTSA","fbs",16,1519
+401856818,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",10,1604,252,"BYU","fbs",17,1692
+401862788,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,242,"Rice","fbs",14,1168,2636,"UTSA","fbs",16,1519
 401869942,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,324,"Coastal Carolina","fbs",24,1270,290,"Georgia Southern","fbs",31,1341
 401871089,2026,5,"regular","2026-10-03T23:00:00.000Z",TRUE,FALSE,6,"South Alabama","fbs",52,1346,2433,"UL Monroe","fbs",35,1022
 401856821,2026,5,"regular","2026-10-03T23:30:00.000Z",TRUE,FALSE,38,"Colorado","fbs",7,1327,2641,"Texas Tech","fbs",29,1860
-401858249,2026,5,"regular","2026-10-03T23:30:00.000Z",TRUE,FALSE,228,"Clemson","fbs",13,1572,2390,"Miami","fbs",41,1962
+401858249,2026,5,"regular","2026-10-03T23:30:00.000Z",TRUE,FALSE,228,"Clemson","fbs",13,1573,2390,"Miami","fbs",41,1962
 401858478,2026,5,"regular","2026-10-03T23:30:00.000Z",TRUE,FALSE,30,"USC","fbs",25,1784,264,"Washington","fbs",21,1735
 401860898,2026,5,"regular","2026-10-03T23:30:00.000Z",TRUE,FALSE,68,"Boise State","fbs",37,1665,328,"Utah State","fbs",18,1374
 401862792,2026,5,"regular","2026-10-03T23:30:00.000Z",TRUE,FALSE,58,"South Florida","fbs",13,1652,218,"Temple","fbs",17,1336
@@ -385,7 +385,7 @@
 401858477,2026,5,"regular","2026-10-04T00:00:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",15,1391,84,"Indiana","fbs",47,2106
 401869932,2026,5,"regular","2026-10-04T00:00:00.000Z",TRUE,FALSE,309,"Louisiana","fbs",23,1443,2032,"Arkansas State","fbs",20,1320
 401860921,2026,5,"regular","2026-10-04T01:30:00.000Z",TRUE,FALSE,265,"Washington State","fbs",6,1521,278,"Fresno State","fbs",26,1604
-401856817,2026,5,"regular","2026-10-04T02:30:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",19,1535,239,"Baylor","fbs",55,1537
+401856817,2026,5,"regular","2026-10-04T02:30:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",19,1539,239,"Baylor","fbs",55,1539
 401860900,2026,5,"regular","2026-10-04T02:30:00.000Z",TRUE,FALSE,21,"San Diego State","fbs",31,1415,326,"Texas State","fbs",29,1491
 401856820,2026,5,"regular","2026-10-04T03:00:00.000Z",TRUE,FALSE,12,"Arizona","fbs",34,1646,2132,"Cincinnati","fbs",7,1525
 401864513,2026,5,"regular","2026-10-04T03:59:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",16,1378,23,"San José State","fbs",20,1393
@@ -396,31 +396,31 @@
 401871052,2026,6,"regular","2026-10-08T23:00:00.000Z",TRUE,FALSE,98,"Western Kentucky","fbs",34,1191,2623,"Missouri State","fbs",13,1292
 401862794,2026,6,"regular","2026-10-08T23:30:00.000Z",TRUE,FALSE,2636,"UTSA","fbs",31,1504,58,"South Florida","fbs",24,1623
 401869933,2026,6,"regular","2026-10-08T23:30:00.000Z",TRUE,FALSE,2032,"Arkansas State","fbs",49,1321,6,"South Alabama","fbs",56,1354
-401858254,2026,6,"regular","2026-10-09T23:00:00.000Z",TRUE,FALSE,97,"Louisville","fbs",44,1671,52,"Florida State","fbs",20,1656
+401858254,2026,6,"regular","2026-10-09T23:00:00.000Z",TRUE,FALSE,97,"Louisville","fbs",44,1672,52,"Florida State","fbs",20,1656
 401858487,2026,6,"regular","2026-10-10T01:00:00.000Z",TRUE,FALSE,264,"Washington","fbs",24,1734,2294,"Iowa","fbs",41,1821
 401860922,2026,6,"regular","2026-10-10T01:00:00.000Z",TRUE,FALSE,328,"Utah State","fbs",17,1358,265,"Washington State","fbs",16,1480
 401864519,2026,6,"regular","2026-10-10T01:00:00.000Z",TRUE,FALSE,23,"San José State","fbs",13,1398,2751,"Wyoming","fbs",16,1280
-401856826,2026,6,"regular","2026-10-10T02:15:00.000Z",TRUE,FALSE,252,"BYU","fbs",24,1699,66,"Iowa State","fbs",10,1669
+401856826,2026,6,"regular","2026-10-10T02:15:00.000Z",TRUE,FALSE,252,"BYU","fbs",24,1698,66,"Iowa State","fbs",10,1669
 401856716,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,142,"Missouri","fbs",27,1761,245,"Texas A&M","fbs",6,1786
-401856823,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",31,1355,12,"Arizona","fbs",52,1702
-401856824,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",42,1330,2116,"UCF","fbs",28,1488
-401858256,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,221,"Pittsburgh","fbs",17,1668,153,"North Carolina","fbs",21,1426
+401856823,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",31,1360,12,"Arizona","fbs",52,1702
+401856824,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",42,1330,2116,"UCF","fbs",28,1487
+401858256,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,221,"Pittsburgh","fbs",17,1668,153,"North Carolina","fbs",21,1429
 401858260,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,152,"NC State","fbs",14,1517,154,"Wake Forest","fbs",38,1669
 401858481,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,158,"Nebraska","fbs",17,1751,84,"Indiana","fbs",20,2114
 401862795,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,349,"Army","fbs",20,1522,2655,"Tulane","fbs",17,1517
 401866436,2026,6,"regular","2026-10-10T16:00:00.000Z",TRUE,FALSE,189,"Bowling Green","fbs",38,1170,16,"Sacramento State","fbs",10,1185
 401858482,2026,6,"regular","2026-10-10T16:30:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",45,1720,2050,"Ball State","fbs",14,1065
 401856714,2026,6,"regular","2026-10-10T16:45:00.000Z",TRUE,FALSE,57,"Florida","fbs",19,1669,2579,"South Carolina","fbs",38,1649
-401862797,2026,6,"regular","2026-10-10T17:00:00.000Z",TRUE,FALSE,151,"East Carolina","fbs",28,1456,242,"Rice","fbs",12,1184
+401862797,2026,6,"regular","2026-10-10T17:00:00.000Z",TRUE,FALSE,151,"East Carolina","fbs",28,1456,242,"Rice","fbs",12,1183
 401869843,2026,6,"regular","2026-10-10T17:00:00.000Z",TRUE,FALSE,2026,"App State","fbs",3,1320,295,"Old Dominion","fbs",10,1197
 401866440,2026,6,"regular","2026-10-10T18:00:00.000Z",TRUE,FALSE,113,"Massachusetts","fbs",19,1124,193,"Miami (OH)","fbs",20,1253
 401856717,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,TRUE,201,"Oklahoma","fbs",27,1731,251,"Texas","fbs",24,1930
-401856718,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,238,"Vanderbilt","fbs",17,1702,145,"Ole Miss","fbs",52,1776
+401856718,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,238,"Vanderbilt","fbs",17,1702,145,"Ole Miss","fbs",52,1775
 401856825,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",16,1679,248,"Houston","fbs",35,1550
 401858255,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",28,1493,150,"Duke","fbs",25,1656
-401858257,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",58,2054,24,"Stanford","fbs",7,1194
+401858257,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",58,2049,24,"Stanford","fbs",7,1194
 401858259,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,25,"California","fbs",25,1335,259,"Virginia Tech","fbs",20,1501
-401858480,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",37,1449,356,"Illinois","fbs",38,1539
+401858480,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",37,1450,356,"Illinois","fbs",38,1539
 401858484,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,2483,"Oregon","fbs",15,1844,26,"UCLA","fbs",17,1660
 401862796,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,249,"North Texas","fbs",50,1629,2429,"Charlotte","fbs",10,1022
 401862799,2026,6,"regular","2026-10-10T19:30:00.000Z",TRUE,FALSE,2426,"Navy","fbs",34,1498,202,"Tulsa","fbs",26,1238
@@ -432,22 +432,22 @@
 401856713,2026,6,"regular","2026-10-10T20:15:00.000Z",TRUE,FALSE,8,"Arkansas","fbs",17,1472,2633,"Tennessee","fbs",24,1786
 401858483,2026,6,"regular","2026-10-10T20:15:00.000Z",TRUE,FALSE,194,"Ohio State","fbs",45,2064,120,"Maryland","fbs",16,1297
 401860902,2026,6,"regular","2026-10-10T22:00:00.000Z",TRUE,FALSE,204,"Oregon State","fbs",66,1418,21,"San Diego State","fbs",14,1417
-401856715,2026,6,"regular","2026-10-10T23:00:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",35,1559,99,"LSU","fbs",34,1868
+401856715,2026,6,"regular","2026-10-10T23:00:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",35,1559,99,"LSU","fbs",34,1867
 401862798,2026,6,"regular","2026-10-10T23:00:00.000Z",TRUE,FALSE,235,"Memphis","fbs",38,1627,5,"UAB","fbs",13,1400
 401864517,2026,6,"regular","2026-10-10T23:00:00.000Z",TRUE,FALSE,2638,"UTEP","fbs",13,984,2440,"Nevada","fbs",30,1435
 401864518,2026,6,"regular","2026-10-10T23:00:00.000Z",TRUE,FALSE,2439,"UNLV","fbs",13,1494,2449,"North Dakota State","fbs",7,1636
 401869943,2026,6,"regular","2026-10-10T23:00:00.000Z",TRUE,FALSE,276,"Marshall","fbs",21,1363,324,"Coastal Carolina","fbs",27,1262
 401856712,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,333,"Alabama","fbs",17,1991,61,"Georgia","fbs",20,2052
-401858258,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,258,"Virginia","fbs",28,1595,183,"Syracuse","fbs",25,1300
+401858258,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,258,"Virginia","fbs",28,1591,183,"Syracuse","fbs",25,1300
 401858485,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,213,"Penn State","fbs",23,1821,30,"USC","fbs",31,1785
 401864516,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,2459,"Northern Illinois","fbs",7,1194,2005,"Air Force","fbs",28,1437
 401869949,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,290,"Georgia Southern","fbs",24,1349,256,"James Madison","fbs",27,1821
 401869965,2026,6,"regular","2026-10-10T23:30:00.000Z",TRUE,FALSE,2348,"Louisiana Tech","fbs",32,1379,309,"Louisiana","fbs",31,1442
-401856827,2026,6,"regular","2026-10-11T00:00:00.000Z",TRUE,FALSE,254,"Utah","fbs",41,1918,2305,"Kansas","fbs",24,1625
+401856827,2026,6,"regular","2026-10-11T00:00:00.000Z",TRUE,FALSE,254,"Utah","fbs",41,1918,2305,"Kansas","fbs",24,1622
 401858486,2026,6,"regular","2026-10-11T00:00:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",41,1326,135,"Minnesota","fbs",13,1526
-401856808,2026,6,"regular","2026-10-11T02:30:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",30,1429,62,"Hawai'i","fbs",12,1373
+401856808,2026,6,"regular","2026-10-11T02:30:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",30,1433,62,"Hawai'i","fbs",12,1373
 401860901,2026,6,"regular","2026-10-11T02:30:00.000Z",TRUE,FALSE,278,"Fresno State","fbs",31,1645,68,"Boise State","fbs",38,1681
-401871067,2026,7,"regular","2026-10-13T23:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",33,1146,48,"Delaware","fbs",30,1328
+401871067,2026,7,"regular","2026-10-13T23:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",33,1145,48,"Delaware","fbs",30,1327
 401871053,2026,7,"regular","2026-10-14T00:00:00.000Z",TRUE,FALSE,55,"Jacksonville State","fbs",27,1429,2229,"Florida International","fbs",24,1425
 401871054,2026,7,"regular","2026-10-14T23:30:00.000Z",TRUE,FALSE,2623,"Missouri State","fbs",24,1231,338,"Kennesaw State","fbs",21,1290
 401871068,2026,7,"regular","2026-10-15T00:00:00.000Z",TRUE,FALSE,2534,"Sam Houston","fbs",3,1121,98,"Western Kentucky","fbs",16,1252
@@ -457,15 +457,15 @@
 401862801,2026,7,"regular","2026-10-16T23:30:00.000Z",TRUE,FALSE,2655,"Tulane","fbs",31,1516,235,"Memphis","fbs",17,1665
 401858493,2026,7,"regular","2026-10-17T00:00:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",26,1425,264,"Washington","fbs",38,1702
 401869844,2026,7,"regular","2026-10-17T00:00:00.000Z",TRUE,FALSE,324,"Coastal Carolina","fbs",32,1281,2026,"App State","fbs",35,1297
-401856720,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,99,"LSU","fbs",31,1859,344,"Mississippi State","fbs",0,1612
-401856724,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,251,"Texas","fbs",24,1914,57,"Florida","fbs",27,1619
-401856829,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",45,1338,2132,"Cincinnati","fbs",42,1469
-401856830,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",35,1617,2305,"Kansas","fbs",24,1614
+401856720,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,99,"LSU","fbs",31,1858,344,"Mississippi State","fbs",0,1612
+401856724,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,251,"Texas","fbs",24,1917,57,"Florida","fbs",27,1619
+401856829,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",45,1343,2132,"Cincinnati","fbs",42,1469
+401856830,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",35,1617,2305,"Kansas","fbs",24,1611
 401858261,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",37,1515,2127,"Charleston Southern","fcs",0,
 401858267,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,103,"Boston College","fbs",27,1381,221,"Pittsburgh","fbs",21,1645
-401858268,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",23,1689,258,"Virginia","fbs",13,1592
+401858268,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",23,1690,258,"Virginia","fbs",13,1588
 401858488,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,84,"Indiana","fbs",15,2098,194,"Ohio State","fbs",19,2060
-401858491,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",21,1452,77,"Northwestern","fbs",24,1731
+401858491,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",21,1453,77,"Northwestern","fbs",24,1731
 401862802,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,349,"Army","fbs",56,1523,2226,"Florida Atlantic","fbs",24,1300
 401866441,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,189,"Bowling Green","fbs",31,1245,2050,"Ball State","fbs",32,1054
 401869957,2026,7,"regular","2026-10-17T16:00:00.000Z",TRUE,FALSE,256,"James Madison","fbs",49,1800,2247,"Georgia State","fbs",22,1402
@@ -474,32 +474,32 @@
 401862803,2026,7,"regular","2026-10-17T17:00:00.000Z",TRUE,FALSE,218,"Temple","fbs",31,1342,2429,"Charlotte","fbs",38,982
 401866442,2026,7,"regular","2026-10-17T17:00:00.000Z",TRUE,FALSE,2084,"Buffalo","fbs",25,1363,113,"Massachusetts","fbs",18,1129
 401866443,2026,7,"regular","2026-10-17T17:30:00.000Z",TRUE,FALSE,2117,"Central Michigan","fbs",14,1216,2711,"Western Michigan","fbs",21,1493
-401856719,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",24,2053,2,"Auburn","fbs",27,1669
-401856721,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",31,1868,142,"Missouri","fbs",3,1814
+401856719,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",24,2053,2,"Auburn","fbs",27,1667
+401856721,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",31,1867,142,"Missouri","fbs",3,1814
 401856723,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",26,1776,333,"Alabama","fbs",10,1990
-401856828,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",53,1862,9,"Arizona State","fbs",25,1464
+401856828,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",53,1862,9,"Arizona State","fbs",25,1467
 401858264,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,259,"Virginia Tech","fbs",34,1489,59,"Georgia Tech","fbs",24,1496
-401858266,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,150,"Duke","fbs",20,1653,153,"North Carolina","fbs",24,1449
+401858266,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,150,"Duke","fbs",20,1653,153,"North Carolina","fbs",24,1452
 401858490,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,130,"Michigan","fbs",21,1719,213,"Penn State","fbs",18,1802
 401864522,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",41,1292,2459,"Northern Illinois","fbs",23,1167
 401864524,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,2005,"Air Force","fbs",41,1464,2439,"UNLV","fbs",31,1509
 401866444,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,2199,"Eastern Michigan","fbs",14,1235,2649,"Toledo","fbs",34,1529
 401866478,2026,7,"regular","2026-10-17T19:30:00.000Z",TRUE,FALSE,193,"Miami (OH)","fbs",34,1248,2006,"Akron","fbs",14,879
-401862805,2026,7,"regular","2026-10-17T20:30:00.000Z",TRUE,FALSE,242,"Rice","fbs",17,1174,202,"Tulsa","fbs",38,1241
+401862805,2026,7,"regular","2026-10-17T20:30:00.000Z",TRUE,FALSE,242,"Rice","fbs",17,1173,202,"Tulsa","fbs",38,1241
 401869966,2026,7,"regular","2026-10-17T21:00:00.000Z",TRUE,FALSE,309,"Louisiana","fbs",33,1439,2653,"Troy","fbs",6,1428
 401860903,2026,7,"regular","2026-10-17T22:00:00.000Z",TRUE,FALSE,204,"Oregon State","fbs",48,1581,265,"Washington State","fbs",30,1476
 401856726,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,238,"Vanderbilt","fbs",21,1610,8,"Arkansas","fbs",31,1482
-401856832,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",6,1643,2628,"TCU","fbs",17,1600
+401856832,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",6,1645,2628,"TCU","fbs",17,1598
 401858263,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,2390,"Miami","fbs",43,1993,52,"Florida State","fbs",35,1598
 401862806,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,58,"South Florida","fbs",29,1606,2309,"Kent State","fbs",2,1014
 401864520,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,2449,"North Dakota State","fbs",31,1621,2440,"Nevada","fbs",17,1433
 401869934,2026,7,"regular","2026-10-17T23:00:00.000Z",TRUE,FALSE,2572,"Southern Miss","fbs",13,1194,2032,"Arkansas State","fbs",23,1310
-401856722,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",13,1747,96,"Kentucky","fbs",21,1568
-401856809,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,252,"BYU","fbs",28,1725,87,"Notre Dame","fbs",24,2097
+401856722,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",13,1744,96,"Kentucky","fbs",21,1568
+401856809,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,252,"BYU","fbs",28,1724,87,"Notre Dame","fbs",24,2092
 401856831,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,248,"Houston","fbs",35,1612,197,"Oklahoma State","fbs",32,1373
 401858262,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,24,"Stanford","fbs",34,1111,2210,"Elon","fcs",7,
-401858265,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",26,1303,97,"Louisville","fbs",34,1729
-401858494,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,26,"UCLA","fbs",17,1673,275,"Wisconsin","fbs",7,1673
+401858265,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",26,1303,97,"Louisville","fbs",34,1730
+401858494,2026,7,"regular","2026-10-17T23:30:00.000Z",TRUE,FALSE,26,"UCLA","fbs",17,1673,275,"Wisconsin","fbs",7,1678
 401862804,2026,7,"regular","2026-10-18T00:00:00.000Z",TRUE,FALSE,2636,"UTSA","fbs",38,1521,2426,"Navy","fbs",34,1495
 401871091,2026,7,"regular","2026-10-18T00:00:00.000Z",TRUE,FALSE,2433,"UL Monroe","fbs",0,1014,2348,"Louisiana Tech","fbs",24,1382
 401864523,2026,7,"regular","2026-10-18T01:00:00.000Z",TRUE,FALSE,2638,"UTEP","fbs",11,986,23,"San José State","fbs",24,1386
@@ -507,45 +507,45 @@
 401856833,2026,7,"regular","2026-10-18T02:15:00.000Z",TRUE,FALSE,38,"Colorado","fbs",24,1325,254,"Utah","fbs",27,1929
 401858269,2026,7,"regular","2026-10-18T02:30:00.000Z",TRUE,FALSE,25,"California","fbs",7,1347,154,"Wake Forest","fbs",41,1715
 401860904,2026,7,"regular","2026-10-18T02:30:00.000Z",TRUE,FALSE,21,"San Diego State","fbs",26,1254,278,"Fresno State","fbs",23,1635
-401864521,2026,7,"regular","2026-10-18T02:30:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",10,1338,167,"New Mexico","fbs",21,1683
+401864521,2026,7,"regular","2026-10-18T02:30:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",10,1339,167,"New Mexico","fbs",21,1683
 401858492,2026,7,"regular","2026-10-18T03:00:00.000Z",TRUE,FALSE,2483,"Oregon","fbs",17,1831,158,"Nebraska","fbs",14,1767
-401871055,2026,8,"regular","2026-10-20T23:00:00.000Z",TRUE,FALSE,2229,"Florida International","fbs",23,1424,2393,"Middle Tennessee","fbs",26,1149
-401871069,2026,8,"regular","2026-10-20T23:00:00.000Z",TRUE,FALSE,48,"Delaware","fbs",61,1325,2623,"Missouri State","fbs",38,1233
+401871055,2026,8,"regular","2026-10-20T23:00:00.000Z",TRUE,FALSE,2229,"Florida International","fbs",23,1424,2393,"Middle Tennessee","fbs",26,1148
+401871069,2026,8,"regular","2026-10-20T23:00:00.000Z",TRUE,FALSE,48,"Delaware","fbs",61,1324,2623,"Missouri State","fbs",38,1233
 401871092,2026,8,"regular","2026-10-20T23:30:00.000Z",TRUE,FALSE,276,"Marshall","fbs",20,1344,6,"South Alabama","fbs",13,1365
 401871070,2026,8,"regular","2026-10-22T00:00:00.000Z",TRUE,FALSE,2534,"Sam Houston","fbs",24,1104,166,"New Mexico State","fbs",30,1249
 401869845,2026,8,"regular","2026-10-22T23:00:00.000Z",TRUE,FALSE,2026,"App State","fbs",34,1301,256,"James Madison","fbs",31,1826
 401871056,2026,8,"regular","2026-10-22T23:00:00.000Z",TRUE,FALSE,338,"Kennesaw State","fbs",6,1288,2335,"Liberty","fbs",34,1746
 401862807,2026,8,"regular","2026-10-22T23:30:00.000Z",TRUE,FALSE,235,"Memphis","fbs",41,1623,151,"East Carolina","fbs",34,1432
-401858271,2026,8,"regular","2026-10-23T23:00:00.000Z",TRUE,FALSE,258,"Virginia","fbs",16,1582,150,"Duke","fbs",19,1632
+401858271,2026,8,"regular","2026-10-23T23:00:00.000Z",TRUE,FALSE,258,"Virginia","fbs",16,1578,150,"Duke","fbs",19,1633
 401861965,2026,8,"regular","2026-10-23T23:00:00.000Z",TRUE,FALSE,41,"UConn","fbs",35,1483,113,"Massachusetts","fbs",16,1132
 401862808,2026,8,"regular","2026-10-24T00:30:00.000Z",TRUE,FALSE,202,"Tulsa","fbs",35,1287,349,"Army","fbs",38,1583
 401864525,2026,8,"regular","2026-10-24T01:00:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",28,1320,2005,"Air Force","fbs",14,1484
 401858272,2026,8,"regular","2026-10-24T02:30:00.000Z",TRUE,FALSE,24,"Stanford","fbs",31,1151,152,"NC State","fbs",28,1471
-401856728,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2,"Auburn","fbs",17,1699,99,"LSU","fbs",38,1913
+401856728,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2,"Auburn","fbs",17,1698,99,"LSU","fbs",38,1912
 401856840,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2132,"Cincinnati","fbs",37,1466,2641,"Texas Tech","fbs",24,1891
-401856841,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",20,1628,277,"West Virginia","fbs",24,1341
-401858270,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",59,1699,25,"California","fbs",20,1296
+401856841,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",20,1626,277,"West Virginia","fbs",24,1346
+401858270,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",59,1700,25,"California","fbs",20,1296
 401858274,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2390,"Miami","fbs",52,1982,221,"Pittsburgh","fbs",23,1624
 401858496,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,130,"Michigan","fbs",6,1721,84,"Indiana","fbs",13,2089
 401858498,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",42,1720,164,"Rutgers","fbs",14,1390
-401862809,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",51,1240,242,"Rice","fbs",49,1128
+401862809,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",51,1240,242,"Rice","fbs",49,1127
 401866450,2026,8,"regular","2026-10-24T16:00:00.000Z",TRUE,FALSE,2649,"Toledo","fbs",45,1548,2711,"Western Michigan","fbs",38,1486
-401856834,2026,8,"regular","2026-10-24T17:00:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",25,1594,239,"Baylor","fbs",24,1615
+401856834,2026,8,"regular","2026-10-24T17:00:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",25,1592,239,"Baylor","fbs",24,1617
 401866446,2026,8,"regular","2026-10-24T17:00:00.000Z",TRUE,FALSE,2309,"Kent State","fbs",35,1007,2006,"Akron","fbs",20,868
 401866476,2026,8,"regular","2026-10-24T17:00:00.000Z",TRUE,FALSE,2117,"Central Michigan","fbs",27,1223,193,"Miami (OH)","fbs",28,1259
 401858495,2026,8,"regular","2026-10-24T19:00:00.000Z",TRUE,FALSE,356,"Illinois","fbs",21,1536,2483,"Oregon","fbs",10,1831
 401856727,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,333,"Alabama","fbs",31,1934,245,"Texas A&M","fbs",20,1733
-401856730,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",15,1558,201,"Oklahoma","fbs",23,1716
+401856730,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",15,1558,201,"Oklahoma","fbs",23,1713
 401856731,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2579,"South Carolina","fbs",27,1699,2633,"Tennessee","fbs",24,1832
-401856835,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",39,1445,252,"BYU","fbs",31,1740
+401856835,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",39,1444,252,"BYU","fbs",31,1739
 401858273,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",27,1478,103,"Boston College","fbs",49,1402
 401858497,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,135,"Minnesota","fbs",13,1427,2294,"Iowa","fbs",10,1853
-401858499,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,26,"UCLA","fbs",28,1690,127,"Michigan State","fbs",10,1463
+401858499,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,26,"UCLA","fbs",28,1690,127,"Michigan State","fbs",10,1464
 401862810,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2426,"Navy","fbs",39,1493,249,"North Texas","fbs",49,1669
 401864526,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2459,"Northern Illinois","fbs",21,1139,62,"Hawai'i","fbs",56,1344
 401866447,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2050,"Ball State","fbs",34,1065,16,"Sacramento State","fbs",17,1019
 401866448,2026,8,"regular","2026-10-24T19:30:00.000Z",TRUE,FALSE,2084,"Buffalo","fbs",31,1360,189,"Bowling Green","fbs",24,1234
-401856839,2026,8,"regular","2026-10-24T19:45:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",28,1435,2306,"Kansas State","fbs",17,1637
+401856839,2026,8,"regular","2026-10-24T19:45:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",28,1438,2306,"Kansas State","fbs",17,1636
 401866449,2026,8,"regular","2026-10-24T20:00:00.000Z",TRUE,FALSE,195,"Ohio","fbs",24,1430,2199,"Eastern Michigan","fbs",20,1216
 401871094,2026,8,"regular","2026-10-24T20:00:00.000Z",TRUE,FALSE,2653,"Troy","fbs",14,1359,2433,"UL Monroe","fbs",21,991
 401864528,2026,8,"regular","2026-10-24T21:00:00.000Z",TRUE,FALSE,2440,"Nevada","fbs",28,1420,23,"San José State","fbs",13,1380
@@ -554,47 +554,47 @@
 401860907,2026,8,"regular","2026-10-24T22:00:00.000Z",TRUE,FALSE,265,"Washington State","fbs",10,1446,68,"Boise State","fbs",31,1691
 401860905,2026,8,"regular","2026-10-24T22:30:00.000Z",TRUE,FALSE,36,"Colorado State","fbs",56,1155,21,"San Diego State","fbs",49,1261
 401856836,2026,8,"regular","2026-10-24T23:00:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",57,1375,38,"Colorado","fbs",24,1353
-401858276,2026,8,"regular","2026-10-24T23:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",16,1541,259,"Virginia Tech","fbs",20,1507
+401858276,2026,8,"regular","2026-10-24T23:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",16,1542,259,"Virginia Tech","fbs",20,1507
 401869935,2026,8,"regular","2026-10-24T23:00:00.000Z",TRUE,FALSE,2032,"Arkansas State","fbs",38,1321,2247,"Georgia State","fbs",32,1376
 401856729,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",34,1599,238,"Vanderbilt","fbs",17,1577
-401856732,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,251,"Texas","fbs",34,1890,145,"Ole Miss","fbs",27,1935
+401856732,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,251,"Texas","fbs",34,1893,145,"Ole Miss","fbs",27,1934
 401856838,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,12,"Arizona","fbs",39,1719,66,"Iowa State","fbs",3,1643
-401858275,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",30,1470,183,"Syracuse","fbs",31,1319
-401858500,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",24,1656,30,"USC","fbs",7,1804
+401858275,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",30,1472,183,"Syracuse","fbs",31,1319
+401858500,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",24,1661,30,"USC","fbs",7,1804
 401860906,2026,8,"regular","2026-10-24T23:30:00.000Z",TRUE,FALSE,326,"Texas State","fbs",20,1567,328,"Utah State","fbs",17,1362
 401862811,2026,8,"regular","2026-10-25T00:00:00.000Z",TRUE,FALSE,2655,"Tulane","fbs",19,1558,2636,"UTSA","fbs",42,1523
-401864527,2026,8,"regular","2026-10-25T02:00:00.000Z",TRUE,FALSE,167,"New Mexico","fbs",21,1677,2449,"North Dakota State","fbs",16,1634
+401864527,2026,8,"regular","2026-10-25T02:00:00.000Z",TRUE,FALSE,167,"New Mexico","fbs",21,1678,2449,"North Dakota State","fbs",16,1634
 401856837,2026,8,"regular","2026-10-25T02:15:00.000Z",TRUE,FALSE,254,"Utah","fbs",21,1901,248,"Houston","fbs",13,1610
-401871071,2026,9,"regular","2026-10-27T23:00:00.000Z",TRUE,FALSE,98,"Western Kentucky","fbs",21,1269,48,"Delaware","fbs",35,1371
+401871071,2026,9,"regular","2026-10-27T23:00:00.000Z",TRUE,FALSE,98,"Western Kentucky","fbs",21,1269,48,"Delaware","fbs",35,1370
 401871072,2026,9,"regular","2026-10-28T00:00:00.000Z",TRUE,FALSE,2623,"Missouri State","fbs",24,1187,2534,"Sam Houston","fbs",3,1104
-401871058,2026,9,"regular","2026-10-28T23:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",28,1172,338,"Kennesaw State","fbs",44,1264
+401871058,2026,9,"regular","2026-10-28T23:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",28,1171,338,"Kennesaw State","fbs",44,1264
 401871057,2026,9,"regular","2026-10-29T00:00:00.000Z",TRUE,FALSE,166,"New Mexico State","fbs",0,1249,55,"Jacksonville State","fbs",24,1430
 401862812,2026,9,"regular","2026-10-29T23:30:00.000Z",TRUE,FALSE,249,"North Texas","fbs",48,1675,2226,"Florida Atlantic","fbs",41,1239
 401869963,2026,9,"regular","2026-10-29T23:30:00.000Z",TRUE,FALSE,256,"James Madison","fbs",21,1817,2653,"Troy","fbs",24,1314
 401862813,2026,9,"regular","2026-10-30T23:00:00.000Z",TRUE,FALSE,2429,"Charlotte","fbs",31,1026,2655,"Tulane","fbs",38,1493
-401856844,2026,9,"regular","2026-10-30T23:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",9,1477,239,"Baylor","fbs",41,1614
+401856844,2026,9,"regular","2026-10-30T23:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",9,1476,239,"Baylor","fbs",41,1616
 401866451,2026,9,"regular","2026-10-31T02:30:00.000Z",TRUE,FALSE,16,"Sacramento State","fbs",31,986,2309,"Kent State","fbs",10,1026
 401856842,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",34,1825,12,"Arizona","fbs",26,1811
 401858277,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,152,"NC State","fbs",31,1465,25,"California","fbs",10,1236
-401858278,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",30,1328,2567,"SMU","fbs",27,1759
-401858279,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,150,"Duke","fbs",47,1633,103,"Boston College","fbs",2,1468
-401858502,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",30,1846,275,"Wisconsin","fbs",0,1708
+401858278,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",30,1328,2567,"SMU","fbs",27,1760
+401858279,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,150,"Duke","fbs",47,1634,103,"Boston College","fbs",2,1468
+401858502,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",30,1846,275,"Wisconsin","fbs",0,1713
 401858503,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,120,"Maryland","fbs",17,1294,356,"Illinois","fbs",20,1580
-401859185,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,TRUE,2426,"Navy","fbs",13,1487,87,"Notre Dame","fbs",35,2082
+401859185,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,TRUE,2426,"Navy","fbs",13,1487,87,"Notre Dame","fbs",35,2077
 401862816,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,58,"South Florida","fbs",30,1613,5,"UAB","fbs",10,1396
 401866452,2026,9,"regular","2026-10-31T16:00:00.000Z",TRUE,FALSE,2711,"Western Michigan","fbs",23,1480,189,"Bowling Green","fbs",10,1231
 401858507,2026,9,"regular","2026-10-31T16:30:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",21,1354,130,"Michigan","fbs",28,1734
-401856735,2026,9,"regular","2026-10-31T16:45:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",45,1923,2,"Auburn","fbs",15,1669
+401856735,2026,9,"regular","2026-10-31T16:45:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",45,1922,2,"Auburn","fbs",15,1668
 401871096,2026,9,"regular","2026-10-31T17:00:00.000Z",TRUE,FALSE,295,"Old Dominion","fbs",23,1171,276,"Marshall","fbs",36,1355
-401856846,2026,9,"regular","2026-10-31T18:00:00.000Z",TRUE,FALSE,38,"Colorado","fbs",27,1265,2306,"Kansas State","fbs",24,1601
+401856846,2026,9,"regular","2026-10-31T18:00:00.000Z",TRUE,FALSE,38,"Colorado","fbs",27,1265,2306,"Kansas State","fbs",24,1600
 401869944,2026,9,"regular","2026-10-31T18:00:00.000Z",TRUE,FALSE,2247,"Georgia State","fbs",20,1366,324,"Coastal Carolina","fbs",31,1277
 401861966,2026,9,"regular","2026-10-31T19:00:00.000Z",TRUE,FALSE,2005,"Air Force","fbs",35,1441,41,"UConn","fbs",26,1493
 401862815,2026,9,"regular","2026-10-31T19:00:00.000Z",TRUE,FALSE,151,"East Carolina","fbs",17,1433,218,"Temple","fbs",9,1298
 401871097,2026,9,"regular","2026-10-31T19:00:00.000Z",TRUE,FALSE,6,"South Alabama","fbs",20,1354,2348,"Louisiana Tech","fbs",35,1450
-401858283,2026,9,"regular","2026-10-31T19:15:00.000Z",TRUE,FALSE,97,"Louisville","fbs",52,1713,24,"Stanford","fbs",24,1157
-401856734,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,TRUE,61,"Georgia","fbs",27,2023,57,"Florida","fbs",8,1643
-401856843,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,252,"BYU","fbs",27,1708,9,"Arizona State","fbs",20,1471
-401856845,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,2628,"TCU","fbs",22,1601,2305,"Kansas","fbs",16,1595
+401858283,2026,9,"regular","2026-10-31T19:15:00.000Z",TRUE,FALSE,97,"Louisville","fbs",52,1714,24,"Stanford","fbs",24,1157
+401856734,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,TRUE,61,"Georgia","fbs",27,2022,57,"Florida","fbs",8,1643
+401856843,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,252,"BYU","fbs",27,1707,9,"Arizona State","fbs",20,1474
+401856845,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,2628,"TCU","fbs",22,1600,2305,"Kansas","fbs",16,1593
 401858501,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,84,"Indiana","fbs",23,2076,135,"Minnesota","fbs",16,1434
 401858505,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,2483,"Oregon","fbs",34,1787,77,"Northwestern","fbs",26,1756
 401860910,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,328,"Utah State","fbs",31,1364,36,"Colorado State","fbs",14,1171
@@ -602,18 +602,18 @@
 401871059,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,2335,"Liberty","fbs",49,1770,2229,"Florida International","fbs",10,1401
 401871095,2026,9,"regular","2026-10-31T19:30:00.000Z",TRUE,FALSE,2433,"UL Monroe","fbs",21,1036,2572,"Southern Miss","fbs",35,1197
 401856848,2026,9,"regular","2026-10-31T19:45:00.000Z",TRUE,FALSE,2132,"Cincinnati","fbs",25,1532,254,"Utah","fbs",49,1896
-401858284,2026,9,"regular","2026-10-31T19:45:00.000Z",TRUE,FALSE,154,"Wake Forest","fbs",51,1766,258,"Virginia","fbs",7,1581
-401864529,2026,9,"regular","2026-10-31T20:00:00.000Z",TRUE,FALSE,23,"San José State","fbs",16,1352,167,"New Mexico","fbs",21,1680
-401856736,2026,9,"regular","2026-10-31T20:15:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",25,1719,2579,"South Carolina","fbs",42,1702
+401858284,2026,9,"regular","2026-10-31T19:45:00.000Z",TRUE,FALSE,154,"Wake Forest","fbs",51,1766,258,"Virginia","fbs",7,1577
+401864529,2026,9,"regular","2026-10-31T20:00:00.000Z",TRUE,FALSE,23,"San José State","fbs",16,1352,167,"New Mexico","fbs",21,1681
+401856736,2026,9,"regular","2026-10-31T20:15:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",25,1716,2579,"South Carolina","fbs",42,1702
 401858506,2026,9,"regular","2026-10-31T20:15:00.000Z",TRUE,FALSE,213,"Penn State","fbs",31,1800,2509,"Purdue","fbs",17,1423
 401858508,2026,9,"regular","2026-10-31T20:15:00.000Z",TRUE,FALSE,26,"UCLA","fbs",27,1709,2440,"Nevada","fbs",0,1448
 401869846,2026,9,"regular","2026-10-31T22:30:00.000Z",TRUE,FALSE,290,"Georgia Southern","fbs",19,1374,2026,"App State","fbs",3,1310
 401856847,2026,9,"regular","2026-10-31T23:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",51,1551,197,"Oklahoma State","fbs",49,1463
-401858280,2026,9,"regular","2026-10-31T23:00:00.000Z",TRUE,FALSE,52,"Florida State","fbs",24,1609,228,"Clemson","fbs",36,1532
+401858280,2026,9,"regular","2026-10-31T23:00:00.000Z",TRUE,FALSE,52,"Florida State","fbs",24,1609,228,"Clemson","fbs",36,1533
 401860909,2026,9,"regular","2026-10-31T23:00:00.000Z",TRUE,FALSE,21,"San Diego State","fbs",26,1245,265,"Washington State","fbs",20,1419
-401856737,2026,9,"regular","2026-10-31T23:30:00.000Z",TRUE,FALSE,251,"Texas","fbs",31,1902,344,"Mississippi State","fbs",3,1555
+401856737,2026,9,"regular","2026-10-31T23:30:00.000Z",TRUE,FALSE,251,"Texas","fbs",31,1905,344,"Mississippi State","fbs",3,1555
 401858281,2026,9,"regular","2026-10-31T23:30:00.000Z",TRUE,FALSE,221,"Pittsburgh","fbs",34,1588,59,"Georgia Tech","fbs",11,1412
-401858282,2026,9,"regular","2026-10-31T23:30:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",35,1461,2390,"Miami","fbs",38,2018
+401858282,2026,9,"regular","2026-10-31T23:30:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",35,1463,2390,"Miami","fbs",38,2018
 401858509,2026,9,"regular","2026-10-31T23:30:00.000Z",TRUE,FALSE,30,"USC","fbs",30,1752,194,"Ohio State","fbs",18,2069
 401856733,2026,9,"regular","2026-10-31T23:45:00.000Z",TRUE,FALSE,8,"Arkansas","fbs",10,1515,142,"Missouri","fbs",34,1747
 401858504,2026,9,"regular","2026-11-01T00:00:00.000Z",TRUE,FALSE,158,"Nebraska","fbs",10,1767,264,"Washington","fbs",17,1704
@@ -628,58 +628,58 @@
 401866456,2026,10,"regular","2026-11-05T00:30:00.000Z",TRUE,TRUE,2199,"Eastern Michigan","fbs",7,1219,2117,"Central Michigan","fbs",35,1224
 401862817,2026,10,"regular","2026-11-06T00:30:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",60,1252,2636,"UTSA","fbs",29,1588
 401869964,2026,10,"regular","2026-11-06T01:00:00.000Z",TRUE,FALSE,2572,"Southern Miss","fbs",23,1214,256,"James Madison","fbs",54,1777
-401858288,2026,10,"regular","2026-11-07T00:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",51,1752,259,"Virginia Tech","fbs",28,1516
+401858288,2026,10,"regular","2026-11-07T00:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",51,1753,259,"Virginia Tech","fbs",28,1516
 401862818,2026,10,"regular","2026-11-07T00:30:00.000Z",TRUE,FALSE,151,"East Carolina","fbs",20,1437,58,"South Florida","fbs",17,1638
 401858510,2026,10,"regular","2026-11-07T01:00:00.000Z",TRUE,FALSE,356,"Illinois","fbs",24,1568,158,"Nebraska","fbs",13,1749
-401864533,2026,10,"regular","2026-11-07T02:00:00.000Z",TRUE,FALSE,2440,"Nevada","fbs",3,1408,167,"New Mexico","fbs",31,1667
-401856855,2026,10,"regular","2026-11-07T03:15:00.000Z",TRUE,FALSE,12,"Arizona","fbs",29,1800,2628,"TCU","fbs",28,1608
-401856743,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,142,"Missouri","fbs",20,1784,251,"Texas","fbs",34,1936
-401856849,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,254,"Utah","fbs",28,1919,252,"BYU","fbs",20,1705
-401856853,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",42,1687,66,"Iowa State","fbs",31,1550
-401858285,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",13,1335,228,"Clemson","fbs",18,1566
+401864533,2026,10,"regular","2026-11-07T02:00:00.000Z",TRUE,FALSE,2440,"Nevada","fbs",3,1408,167,"New Mexico","fbs",31,1668
+401856855,2026,10,"regular","2026-11-07T03:15:00.000Z",TRUE,FALSE,12,"Arizona","fbs",29,1800,2628,"TCU","fbs",28,1607
+401856743,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,142,"Missouri","fbs",20,1784,251,"Texas","fbs",34,1939
+401856849,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,254,"Utah","fbs",28,1919,252,"BYU","fbs",20,1704
+401856853,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,239,"Baylor","fbs",42,1689,66,"Iowa State","fbs",31,1550
+401858285,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",13,1335,228,"Clemson","fbs",18,1567
 401858289,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,103,"Boston College","fbs",24,1357,52,"Florida State","fbs",31,1575
-401858292,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,41,"UConn","fbs",21,1475,153,"North Carolina","fbs",38,1486
+401858292,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,41,"UConn","fbs",21,1475,153,"North Carolina","fbs",38,1488
 401858512,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,135,"Minnesota","fbs",20,1456,26,"UCLA","fbs",34,1749
 401862822,2026,10,"regular","2026-11-07T17:00:00.000Z",TRUE,FALSE,2655,"Tulane","fbs",10,1473,202,"Tulsa","fbs",60,1299
-401858286,2026,10,"regular","2026-11-07T17:30:00.000Z",TRUE,FALSE,152,"NC State","fbs",3,1492,150,"Duke","fbs",41,1744
+401858286,2026,10,"regular","2026-11-07T17:30:00.000Z",TRUE,FALSE,152,"NC State","fbs",3,1492,150,"Duke","fbs",41,1745
 401858515,2026,10,"regular","2026-11-07T17:30:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",29,1425,120,"Maryland","fbs",34,1306
-401856738,2026,10,"regular","2026-11-07T17:45:00.000Z",TRUE,FALSE,2,"Auburn","fbs",26,1619,8,"Arkansas","fbs",23,1478
-401856854,2026,10,"regular","2026-11-07T18:00:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",28,1595,197,"Oklahoma State","fbs",66,1464
+401856738,2026,10,"regular","2026-11-07T17:45:00.000Z",TRUE,FALSE,2,"Auburn","fbs",26,1618,8,"Arkansas","fbs",23,1478
+401856854,2026,10,"regular","2026-11-07T18:00:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",28,1594,197,"Oklahoma State","fbs",66,1464
 401869945,2026,10,"regular","2026-11-07T18:00:00.000Z",TRUE,FALSE,324,"Coastal Carolina","fbs",8,1309,295,"Old Dominion","fbs",21,1159
 401869927,2026,10,"regular","2026-11-07T19:30:00.000Z",TRUE,FALSE,2026,"App State","fbs",23,1282,2247,"Georgia State","fbs",39,1334
 401856744,2026,10,"regular","2026-11-07T20:00:00.000Z",TRUE,FALSE,2579,"South Carolina","fbs",17,1745,245,"Texas A&M","fbs",9,1728
 401869936,2026,10,"regular","2026-11-07T20:00:00.000Z",TRUE,FALSE,2032,"Arkansas State","fbs",17,1331,2433,"UL Monroe","fbs",19,1019
-401871073,2026,10,"regular","2026-11-07T20:00:00.000Z",TRUE,FALSE,338,"Kennesaw State","fbs",42,1293,48,"Delaware","fbs",40,1393
-401856740,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",13,1943,333,"Alabama","fbs",31,1939
+401871073,2026,10,"regular","2026-11-07T20:00:00.000Z",TRUE,FALSE,338,"Kennesaw State","fbs",42,1293,48,"Delaware","fbs",40,1392
+401856740,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",13,1942,333,"Alabama","fbs",31,1939
 401856851,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,248,"Houston","fbs",31,1615,2132,"Cincinnati","fbs",24,1509
 401858290,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,154,"Wake Forest","fbs",77,1877,2771,"Merrimack","fcs",0,
 401858514,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,194,"Ohio State","fbs",28,2019,2483,"Oregon","fbs",41,1797
 401858516,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,264,"Washington","fbs",25,1722,213,"Penn State","fbs",28,1798
 401862819,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,5,"UAB","fbs",23,1371,2429,"Charlotte","fbs",12,1046
-401862820,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,2426,"Navy","fbs",42,1496,218,"Temple","fbs",35,1294
+401862820,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,2426,"Navy","fbs",42,1490,218,"Temple","fbs",35,1294
 401869951,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,290,"Georgia Southern","fbs",49,1402,276,"Marshall","fbs",13,1367
-401871076,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",51,1143,98,"Western Kentucky","fbs",42,1247
-401856850,2026,10,"regular","2026-11-07T20:45:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",32,1588,2116,"UCF","fbs",33,1404
-401862821,2026,10,"regular","2026-11-07T21:00:00.000Z",TRUE,FALSE,249,"North Texas","fbs",52,1662,242,"Rice","fbs",23,1129
+401871076,2026,10,"regular","2026-11-07T20:30:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",51,1142,98,"Western Kentucky","fbs",42,1247
+401856850,2026,10,"regular","2026-11-07T20:45:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",32,1586,2116,"UCF","fbs",33,1403
+401862821,2026,10,"regular","2026-11-07T21:00:00.000Z",TRUE,FALSE,249,"North Texas","fbs",52,1662,242,"Rice","fbs",23,1128
 401864534,2026,10,"regular","2026-11-07T21:00:00.000Z",TRUE,FALSE,23,"San José State","fbs",30,1365,2459,"Northern Illinois","fbs",19,1077
 401871074,2026,10,"regular","2026-11-07T21:00:00.000Z",TRUE,FALSE,2229,"Florida International","fbs",23,1337,2623,"Missouri State","fbs",20,1228
 401871098,2026,10,"regular","2026-11-07T21:00:00.000Z",TRUE,FALSE,2653,"Troy","fbs",17,1354,2348,"Louisiana Tech","fbs",41,1475
 401856742,2026,10,"regular","2026-11-07T21:15:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",23,1521,238,"Vanderbilt","fbs",25,1542
-401858517,2026,10,"regular","2026-11-07T21:15:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",31,1645,164,"Rutgers","fbs",10,1368
+401858517,2026,10,"regular","2026-11-07T21:15:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",31,1649,164,"Rutgers","fbs",10,1368
 401869968,2026,10,"regular","2026-11-07T22:00:00.000Z",TRUE,FALSE,309,"Louisiana","fbs",28,1494,6,"South Alabama","fbs",26,1329
 401860911,2026,10,"regular","2026-11-07T23:00:00.000Z",TRUE,FALSE,36,"Colorado State","fbs",38,1152,68,"Boise State","fbs",64,1714
 401856745,2026,10,"regular","2026-11-07T23:15:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",34,1829,96,"Kentucky","fbs",6,1634
 401871075,2026,10,"regular","2026-11-08T00:00:00.000Z",TRUE,FALSE,55,"Jacksonville State","fbs",47,1473,2534,"Sam Houston","fbs",14,1063
-401856741,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",7,1973,61,"Georgia","fbs",42,2037
-401856852,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",20,1474,38,"Colorado","fbs",10,1271
-401858287,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",17,1374,97,"Louisville","fbs",44,1726
-401858291,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",31,2073,2390,"Miami","fbs",24,1993
-401858511,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,130,"Michigan","fbs",6,1720,127,"Michigan State","fbs",15,1444
-401858513,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",10,1746,2294,"Iowa","fbs",24,1909
+401856741,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",7,1972,61,"Georgia","fbs",42,2030
+401856852,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",20,1477,38,"Colorado","fbs",10,1271
+401858287,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",17,1374,97,"Louisville","fbs",44,1727
+401858291,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",31,2074,2390,"Miami","fbs",24,1993
+401858511,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,130,"Michigan","fbs",6,1720,127,"Michigan State","fbs",15,1445
+401858513,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",10,1746,2294,"Iowa","fbs",24,1910
 401862823,2026,10,"regular","2026-11-08T00:30:00.000Z",TRUE,FALSE,349,"Army","fbs",21,1507,2005,"Air Force","fbs",24,1459
-401856739,2026,10,"regular","2026-11-08T00:45:00.000Z",TRUE,FALSE,57,"Florida","fbs",7,1629,201,"Oklahoma","fbs",23,1676
+401856739,2026,10,"regular","2026-11-08T00:45:00.000Z",TRUE,FALSE,57,"Florida","fbs",7,1635,201,"Oklahoma","fbs",23,1673
 401870795,2026,10,"regular","2026-11-08T01:00:00.000Z",TRUE,FALSE,166,"New Mexico State","fbs",14,1206,2335,"Liberty","fbs",30,1834
-401856856,2026,10,"regular","2026-11-08T02:30:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",53,1836,277,"West Virginia","fbs",48,1368
+401856856,2026,10,"regular","2026-11-08T02:30:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",53,1836,277,"West Virginia","fbs",48,1372
 401860913,2026,10,"regular","2026-11-08T02:30:00.000Z",TRUE,FALSE,328,"Utah State","fbs",17,1383,278,"Fresno State","fbs",10,1661
 401864532,2026,10,"regular","2026-11-08T02:30:00.000Z",TRUE,FALSE,2638,"UTEP","fbs",14,995,62,"Hawai'i","fbs",17,1418
 401860912,2026,10,"regular","2026-11-08T03:30:00.000Z",TRUE,FALSE,204,"Oregon State","fbs",21,1578,326,"Texas State","fbs",42,1569
@@ -688,60 +688,60 @@
 401866459,2026,11,"regular","2026-11-11T00:00:00.000Z",TRUE,FALSE,189,"Bowling Green","fbs",33,1225,2309,"Kent State","fbs",28,972
 401866460,2026,11,"regular","2026-11-11T01:00:00.000Z",TRUE,FALSE,193,"Miami (OH)","fbs",34,1260,195,"Ohio","fbs",17,1401
 401866461,2026,11,"regular","2026-11-12T00:30:00.000Z",TRUE,FALSE,2050,"Ball State","fbs",7,1098,2084,"Buffalo","fbs",28,1361
-401866462,2026,11,"regular","2026-11-12T00:30:00.000Z",TRUE,FALSE,2117,"Central Michigan","fbs",28,1292,16,"Sacramento State","fbs",7,1063
+401866462,2026,11,"regular","2026-11-12T00:30:00.000Z",TRUE,FALSE,2117,"Central Michigan","fbs",28,1299,16,"Sacramento State","fbs",7,1063
 401866463,2026,11,"regular","2026-11-12T00:30:00.000Z",TRUE,FALSE,2649,"Toledo","fbs",24,1531,113,"Massachusetts","fbs",0,1122
 401862824,2026,11,"regular","2026-11-13T01:00:00.000Z",TRUE,FALSE,58,"South Florida","fbs",41,1634,235,"Memphis","fbs",52,1686
 401869969,2026,11,"regular","2026-11-13T02:00:00.000Z",TRUE,FALSE,2433,"UL Monroe","fbs",21,1040,309,"Louisiana","fbs",42,1492
 401858293,2026,11,"regular","2026-11-14T00:00:00.000Z",TRUE,FALSE,221,"Pittsburgh","fbs",10,1626,52,"Florida State","fbs",16,1572
 401858526,2026,11,"regular","2026-11-14T02:00:00.000Z",TRUE,FALSE,26,"UCLA","fbs",22,1754,356,"Illinois","fbs",14,1602
 401856860,2026,11,"regular","2026-11-14T03:15:00.000Z",TRUE,FALSE,38,"Colorado","fbs",42,1268,248,"Houston","fbs",32,1619
-401856859,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",41,1540,2132,"Cincinnati","fbs",13,1505
-401858296,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,2390,"Miami","fbs",36,1988,150,"Duke","fbs",25,1822
+401856859,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",41,1541,2132,"Cincinnati","fbs",13,1505
+401858296,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,2390,"Miami","fbs",36,1988,150,"Duke","fbs",25,1823
 401858300,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,152,"NC State","fbs",31,1414,183,"Syracuse","fbs",34,1342
-401858301,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",7,1783,154,"Wake Forest","fbs",49,1871
-401858520,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,120,"Maryland","fbs",24,1323,275,"Wisconsin","fbs",21,1667
+401858301,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,2567,"SMU","fbs",7,1784,154,"Wake Forest","fbs",49,1870
+401858520,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,120,"Maryland","fbs",24,1323,275,"Wisconsin","fbs",21,1671
 401858522,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,194,"Ohio State","fbs",28,1967,77,"Northwestern","fbs",19,1730
 401861967,2026,11,"regular","2026-11-14T17:00:00.000Z",TRUE,FALSE,41,"UConn","fbs",46,1435,256,"James Madison","fbs",22,1798
-401858297,2026,11,"regular","2026-11-14T17:30:00.000Z",TRUE,FALSE,228,"Clemson","fbs",6,1559,59,"Georgia Tech","fbs",20,1342
+401858297,2026,11,"regular","2026-11-14T17:30:00.000Z",TRUE,FALSE,228,"Clemson","fbs",6,1560,59,"Georgia Tech","fbs",20,1342
 401858525,2026,11,"regular","2026-11-14T17:30:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",0,1346,158,"Nebraska","fbs",31,1715
 401856889,2026,11,"regular","2026-11-14T17:45:00.000Z",TRUE,FALSE,238,"Vanderbilt","fbs",6,1544,333,"Alabama","fbs",21,1984
 401862825,2026,11,"regular","2026-11-14T18:00:00.000Z",TRUE,FALSE,2429,"Charlotte","fbs",16,1049,151,"East Carolina","fbs",17,1441
 401862829,2026,11,"regular","2026-11-14T18:00:00.000Z",TRUE,FALSE,218,"Temple","fbs",10,1295,5,"UAB","fbs",36,1368
 401869937,2026,11,"regular","2026-11-14T18:00:00.000Z",TRUE,FALSE,324,"Coastal Carolina","fbs",28,1265,2032,"Arkansas State","fbs",21,1310
-401856862,2026,11,"regular","2026-11-14T19:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",20,1613,2306,"Kansas State","fbs",10,1462
+401856862,2026,11,"regular","2026-11-14T19:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",20,1612,2306,"Kansas State","fbs",10,1461
 401870769,2026,11,"regular","2026-11-14T19:00:00.000Z",TRUE,FALSE,2534,"Sam Houston","fbs",7,1021,338,"Kennesaw State","fbs",26,1295
 401856888,2026,11,"regular","2026-11-14T20:00:00.000Z",TRUE,FALSE,245,"Texas A&M","fbs",7,1717,2633,"Tennessee","fbs",22,1879
 401870796,2026,11,"regular","2026-11-14T20:00:00.000Z",TRUE,FALSE,2623,"Missouri State","fbs",27,1228,166,"New Mexico State","fbs",21,1225
-401871060,2026,11,"regular","2026-11-14T20:00:00.000Z",TRUE,FALSE,48,"Delaware","fbs",24,1391,2229,"Florida International","fbs",16,1337
-401856861,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",14,1380,2305,"Kansas","fbs",37,1577
-401856883,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",48,2130,142,"Missouri","fbs",21,1767
-401858294,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",41,2078,103,"Boston College","fbs",7,1360
-401858295,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,258,"Virginia","fbs",36,1476,25,"California","fbs",7,1209
+401871060,2026,11,"regular","2026-11-14T20:00:00.000Z",TRUE,FALSE,48,"Delaware","fbs",24,1390,2229,"Florida International","fbs",16,1337
+401856861,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",14,1384,2305,"Kansas","fbs",37,1576
+401856883,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",48,2124,142,"Missouri","fbs",21,1767
+401858294,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",41,2079,103,"Boston College","fbs",7,1360
+401858295,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,258,"Virginia","fbs",36,1473,25,"California","fbs",7,1209
 401858518,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,84,"Indiana","fbs",27,2054,30,"USC","fbs",13,1802
 401858523,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,2483,"Oregon","fbs",31,1849,130,"Michigan","fbs",7,1677
 401864536,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,2459,"Northern Illinois","fbs",7,1078,2440,"Nevada","fbs",28,1362
 401869952,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,2247,"Georgia State","fbs",17,1367,290,"Georgia Southern","fbs",34,1499
 401870752,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,98,"Western Kentucky","fbs",34,1225,55,"Jacksonville State","fbs",24,1515
-401871061,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,2335,"Liberty","fbs",28,1815,2393,"Middle Tennessee","fbs",23,1165
+401871061,2026,11,"regular","2026-11-14T20:30:00.000Z",TRUE,FALSE,2335,"Liberty","fbs",28,1815,2393,"Middle Tennessee","fbs",23,1164
 401860916,2026,11,"regular","2026-11-14T21:00:00.000Z",TRUE,FALSE,326,"Texas State","fbs",37,1624,278,"Fresno State","fbs",35,1634
-401856886,2026,11,"regular","2026-11-14T21:15:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",9,1519,2,"Auburn","fbs",41,1618
-401862828,2026,11,"regular","2026-11-14T21:30:00.000Z",TRUE,FALSE,242,"Rice","fbs",17,1111,2655,"Tulane","fbs",20,1283
+401856886,2026,11,"regular","2026-11-14T21:15:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",9,1519,2,"Auburn","fbs",41,1617
+401862828,2026,11,"regular","2026-11-14T21:30:00.000Z",TRUE,FALSE,242,"Rice","fbs",17,1110,2655,"Tulane","fbs",20,1283
 401871099,2026,11,"regular","2026-11-14T22:00:00.000Z",TRUE,FALSE,2348,"Louisiana Tech","fbs",63,1524,2572,"Southern Miss","fbs",31,1193
-401856857,2026,11,"regular","2026-11-14T22:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",13,1415,9,"Arizona State","fbs",26,1477
-401858521,2026,11,"regular","2026-11-14T22:30:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",14,1487,264,"Washington","fbs",21,1722
+401856857,2026,11,"regular","2026-11-14T22:30:00.000Z",TRUE,FALSE,2116,"UCF","fbs",13,1413,9,"Arizona State","fbs",26,1480
+401858521,2026,11,"regular","2026-11-14T22:30:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",14,1488,264,"Washington","fbs",21,1722
 401860914,2026,11,"regular","2026-11-14T23:00:00.000Z",TRUE,FALSE,68,"Boise State","fbs",46,1722,204,"Oregon State","fbs",41,1523
 401869928,2026,11,"regular","2026-11-14T23:00:00.000Z",TRUE,FALSE,276,"Marshall","fbs",16,1270,2026,"App State","fbs",20,1249
-401856884,2026,11,"regular","2026-11-14T23:15:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",14,1584,57,"Florida","fbs",21,1596
-401856858,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,252,"BYU","fbs",28,1706,239,"Baylor","fbs",7,1697
-401858298,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",14,1526,97,"Louisville","fbs",16,1758
+401856884,2026,11,"regular","2026-11-14T23:15:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",14,1584,57,"Florida","fbs",21,1601
+401856858,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,252,"BYU","fbs",28,1705,239,"Baylor","fbs",7,1698
+401858298,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",14,1528,97,"Louisville","fbs",16,1759
 401858524,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,213,"Penn State","fbs",42,1798,135,"Minnesota","fbs",14,1451
 401864538,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,2005,"Air Force","fbs",24,1466,23,"San José State","fbs",3,1364
 401871100,2026,11,"regular","2026-11-15T00:00:00.000Z",TRUE,FALSE,6,"South Alabama","fbs",27,1331,2653,"Troy","fbs",14,1305
 401862826,2026,11,"regular","2026-11-15T00:15:00.000Z",TRUE,FALSE,202,"Tulsa","fbs",38,1489,2226,"Florida Atlantic","fbs",21,1383
-401856885,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",21,1898,251,"Texas","fbs",22,1953
+401856885,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,99,"LSU","fbs",21,1897,251,"Texas","fbs",22,1956
 401858299,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,259,"Virginia Tech","fbs",22,1485,24,"Stanford","fbs",40,1144
-401858519,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",28,1925,2509,"Purdue","fbs",7,1408
-401864539,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,167,"New Mexico","fbs",17,1713,2439,"UNLV","fbs",21,1457
+401858519,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",28,1926,2509,"Purdue","fbs",7,1408
+401864539,2026,11,"regular","2026-11-15T00:30:00.000Z",TRUE,FALSE,167,"New Mexico","fbs",17,1714,2439,"UNLV","fbs",21,1457
 401856882,2026,11,"regular","2026-11-15T00:45:00.000Z",TRUE,FALSE,8,"Arkansas","fbs",34,1479,2579,"South Carolina","fbs",6,1756
 401862827,2026,11,"regular","2026-11-15T02:00:00.000Z",TRUE,FALSE,2636,"UTSA","fbs",35,1457,249,"North Texas","fbs",16,1680
 401856863,2026,11,"regular","2026-11-15T02:30:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",27,1597,2641,"Texas Tech","fbs",52,1824
@@ -750,194 +750,194 @@
 401856864,2026,11,"regular","2026-11-15T03:30:00.000Z",TRUE,FALSE,12,"Arizona","fbs",39,1795,254,"Utah","fbs",40,1918
 401860917,2026,11,"regular","2026-11-15T03:30:00.000Z",TRUE,FALSE,265,"Washington State","fbs",73,1403,36,"Colorado State","fbs",7,1144
 401864537,2026,11,"regular","2026-11-15T04:00:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",13,1399,2449,"North Dakota State","fbs",21,1628
-401856887,2026,11,"regular","2026-11-15T18:00:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",24,1709,145,"Ole Miss","fbs",17,1880
-401866465,2026,12,"regular","2026-11-17T23:00:00.000Z",TRUE,FALSE,2711,"Western Michigan","fbs",34,1495,2199,"Eastern Michigan","fbs",27,1151
+401856887,2026,11,"regular","2026-11-15T18:00:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",24,1707,145,"Ole Miss","fbs",17,1878
+401866465,2026,12,"regular","2026-11-17T23:00:00.000Z",TRUE,FALSE,2711,"Western Michigan","fbs",34,1495,2199,"Eastern Michigan","fbs",27,1144
 401866464,2026,12,"regular","2026-11-18T00:00:00.000Z",TRUE,FALSE,195,"Ohio","fbs",35,1350,2050,"Ball State","fbs",28,1073
 401866466,2026,12,"regular","2026-11-18T00:00:00.000Z",TRUE,FALSE,2309,"Kent State","fbs",3,977,193,"Miami (OH)","fbs",20,1311
 401866467,2026,12,"regular","2026-11-19T00:00:00.000Z",TRUE,FALSE,113,"Massachusetts","fbs",33,1105,2006,"Akron","fbs",34,866
-401866469,2026,12,"regular","2026-11-19T00:30:00.000Z",TRUE,FALSE,2084,"Buffalo","fbs",40,1386,2117,"Central Michigan","fbs",21,1319
-401862830,2026,12,"regular","2026-11-20T00:30:00.000Z",TRUE,FALSE,218,"Temple","fbs",27,1234,242,"Rice","fbs",31,1117
-401856869,2026,12,"regular","2026-11-20T23:00:00.000Z",TRUE,FALSE,2116,"UCF","fbs",48,1392,66,"Iowa State","fbs",17,1609
-401858303,2026,12,"regular","2026-11-21T00:30:00.000Z",TRUE,FALSE,150,"Duke","fbs",10,1814,228,"Clemson","fbs",20,1504
+401866469,2026,12,"regular","2026-11-19T00:30:00.000Z",TRUE,FALSE,2084,"Buffalo","fbs",40,1386,2117,"Central Michigan","fbs",21,1325
+401862830,2026,12,"regular","2026-11-20T00:30:00.000Z",TRUE,FALSE,218,"Temple","fbs",27,1234,242,"Rice","fbs",31,1116
+401856869,2026,12,"regular","2026-11-20T23:00:00.000Z",TRUE,FALSE,2116,"UCF","fbs",48,1390,66,"Iowa State","fbs",17,1610
+401858303,2026,12,"regular","2026-11-21T00:30:00.000Z",TRUE,FALSE,150,"Duke","fbs",10,1815,228,"Clemson","fbs",20,1505
 401866468,2026,12,"regular","2026-11-21T00:30:00.000Z",TRUE,FALSE,2649,"Toledo","fbs",19,1548,189,"Bowling Green","fbs",0,1220
-401858529,2026,12,"regular","2026-11-21T01:00:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",7,1491,2483,"Oregon","fbs",45,1890
+401858529,2026,12,"regular","2026-11-21T01:00:00.000Z",TRUE,FALSE,127,"Michigan State","fbs",7,1492,2483,"Oregon","fbs",45,1890
 401864545,2026,12,"regular","2026-11-21T01:00:00.000Z",TRUE,FALSE,2005,"Air Force","fbs",52,1505,2638,"UTEP","fbs",3,1020
-401864542,2026,12,"regular","2026-11-21T02:00:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",17,1377,167,"New Mexico","fbs",24,1688
-401856748,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,57,"Florida","fbs",34,1608,238,"Vanderbilt","fbs",27,1549
+401864542,2026,12,"regular","2026-11-21T02:00:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",17,1377,167,"New Mexico","fbs",24,1689
+401856748,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,57,"Florida","fbs",34,1613,238,"Vanderbilt","fbs",27,1549
 401856749,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",59,1866,2747,"Wofford","fcs",17,
-401856866,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",29,1615,252,"BYU","fbs",31,1755
+401856866,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2305,"Kansas","fbs",29,1614,252,"BYU","fbs",31,1754
 401856867,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2132,"Cincinnati","fbs",35,1436,38,"Colorado","fbs",28,1313
 401858309,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,103,"Boston College","fbs",27,1348,183,"Syracuse","fbs",15,1351
-401858310,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",29,1397,154,"Wake Forest","fbs",50,1986
+401858310,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,59,"Georgia Tech","fbs",29,1397,154,"Wake Forest","fbs",50,1985
 401858530,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,135,"Minnesota","fbs",20,1417,77,"Northwestern","fbs",17,1731
 401858531,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,158,"Nebraska","fbs",31,1757,194,"Ohio State","fbs",28,1966
-401858533,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",10,1407,275,"Wisconsin","fbs",42,1661
+401858533,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2509,"Purdue","fbs",10,1407,275,"Wisconsin","fbs",42,1665
 401862831,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,349,"Army","fbs",6,1500,151,"East Carolina","fbs",10,1425
-401862834,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2426,"Navy","fbs",38,1495,235,"Memphis","fbs",34,1705
+401862834,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2426,"Navy","fbs",38,1489,235,"Memphis","fbs",34,1705
 401862835,2026,12,"regular","2026-11-21T17:00:00.000Z",TRUE,FALSE,2655,"Tulane","fbs",28,1277,249,"North Texas","fbs",24,1612
-401858305,2026,12,"regular","2026-11-21T17:30:00.000Z",TRUE,FALSE,258,"Virginia","fbs",41,1522,153,"North Carolina","fbs",24,1535
+401858305,2026,12,"regular","2026-11-21T17:30:00.000Z",TRUE,FALSE,258,"Virginia","fbs",41,1519,153,"North Carolina","fbs",24,1537
 401856750,2026,12,"regular","2026-11-21T18:00:00.000Z",TRUE,FALSE,344,"Mississippi State","fbs",34,1430,2635,"Tennessee Tech","fcs",16,
-401856868,2026,12,"regular","2026-11-21T18:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",31,1342,248,"Houston","fbs",34,1574
+401856868,2026,12,"regular","2026-11-21T18:00:00.000Z",TRUE,FALSE,277,"West Virginia","fbs",31,1346,248,"Houston","fbs",34,1574
 401871080,2026,12,"regular","2026-11-21T18:00:00.000Z",TRUE,FALSE,2335,"Liberty","fbs",45,1797,98,"Western Kentucky","fbs",14,1265
 401856746,2026,12,"regular","2026-11-21T19:00:00.000Z",TRUE,FALSE,333,"Alabama","fbs",47,2002,236,"Chattanooga","fcs",0,
 401862832,2026,12,"regular","2026-11-21T19:00:00.000Z",TRUE,FALSE,202,"Tulsa","fbs",42,1516,2429,"Charlotte","fbs",14,1065
 401871079,2026,12,"regular","2026-11-21T19:00:00.000Z",TRUE,FALSE,55,"Jacksonville State","fbs",25,1475,2623,"Missouri State","fbs",20,1235
-401871081,2026,12,"regular","2026-11-21T19:00:00.000Z",TRUE,FALSE,2534,"Sam Houston","fbs",28,1002,2393,"Middle Tennessee","fbs",31,1183
-401858527,2026,12,"regular","2026-11-21T19:30:00.000Z",TRUE,FALSE,356,"Illinois","fbs",17,1599,2294,"Iowa","fbs",34,1926
+401871081,2026,12,"regular","2026-11-21T19:00:00.000Z",TRUE,FALSE,2534,"Sam Houston","fbs",28,1002,2393,"Middle Tennessee","fbs",31,1182
+401858527,2026,12,"regular","2026-11-21T19:30:00.000Z",TRUE,FALSE,356,"Illinois","fbs",17,1599,2294,"Iowa","fbs",34,1927
 401862833,2026,12,"regular","2026-11-21T19:30:00.000Z",TRUE,FALSE,2226,"Florida Atlantic","fbs",35,1356,58,"South Florida","fbs",14,1615
 401869929,2026,12,"regular","2026-11-21T19:30:00.000Z",TRUE,FALSE,2026,"App State","fbs",17,1257,2433,"UL Monroe","fbs",16,1033
 401869946,2026,12,"regular","2026-11-21T20:00:00.000Z",TRUE,FALSE,309,"Louisiana","fbs",38,1499,324,"Coastal Carolina","fbs",24,1277
-401871077,2026,12,"regular","2026-11-21T20:00:00.000Z",TRUE,FALSE,166,"New Mexico State","fbs",30,1218,48,"Delaware","fbs",42,1400
+401871077,2026,12,"regular","2026-11-21T20:00:00.000Z",TRUE,FALSE,166,"New Mexico State","fbs",30,1218,48,"Delaware","fbs",42,1399
 401871078,2026,12,"regular","2026-11-21T20:00:00.000Z",TRUE,FALSE,338,"Kennesaw State","fbs",35,1314,2229,"Florida International","fbs",24,1328
 401856747,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,2,"Auburn","fbs",59,1707,2535,"Samford","fcs",17,
 401856754,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,2633,"Tennessee","fbs",27,1898,99,"LSU","fbs",13,1899
-401856755,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,251,"Texas","fbs",45,1952,8,"Arkansas","fbs",3,1589
-401856871,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,239,"Baylor","fbs",10,1648,2641,"Texas Tech","fbs",20,1864
+401856755,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,251,"Texas","fbs",45,1954,8,"Arkansas","fbs",3,1589
+401856871,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,239,"Baylor","fbs",10,1649,2641,"Texas Tech","fbs",20,1864
 401858304,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,52,"Florida State","fbs",10,1587,152,"NC State","fbs",28,1405
 401858528,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,130,"Michigan","fbs",18,1636,26,"UCLA","fbs",16,1757
 401858532,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,213,"Penn State","fbs",24,1832,164,"Rutgers","fbs",25,1304
 401858535,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,264,"Washington","fbs",27,1718,84,"Indiana","fbs",24,2061
 401861968,2026,12,"regular","2026-11-21T20:30:00.000Z",TRUE,FALSE,41,"UConn","fbs",29,1541,295,"Old Dominion","fbs",21,1203
-401856752,2026,12,"regular","2026-11-21T20:45:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",28,1729,245,"Texas A&M","fbs",7,1698
+401856752,2026,12,"regular","2026-11-21T20:45:00.000Z",TRUE,FALSE,201,"Oklahoma","fbs",28,1727,245,"Texas A&M","fbs",7,1698
 401864543,2026,12,"regular","2026-11-21T21:00:00.000Z",TRUE,FALSE,2449,"North Dakota State","fbs",31,1626,2459,"Northern Illinois","fbs",25,1055
 401869953,2026,12,"regular","2026-11-21T21:00:00.000Z",TRUE,FALSE,2653,"Troy","fbs",7,1282,290,"Georgia Southern","fbs",45,1526
 401869958,2026,12,"regular","2026-11-21T21:00:00.000Z",TRUE,FALSE,276,"Marshall","fbs",28,1262,2247,"Georgia State","fbs",27,1340
 401871101,2026,12,"regular","2026-11-21T21:00:00.000Z",TRUE,FALSE,2572,"Southern Miss","fbs",35,1146,6,"South Alabama","fbs",40,1354
 401860920,2026,12,"regular","2026-11-21T23:00:00.000Z",TRUE,FALSE,326,"Texas State","fbs",42,1625,265,"Washington State","fbs",14,1577
 401858534,2026,12,"regular","2026-11-21T23:15:00.000Z",TRUE,FALSE,30,"USC","fbs",35,1795,120,"Maryland","fbs",21,1329
-401856865,2026,12,"regular","2026-11-22T00:00:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",28,1455,12,"Arizona","fbs",35,1800
+401856865,2026,12,"regular","2026-11-22T00:00:00.000Z",TRUE,FALSE,2306,"Kansas State","fbs",28,1454,12,"Arizona","fbs",35,1800
 401858302,2026,12,"regular","2026-11-22T00:00:00.000Z",TRUE,FALSE,2390,"Miami","fbs",28,1996,259,"Virginia Tech","fbs",20,1400
 401864544,2026,12,"regular","2026-11-22T00:00:00.000Z",TRUE,FALSE,23,"San José State","fbs",22,1325,2439,"UNLV","fbs",24,1482
 401869938,2026,12,"regular","2026-11-22T00:00:00.000Z",TRUE,FALSE,2348,"Louisiana Tech","fbs",48,1571,2032,"Arkansas State","fbs",3,1298
 401856751,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,142,"Missouri","fbs",28,1737,96,"Kentucky","fbs",14,1572
-401856753,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,2579,"South Carolina","fbs",6,1646,61,"Georgia","fbs",34,2160
-401858306,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,97,"Louisville","fbs",42,1749,221,"Pittsburgh","fbs",10,1611
-401858307,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",24,2090,2567,"SMU","fbs",3,1668
+401856753,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,2579,"South Carolina","fbs",6,1646,61,"Georgia","fbs",34,2154
+401858306,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,97,"Louisville","fbs",42,1750,221,"Pittsburgh","fbs",10,1611
+401858307,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,87,"Notre Dame","fbs",24,2091,2567,"SMU","fbs",3,1669
 401858308,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,25,"California","fbs",28,1163,24,"Stanford","fbs",44,1229
 401860918,2026,12,"regular","2026-11-22T00:30:00.000Z",TRUE,FALSE,278,"Fresno State","fbs",49,1633,36,"Colorado State","fbs",42,970
 401862836,2026,12,"regular","2026-11-22T01:00:00.000Z",TRUE,FALSE,5,"UAB","fbs",17,1429,2636,"UTSA","fbs",19,1525
-401856872,2026,12,"regular","2026-11-22T02:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",17,1620,254,"Utah","fbs",38,1913
+401856872,2026,12,"regular","2026-11-22T02:00:00.000Z",TRUE,FALSE,2628,"TCU","fbs",17,1619,254,"Utah","fbs",38,1913
 401860925,2026,12,"regular","2026-11-22T02:30:00.000Z",TRUE,FALSE,68,"Boise State","fbs",20,1719,21,"San Diego State","fbs",22,1313
-401856870,2026,12,"regular","2026-11-22T03:15:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",27,1500,197,"Oklahoma State","fbs",30,1557
+401856870,2026,12,"regular","2026-11-22T03:15:00.000Z",TRUE,FALSE,9,"Arizona State","fbs",27,1503,197,"Oklahoma State","fbs",30,1557
 401860919,2026,12,"regular","2026-11-22T03:30:00.000Z",TRUE,FALSE,204,"Oregon State","fbs",31,1526,328,"Utah State","fbs",24,1358
 401864541,2026,12,"regular","2026-11-22T03:30:00.000Z",TRUE,FALSE,2440,"Nevada","fbs",16,1385,62,"Hawai'i","fbs",8,1401
-401866470,2026,13,"regular","2026-11-25T00:00:00.000Z",TRUE,FALSE,2199,"Eastern Michigan","fbs",17,1159,2309,"Kent State","fbs",12,969
-401866471,2026,13,"regular","2026-11-25T00:00:00.000Z",TRUE,FALSE,2711,"Western Michigan","fbs",24,1487,193,"Miami (OH)","fbs",28,1319
-401856879,2026,13,"regular","2026-11-27T01:00:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",48,1867,2628,"TCU","fbs",27,1598
-401856762,2026,13,"regular","2026-11-27T17:00:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",41,1860,344,"Mississippi State","fbs",17,1441
+401866470,2026,13,"regular","2026-11-25T00:00:00.000Z",TRUE,FALSE,2199,"Eastern Michigan","fbs",17,1153,2309,"Kent State","fbs",12,969
+401866471,2026,13,"regular","2026-11-25T00:00:00.000Z",TRUE,FALSE,2711,"Western Michigan","fbs",24,1486,193,"Miami (OH)","fbs",28,1319
+401856879,2026,13,"regular","2026-11-27T01:00:00.000Z",TRUE,FALSE,2641,"Texas Tech","fbs",48,1867,2628,"TCU","fbs",27,1597
+401856762,2026,13,"regular","2026-11-27T17:00:00.000Z",TRUE,FALSE,145,"Ole Miss","fbs",41,1858,344,"Mississippi State","fbs",17,1441
 401862840,2026,13,"regular","2026-11-27T17:00:00.000Z",TRUE,FALSE,2636,"UTSA","fbs",28,1523,202,"Tulsa","fbs",22,1539
 401866472,2026,13,"regular","2026-11-27T17:00:00.000Z",TRUE,FALSE,2006,"Akron","fbs",9,880,2084,"Buffalo","fbs",17,1423
 401866473,2026,13,"regular","2026-11-27T17:00:00.000Z",TRUE,FALSE,195,"Ohio","fbs",31,1345,2649,"Toledo","fbs",34,1560
-401858536,2026,13,"regular","2026-11-27T17:08:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",31,1935,158,"Nebraska","fbs",7,1761
+401858536,2026,13,"regular","2026-11-27T17:08:00.000Z",TRUE,FALSE,2294,"Iowa","fbs",31,1936,158,"Nebraska","fbs",7,1761
 401869930,2026,13,"regular","2026-11-27T20:00:00.000Z",TRUE,FALSE,6,"South Alabama","fbs",20,1349,2026,"App State","fbs",13,1251
-401856759,2026,13,"regular","2026-11-27T20:30:00.000Z",TRUE,FALSE,52,"Florida State","fbs",10,1522,57,"Florida","fbs",26,1614
+401856759,2026,13,"regular","2026-11-27T20:30:00.000Z",TRUE,FALSE,52,"Florida State","fbs",10,1522,57,"Florida","fbs",26,1619
 401862838,2026,13,"regular","2026-11-27T20:30:00.000Z",TRUE,FALSE,235,"Memphis","fbs",31,1695,218,"Temple","fbs",35,1220
 401864549,2026,13,"regular","2026-11-27T20:30:00.000Z",TRUE,FALSE,23,"San José State","fbs",31,1331,2449,"North Dakota State","fbs",38,1608
 401864546,2026,13,"regular","2026-11-27T21:30:00.000Z",TRUE,FALSE,167,"New Mexico","fbs",42,1679,2005,"Air Force","fbs",19,1587
-401856756,2026,13,"regular","2026-11-28T00:30:00.000Z",TRUE,FALSE,245,"Texas A&M","fbs",6,1651,251,"Texas","fbs",16,2027
-401858544,2026,13,"regular","2026-11-28T00:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",28,1720,135,"Minnesota","fbs",5,1422
-401856880,2026,13,"regular","2026-11-28T02:00:00.000Z",TRUE,FALSE,254,"Utah","fbs",52,1935,277,"West Virginia","fbs",28,1351
-401856761,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",24,1558,97,"Louisville","fbs",21,1819
+401856756,2026,13,"regular","2026-11-28T00:30:00.000Z",TRUE,FALSE,245,"Texas A&M","fbs",6,1651,251,"Texas","fbs",16,2028
+401858544,2026,13,"regular","2026-11-28T00:30:00.000Z",TRUE,FALSE,275,"Wisconsin","fbs",28,1723,135,"Minnesota","fbs",5,1422
+401856880,2026,13,"regular","2026-11-28T02:00:00.000Z",TRUE,FALSE,254,"Utah","fbs",52,1935,277,"West Virginia","fbs",28,1355
+401856761,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,96,"Kentucky","fbs",24,1558,97,"Louisville","fbs",21,1820
 401858311,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2390,"Miami","fbs",45,1975,103,"Boston College","fbs",11,1371
-401858313,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",35,1496,152,"NC State","fbs",6,1470
-401858314,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",17,1328,87,"Notre Dame","fbs",52,2099
+401858313,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,153,"North Carolina","fbs",35,1498,152,"NC State","fbs",6,1470
+401858314,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,183,"Syracuse","fbs",17,1328,87,"Notre Dame","fbs",52,2100
 401858540,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,194,"Ohio State","fbs",45,1962,130,"Michigan","fbs",0,1638
-401861969,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",10,1386,41,"UConn","fbs",17,1533
-401862842,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2429,"Charlotte","fbs",26,1042,2426,"Navy","fbs",28,1505
-401866474,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2050,"Ball State","fbs",10,1078,2117,"Central Michigan","fbs",17,1282
+401861969,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2751,"Wyoming","fbs",10,1387,41,"UConn","fbs",17,1533
+401862842,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2429,"Charlotte","fbs",26,1042,2426,"Navy","fbs",28,1499
+401866474,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,2050,"Ball State","fbs",10,1078,2117,"Central Michigan","fbs",17,1288
 401869954,2026,13,"regular","2026-11-28T17:00:00.000Z",TRUE,FALSE,290,"Georgia Southern","fbs",41,1605,2348,"Louisiana Tech","fbs",3,1667
 401858537,2026,13,"regular","2026-11-28T17:30:00.000Z",TRUE,FALSE,77,"Northwestern","fbs",31,1726,356,"Illinois","fbs",17,1590
-401856758,2026,13,"regular","2026-11-28T17:45:00.000Z",TRUE,FALSE,8,"Arkansas","fbs",10,1514,99,"LSU","fbs",25,1871
+401856758,2026,13,"regular","2026-11-28T17:45:00.000Z",TRUE,FALSE,8,"Arkansas","fbs",10,1515,99,"LSU","fbs",25,1871
 401862837,2026,13,"regular","2026-11-28T18:00:00.000Z",TRUE,FALSE,151,"East Carolina","fbs",16,1436,2226,"Florida Atlantic","fbs",42,1436
 401870804,2026,13,"regular","2026-11-28T18:00:00.000Z",TRUE,FALSE,98,"Western Kentucky","fbs",31,1242,338,"Kennesaw State","fbs",35,1335
 401871102,2026,13,"regular","2026-11-28T18:00:00.000Z",TRUE,FALSE,2433,"UL Monroe","fbs",17,1039,276,"Marshall","fbs",27,1265
 401871103,2026,13,"regular","2026-11-28T18:00:00.000Z",TRUE,FALSE,295,"Old Dominion","fbs",10,1211,2572,"Southern Miss","fbs",27,1151
-401856875,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,38,"Colorado","fbs",47,1310,2116,"UCF","fbs",28,1506
-401856878,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",38,1495,2306,"Kansas State","fbs",20,1467
-401862841,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,242,"Rice","fbs",17,1131,349,"Army","fbs",35,1489
+401856875,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,38,"Colorado","fbs",47,1310,2116,"UCF","fbs",28,1504
+401856878,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,66,"Iowa State","fbs",38,1496,2306,"Kansas State","fbs",20,1466
+401862841,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,242,"Rice","fbs",17,1130,349,"Army","fbs",35,1489
 401869947,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,256,"James Madison","fbs",66,1692,324,"Coastal Carolina","fbs",10,1267
 401869959,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,2247,"Georgia State","fbs",38,1337,309,"Louisiana","fbs",40,1509
 401871063,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,2623,"Missouri State","fbs",29,1239,2335,"Liberty","fbs",52,1820
 401871082,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,2229,"Florida International","fbs",28,1307,2534,"Sam Houston","fbs",16,1008
-401871083,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",49,1177,166,"New Mexico State","fbs",35,1208
-401856764,2026,13,"regular","2026-11-28T20:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",21,1555,2579,"South Carolina","fbs",17,1628
-401858317,2026,13,"regular","2026-11-28T20:00:00.000Z",TRUE,FALSE,259,"Virginia Tech","fbs",13,1421,258,"Virginia","fbs",37,1561
+401871083,2026,13,"regular","2026-11-28T19:00:00.000Z",TRUE,FALSE,2393,"Middle Tennessee","fbs",49,1176,166,"New Mexico State","fbs",35,1208
+401856764,2026,13,"regular","2026-11-28T20:00:00.000Z",TRUE,FALSE,228,"Clemson","fbs",21,1556,2579,"South Carolina","fbs",17,1627
+401858317,2026,13,"regular","2026-11-28T20:00:00.000Z",TRUE,FALSE,259,"Virginia Tech","fbs",13,1421,258,"Virginia","fbs",37,1558
 401869939,2026,13,"regular","2026-11-28T20:00:00.000Z",TRUE,FALSE,2032,"Arkansas State","fbs",21,1202,2653,"Troy","fbs",7,1203
-401856760,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",63,2178,59,"Georgia Tech","fbs",0,1403
-401856876,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,252,"BYU","fbs",42,1750,2132,"Cincinnati","fbs",10,1439
-401858312,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,154,"Wake Forest","fbs",31,1980,150,"Duke","fbs",7,1763
-401858316,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,24,"Stanford","fbs",35,1260,2567,"SMU","fbs",34,1659
+401856760,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,61,"Georgia","fbs",63,2173,59,"Georgia Tech","fbs",0,1403
+401856876,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,252,"BYU","fbs",42,1749,2132,"Cincinnati","fbs",10,1439
+401858312,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,154,"Wake Forest","fbs",31,1979,150,"Duke","fbs",7,1764
+401858316,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,24,"Stanford","fbs",35,1260,2567,"SMU","fbs",34,1660
 401858539,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,120,"Maryland","fbs",26,1337,213,"Penn State","fbs",27,1801
 401858543,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,26,"UCLA","fbs",10,1755,30,"USC","fbs",45,1787
 401862839,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,58,"South Florida","fbs",34,1535,2655,"Tulane","fbs",24,1291
 401864550,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,2459,"Northern Illinois","fbs",31,1073,2638,"UTEP","fbs",24,938
 401866475,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,189,"Bowling Green","fbs",13,1208,113,"Massachusetts","fbs",16,1091
-401871062,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,48,"Delaware","fbs",14,1410,55,"Jacksonville State","fbs",28,1471
+401871062,2026,13,"regular","2026-11-28T20:30:00.000Z",TRUE,FALSE,48,"Delaware","fbs",14,1409,55,"Jacksonville State","fbs",28,1471
 401862843,2026,13,"regular","2026-11-28T21:00:00.000Z",TRUE,FALSE,249,"North Texas","fbs",23,1598,5,"UAB","fbs",8,1431
-401856763,2026,13,"regular","2026-11-28T21:15:00.000Z",TRUE,FALSE,142,"Missouri","fbs",31,1751,201,"Oklahoma","fbs",34,1776
-401858542,2026,13,"regular","2026-11-28T21:15:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",21,1335,127,"Michigan State","fbs",25,1431
+401856763,2026,13,"regular","2026-11-28T21:15:00.000Z",TRUE,FALSE,142,"Missouri","fbs",31,1751,201,"Oklahoma","fbs",34,1774
+401858542,2026,13,"regular","2026-11-28T21:15:00.000Z",TRUE,FALSE,164,"Rutgers","fbs",21,1335,127,"Michigan State","fbs",25,1432
 401860926,2026,13,"regular","2026-11-28T23:00:00.000Z",TRUE,FALSE,36,"Colorado State","fbs",28,993,68,"Boise State","fbs",49,1691
-401856877,2026,13,"regular","2026-11-28T23:15:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",49,1558,2305,"Kansas","fbs",47,1620
+401856877,2026,13,"regular","2026-11-28T23:15:00.000Z",TRUE,FALSE,197,"Oklahoma State","fbs",49,1558,2305,"Kansas","fbs",47,1619
 401860929,2026,13,"regular","2026-11-28T23:30:00.000Z",TRUE,FALSE,265,"Washington State","fbs",20,1509,21,"San Diego State","fbs",14,1341
 401856765,2026,13,"regular","2026-11-29T00:00:00.000Z",TRUE,FALSE,238,"Vanderbilt","fbs",12,1543,2633,"Tennessee","fbs",26,1926
-401858538,2026,13,"regular","2026-11-29T00:00:00.000Z",TRUE,FALSE,84,"Indiana","fbs",41,2055,2509,"Purdue","fbs",14,1348
-401856757,2026,13,"regular","2026-11-29T00:30:00.000Z",TRUE,FALSE,333,"Alabama","fbs",23,1979,2,"Auburn","fbs",30,1696
+401858538,2026,13,"regular","2026-11-29T00:00:00.000Z",TRUE,FALSE,84,"Indiana","fbs",41,2055,2509,"Purdue","fbs",14,1349
+401856757,2026,13,"regular","2026-11-29T00:30:00.000Z",TRUE,FALSE,333,"Alabama","fbs",23,1979,2,"Auburn","fbs",30,1695
 401858315,2026,13,"regular","2026-11-29T00:30:00.000Z",TRUE,FALSE,25,"California","fbs",41,1132,221,"Pittsburgh","fbs",17,1541
 401858541,2026,13,"regular","2026-11-29T00:30:00.000Z",TRUE,FALSE,2483,"Oregon","fbs",27,1950,264,"Washington","fbs",33,1724
-401856873,2026,13,"regular","2026-11-29T02:00:00.000Z",TRUE,FALSE,12,"Arizona","fbs",42,1788,9,"Arizona State","fbs",21,1499
+401856873,2026,13,"regular","2026-11-29T02:00:00.000Z",TRUE,FALSE,12,"Arizona","fbs",42,1788,9,"Arizona State","fbs",21,1502
 401864548,2026,13,"regular","2026-11-29T02:00:00.000Z",TRUE,FALSE,2439,"UNLV","fbs",34,1476,2440,"Nevada","fbs",14,1398
-401856874,2026,13,"regular","2026-11-29T02:30:00.000Z",TRUE,FALSE,248,"Houston","fbs",30,1565,239,"Baylor","fbs",27,1645
+401856874,2026,13,"regular","2026-11-29T02:30:00.000Z",TRUE,FALSE,248,"Houston","fbs",30,1565,239,"Baylor","fbs",27,1646
 401860928,2026,13,"regular","2026-11-29T02:30:00.000Z",TRUE,FALSE,328,"Utah State","fbs",37,1358,326,"Texas State","fbs",31,1693
 401860927,2026,13,"regular","2026-11-29T03:00:00.000Z",TRUE,FALSE,278,"Fresno State","fbs",10,1610,204,"Oregon State","fbs",38,1526
-401864547,2026,13,"regular","2026-11-29T04:00:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",16,1388,16,"Sacramento State","fbs",13,1036
+401864547,2026,13,"regular","2026-11-29T04:00:00.000Z",TRUE,FALSE,62,"Hawai'i","fbs",16,1388,16,"Sacramento State","fbs",13,1037
 401869535,2026,14,"regular","2026-12-04T23:00:00.000Z",TRUE,FALSE,2335,"Liberty","fbs",17,1819,55,"Jacksonville State","fbs",20,1497
 401869546,2026,14,"regular","2026-12-05T00:00:00.000Z",TRUE,FALSE,290,"Georgia Southern","fbs",41,1723,2348,"Louisiana Tech","fbs",17,1549
-401869533,2026,14,"regular","2026-12-05T01:00:00.000Z",TRUE,TRUE,254,"Utah","fbs",34,1936,2641,"Texas Tech","fbs",33,1890
+401869533,2026,14,"regular","2026-12-05T01:00:00.000Z",TRUE,TRUE,254,"Utah","fbs",34,1937,2641,"Texas Tech","fbs",33,1890
 401869542,2026,14,"regular","2026-12-05T01:00:00.000Z",TRUE,FALSE,68,"Boise State","fbs",28,1676,21,"San Diego State","fbs",17,1342
 401874049,2026,14,"regular","2026-12-05T02:00:00.000Z",TRUE,FALSE,167,"New Mexico","fbs",30,1725,2449,"North Dakota State","fbs",27,1601
-401858318,2026,14,"regular","2026-12-05T17:00:00.000Z",TRUE,TRUE,2390,"Miami","fbs",31,1999,154,"Wake Forest","fbs",34,2016
+401858318,2026,14,"regular","2026-12-05T17:00:00.000Z",TRUE,TRUE,2390,"Miami","fbs",31,1999,154,"Wake Forest","fbs",34,2015
 401869536,2026,14,"regular","2026-12-05T17:00:00.000Z",TRUE,TRUE,2084,"Buffalo","fbs",16,1399,2649,"Toledo","fbs",17,1552
-401869545,2026,14,"regular","2026-12-05T21:00:00.000Z",TRUE,TRUE,61,"Georgia","fbs",34,2266,251,"Texas","fbs",17,2017
+401869545,2026,14,"regular","2026-12-05T21:00:00.000Z",TRUE,TRUE,61,"Georgia","fbs",34,2262,251,"Texas","fbs",17,2018
 401869532,2026,14,"regular","2026-12-06T01:00:00.000Z",TRUE,FALSE,2636,"UTSA","fbs",39,1531,249,"North Texas","fbs",38,1615
 401869534,2026,14,"regular","2026-12-06T01:00:00.000Z",TRUE,TRUE,84,"Indiana","fbs",31,2052,26,"UCLA","fbs",21,1657
-401862844,2026,15,"regular","2026-12-12T20:00:00.000Z",FALSE,TRUE,349,"Army","fbs",,1497,2426,"Navy","fbs",,1485
-401874403,2026,1,"postseason","2026-12-15T22:30:00.000Z",FALSE,TRUE,202,"Tulsa","fbs",,,338,"Kennesaw State","fbs",,
-401874404,2026,1,"postseason","2026-12-16T02:00:00.000Z",FALSE,TRUE,249,"North Texas","fbs",,,2084,"Buffalo","fbs",,
-401932016,2026,1,"postseason","2026-12-17T00:30:00.000Z",FALSE,TRUE,278,"Fresno State","fbs",,,6,"South Alabama","fbs",,
-401874405,2026,1,"postseason","2026-12-18T16:00:00.000Z",FALSE,FALSE,2226,"Florida Atlantic","fbs",,,41,"UConn","fbs",,
-401874406,2026,1,"postseason","2026-12-18T19:30:00.000Z",FALSE,TRUE,333,"Alabama","fbs",,,2132,"Cincinnati","fbs",,
-401874295,2026,1,"postseason","2026-12-19T01:00:00.000Z",FALSE,FALSE,252,"BYU","fbs",,,84,"Indiana","fbs",,
-401874296,2026,1,"postseason","2026-12-19T17:00:00.000Z",FALSE,FALSE,2633,"Tennessee","fbs",,,2294,"Iowa","fbs",,
-401874297,2026,1,"postseason","2026-12-19T20:30:00.000Z",FALSE,FALSE,251,"Texas","fbs",,,68,"Boise State","fbs",,
-401874298,2026,1,"postseason","2026-12-20T00:30:00.000Z",FALSE,FALSE,2390,"Miami","fbs",,,2641,"Texas Tech","fbs",,
-401874407,2026,1,"postseason","2026-12-21T16:00:00.000Z",FALSE,TRUE,2393,"Middle Tennessee","fbs",,,2026,"App State","fbs",,
-401874408,2026,1,"postseason","2026-12-21T19:30:00.000Z",FALSE,TRUE,326,"Texas State","fbs",,,2711,"Western Michigan","fbs",,
-401874409,2026,1,"postseason","2026-12-22T18:30:00.000Z",FALSE,TRUE,193,"Miami (OH)","fbs",,,48,"Delaware","fbs",,
-401874410,2026,1,"postseason","2026-12-22T22:00:00.000Z",FALSE,TRUE,290,"Georgia Southern","fbs",,,2649,"Toledo","fbs",,
-401874411,2026,1,"postseason","2026-12-23T01:30:00.000Z",FALSE,TRUE,264,"Washington","fbs",,,9,"Arizona State","fbs",,
-401874412,2026,1,"postseason","2026-12-23T19:00:00.000Z",FALSE,TRUE,55,"Jacksonville State","fbs",,,309,"Louisiana","fbs",,
-401874413,2026,1,"postseason","2026-12-23T22:30:00.000Z",FALSE,TRUE,2005,"Air Force","fbs",,,2636,"UTSA","fbs",,
-401915245,2026,1,"postseason","2026-12-24T00:30:00.000Z",FALSE,TRUE,204,"Oregon State","fbs",,,24,"Stanford","fbs",,
-401874414,2026,1,"postseason","2026-12-24T02:00:00.000Z",FALSE,TRUE,167,"New Mexico","fbs",,,2335,"Liberty","fbs",,
-401874415,2026,1,"postseason","2026-12-24T19:30:00.000Z",FALSE,TRUE,2655,"Tulane","fbs",,,2751,"Wyoming","fbs",,
-401874416,2026,1,"postseason","2026-12-25T00:00:00.000Z",FALSE,TRUE,2439,"UNLV","fbs",,,21,"San Diego State","fbs",,
-401874417,2026,1,"postseason","2026-12-26T17:00:00.000Z",FALSE,TRUE,77,"Northwestern","fbs",,,258,"Virginia","fbs",,
-401874418,2026,1,"postseason","2026-12-26T19:00:00.000Z",FALSE,TRUE,221,"Pittsburgh","fbs",,,256,"James Madison","fbs",,
-401874419,2026,1,"postseason","2026-12-26T20:30:00.000Z",FALSE,TRUE,153,"North Carolina","fbs",,,356,"Illinois","fbs",,
-401874420,2026,1,"postseason","2026-12-26T22:30:00.000Z",FALSE,TRUE,2117,"Central Michigan","fbs",,,276,"Marshall","fbs",,
-401874422,2026,1,"postseason","2026-12-27T00:30:00.000Z",FALSE,TRUE,2116,"UCF","fbs",,,135,"Minnesota","fbs",,
-401874423,2026,1,"postseason","2026-12-28T19:00:00.000Z",FALSE,TRUE,259,"Virginia Tech","fbs",,,349,"Army","fbs",,
-401915453,2026,1,"postseason","2026-12-28T22:00:00.000Z",FALSE,TRUE,12,"Arizona","fbs",,,150,"Duke","fbs",,
-401874424,2026,1,"postseason","2026-12-29T19:00:00.000Z",FALSE,TRUE,2579,"South Carolina","fbs",,,151,"East Carolina","fbs",,
-401874425,2026,1,"postseason","2026-12-29T22:30:00.000Z",FALSE,TRUE,228,"Clemson","fbs",,,197,"Oklahoma State","fbs",,
-401874426,2026,1,"postseason","2026-12-30T02:00:00.000Z",FALSE,TRUE,2483,"Oregon","fbs",,,248,"Houston","fbs",,
-401874427,2026,1,"postseason","2026-12-30T16:30:00.000Z",FALSE,TRUE,2,"Auburn","fbs",,,97,"Louisville","fbs",,
-401874428,2026,1,"postseason","2026-12-30T20:00:00.000Z",FALSE,TRUE,96,"Kentucky","fbs",,,213,"Penn State","fbs",,
-401874429,2026,1,"postseason","2026-12-31T17:00:00.000Z",FALSE,TRUE,158,"Nebraska","fbs",,,57,"Florida","fbs",,
-401874396,2026,1,"postseason","2026-12-31T19:00:00.000Z",FALSE,TRUE,26,"UCLA","fbs",,,2567,"SMU","fbs",,
-401874430,2026,1,"postseason","2026-12-31T20:45:00.000Z",FALSE,TRUE,145,"Ole Miss","fbs",,,30,"USC","fbs",,
-401874431,2026,1,"postseason","2027-01-01T00:30:00.000Z",FALSE,TRUE,142,"Missouri","fbs",,,239,"Baylor","fbs",,
-401874432,2026,1,"postseason","2027-01-02T17:00:00.000Z",FALSE,TRUE,275,"Wisconsin","fbs",,,201,"Oklahoma","fbs",,
-401874433,2026,1,"postseason","2027-01-02T20:30:00.000Z",FALSE,TRUE,2348,"Louisiana Tech","fbs",,,235,"Memphis","fbs",,
-401923399,2026,1,"postseason","2027-01-02T21:30:00.000Z",FALSE,TRUE,2449,"North Dakota State","fbs",,,195,"Ohio","fbs",,
-401874395,2026,1,"postseason","2027-01-03T00:30:00.000Z",FALSE,TRUE,99,"LSU","fbs",,,66,"Iowa State","fbs",,
+401862844,2026,15,"regular","2026-12-12T20:00:00.000Z",TRUE,TRUE,349,"Army","fbs",27,1497,2426,"Navy","fbs",24,1479
+401874403,2026,1,"postseason","2026-12-15T22:30:00.000Z",FALSE,TRUE,202,"Tulsa","fbs",,1531,338,"Kennesaw State","fbs",,1335
+401874404,2026,1,"postseason","2026-12-16T02:00:00.000Z",FALSE,TRUE,249,"North Texas","fbs",,1612,2084,"Buffalo","fbs",,1402
+401932016,2026,1,"postseason","2026-12-17T00:30:00.000Z",FALSE,TRUE,278,"Fresno State","fbs",,1522,6,"South Alabama","fbs",,1353
+401874405,2026,1,"postseason","2026-12-18T16:00:00.000Z",FALSE,FALSE,2226,"Florida Atlantic","fbs",,1506,41,"UConn","fbs",,1535
+401874406,2026,1,"postseason","2026-12-18T19:30:00.000Z",FALSE,TRUE,333,"Alabama","fbs",,1942,2132,"Cincinnati","fbs",,1389
+401874295,2026,1,"postseason","2026-12-19T01:00:00.000Z",FALSE,FALSE,252,"BYU","fbs",,1799,84,"Indiana","fbs",,2042
+401874296,2026,1,"postseason","2026-12-19T17:00:00.000Z",FALSE,FALSE,2633,"Tennessee","fbs",,1923,2294,"Iowa","fbs",,1977
+401874297,2026,1,"postseason","2026-12-19T20:30:00.000Z",FALSE,FALSE,251,"Texas","fbs",,2002,68,"Boise State","fbs",,1672
+401874298,2026,1,"postseason","2026-12-20T00:30:00.000Z",FALSE,FALSE,2390,"Miami","fbs",,1996,2641,"Texas Tech","fbs",,1890
+401874407,2026,1,"postseason","2026-12-21T16:00:00.000Z",FALSE,TRUE,2393,"Middle Tennessee","fbs",,1207,2026,"App State","fbs",,1247
+401874408,2026,1,"postseason","2026-12-21T19:30:00.000Z",FALSE,TRUE,326,"Texas State","fbs",,1668,2711,"Western Michigan","fbs",,1468
+401874409,2026,1,"postseason","2026-12-22T18:30:00.000Z",FALSE,TRUE,193,"Miami (OH)","fbs",,1337,48,"Delaware","fbs",,1383
+401874410,2026,1,"postseason","2026-12-22T22:00:00.000Z",FALSE,TRUE,290,"Georgia Southern","fbs",,1764,2649,"Toledo","fbs",,1549
+401874411,2026,1,"postseason","2026-12-23T01:30:00.000Z",FALSE,TRUE,264,"Washington","fbs",,1753,9,"Arizona State","fbs",,1481
+401874412,2026,1,"postseason","2026-12-23T19:00:00.000Z",FALSE,TRUE,55,"Jacksonville State","fbs",,1523,309,"Louisiana","fbs",,1503
+401874413,2026,1,"postseason","2026-12-23T22:30:00.000Z",FALSE,TRUE,2005,"Air Force","fbs",,1541,2636,"UTSA","fbs",,1534
+401915245,2026,1,"postseason","2026-12-24T00:30:00.000Z",FALSE,TRUE,204,"Oregon State","fbs",,1614,24,"Stanford","fbs",,1271
+401874414,2026,1,"postseason","2026-12-24T02:00:00.000Z",FALSE,TRUE,167,"New Mexico","fbs",,1724,2335,"Liberty","fbs",,1793
+401874415,2026,1,"postseason","2026-12-24T19:30:00.000Z",FALSE,TRUE,2655,"Tulane","fbs",,1291,2751,"Wyoming","fbs",,1385
+401874416,2026,1,"postseason","2026-12-25T00:00:00.000Z",FALSE,TRUE,2439,"UNLV","fbs",,1515,21,"San Diego State","fbs",,1346
+401874417,2026,1,"postseason","2026-12-26T17:00:00.000Z",FALSE,TRUE,77,"Northwestern","fbs",,1743,258,"Virginia","fbs",,1605
+401874418,2026,1,"postseason","2026-12-26T19:00:00.000Z",FALSE,TRUE,221,"Pittsburgh","fbs",,1429,256,"James Madison","fbs",,1805
+401874419,2026,1,"postseason","2026-12-26T20:30:00.000Z",FALSE,TRUE,153,"North Carolina","fbs",,1571,356,"Illinois","fbs",,1573
+401874420,2026,1,"postseason","2026-12-26T22:30:00.000Z",FALSE,TRUE,2117,"Central Michigan","fbs",,1285,276,"Marshall","fbs",,1267
+401874422,2026,1,"postseason","2026-12-27T00:30:00.000Z",FALSE,TRUE,2116,"UCF","fbs",,1440,135,"Minnesota","fbs",,1397
+401874423,2026,1,"postseason","2026-12-28T19:00:00.000Z",FALSE,TRUE,259,"Virginia Tech","fbs",,1374,349,"Army","fbs",,1500
+401915453,2026,1,"postseason","2026-12-28T22:00:00.000Z",FALSE,TRUE,12,"Arizona","fbs",,1809,150,"Duke","fbs",,1728
+401874424,2026,1,"postseason","2026-12-29T19:00:00.000Z",FALSE,TRUE,2579,"South Carolina","fbs",,1622,151,"East Carolina","fbs",,1366
+401874425,2026,1,"postseason","2026-12-29T22:30:00.000Z",FALSE,TRUE,228,"Clemson","fbs",,1561,197,"Oklahoma State","fbs",,1559
+401874426,2026,1,"postseason","2026-12-30T02:00:00.000Z",FALSE,TRUE,2483,"Oregon","fbs",,1921,248,"Houston","fbs",,1567
+401874427,2026,1,"postseason","2026-12-30T16:30:00.000Z",FALSE,TRUE,2,"Auburn","fbs",,1732,97,"Louisville","fbs",,1815
+401874428,2026,1,"postseason","2026-12-30T20:00:00.000Z",FALSE,TRUE,96,"Kentucky","fbs",,1563,213,"Penn State","fbs",,1782
+401874429,2026,1,"postseason","2026-12-31T17:00:00.000Z",FALSE,TRUE,158,"Nebraska","fbs",,1720,57,"Florida","fbs",,1647
+401874396,2026,1,"postseason","2026-12-31T19:00:00.000Z",FALSE,TRUE,26,"UCLA","fbs",,1667,2567,"SMU","fbs",,1649
+401874430,2026,1,"postseason","2026-12-31T20:45:00.000Z",FALSE,TRUE,145,"Ole Miss","fbs",,1875,30,"USC","fbs",,1885
+401874431,2026,1,"postseason","2027-01-01T00:30:00.000Z",FALSE,TRUE,142,"Missouri","fbs",,1748,239,"Baylor","fbs",,1644
+401874432,2026,1,"postseason","2027-01-02T17:00:00.000Z",FALSE,TRUE,275,"Wisconsin","fbs",,1748,201,"Oklahoma","fbs",,1777
+401874433,2026,1,"postseason","2027-01-02T20:30:00.000Z",FALSE,TRUE,2348,"Louisiana Tech","fbs",,1508,235,"Memphis","fbs",,1653
+401923399,2026,1,"postseason","2027-01-02T21:30:00.000Z",FALSE,TRUE,2449,"North Dakota State","fbs",,1602,195,"Ohio","fbs",,1353
+401874395,2026,1,"postseason","2027-01-03T00:30:00.000Z",FALSE,TRUE,99,"LSU","fbs",,1873,66,"Iowa State","fbs",,1533
