@@ -1,5 +1,5 @@
 {
-  "fit_date": "2026-11-11",
+  "fit_date": "2026-12-15",
   "fit_seasons": [2018, 2019, 2021, 2022, 2023, 2024, 2025],
   "holdout_season": 2026,
   "k": 26.0865,
@@ -50,7 +50,7 @@
     "power": 0.2
   },
   "weights_method": "equal",
-  "weights_note": "Equal weights: 0 games have weekly snapshots from every system, and fitting needs at least 300 across two or more weeks.",
+  "weights_note": "Equal weights: 213 games have weekly snapshots from every system, and fitting needs at least 300 across two or more weeks.",
   "metrics": [
     {
       "model": "elo",
@@ -89,34 +89,34 @@
     {
       "model": "elo",
       "label": "Elo, power-conference corrected",
-      "n": 562,
-      "mae": 12.3326,
-      "win_rate": 0.726,
-      "brier": 0.1814
+      "n": 775,
+      "mae": 12.2014,
+      "win_rate": 0.7277,
+      "brier": 0.1843
     },
     {
       "model": "power",
       "label": "Power",
-      "n": 562,
-      "mae": 12.2237,
-      "win_rate": 0.7028,
-      "brier": 0.1814
+      "n": 775,
+      "mae": 12.2339,
+      "win_rate": 0.7032,
+      "brier": 0.1845
     },
     {
       "model": "house",
       "label": "Elo and Power average",
-      "n": 562,
-      "mae": 12.0863,
-      "win_rate": 0.7295,
-      "brier": 0.1788
+      "n": 775,
+      "mae": 12.027,
+      "win_rate": 0.7277,
+      "brier": 0.182
     },
     {
       "model": "line",
       "label": "Closing line",
-      "n": 562,
-      "mae": 11.5485,
-      "win_rate": 0.7562,
-      "brier": 0.1707
+      "n": 775,
+      "mae": 11.6032,
+      "win_rate": 0.7471,
+      "brier": 0.1746
     }
   ],
   "calibration": [
