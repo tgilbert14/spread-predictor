@@ -1,8 +1,8 @@
-_Generated file: written by scripts/audit.R on 2026-12-18 from cfb.sqlite (1,320 teams, 8,705 games, 28,149 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,308 game_stats). Do not edit by hand; rerun the script._
+_Generated file: written by scripts/audit.R on 2026-12-20 from cfb.sqlite (1,320 teams, 8,709 games, 28,153 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,318 game_stats). Do not edit by hand; rerun the script._
 
 # Data audit
 
-Checked on 2026-12-18. Rows checked: 1,320 teams, 8,705 games, 28,149 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,308 game_stats.
+Checked on 2026-12-20. Rows checked: 1,320 teams, 8,709 games, 28,153 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,318 game_stats.
 
 No check that could corrupt the model found anything.
 6 other check(s) flagged rows worth a look.
@@ -132,7 +132,7 @@ Neutral-site games per season, so a sudden change stands out.
 | 2024 | regular | 28 | 874 |
 | 2025 | postseason | 41 | 46 |
 | 2025 | regular | 23 | 888 |
-| 2026 | postseason | 35 | 40 |
+| 2026 | postseason | 39 | 44 |
 | 2026 | regular | 16 | 902 |
 
 ### lines_null_spread (info)
@@ -304,9 +304,9 @@ Average miss of each provider against the final margin, next to the median-of-pr
 | provider | n_games | mae | consensus_mae | vs_consensus |
 |---|---|---|---|---|
 | Caesars Sportsbook (Colorado) | 33 | 11.7 | 11.67 | 0.03 |
-| DraftKings | 3054 | 11.9 | 11.88 | 0.02 |
+| DraftKings | 3059 | 11.89 | 11.87 | 0.02 |
 | ESPN Bet | 1838 | 12.06 | 12.04 | 0.03 |
-| Bovada | 5543 | 12.14 | 12.13 | 0.01 |
+| Bovada | 5548 | 12.13 | 12.12 | 0.01 |
 | William Hill (New Jersey) | 2049 | 12.15 | 12.15 | 0 |
 | consensus | 4334 | 12.37 | 12.36 | 0 |
 | teamrankings | 4401 | 12.37 | 12.37 | 0 |
