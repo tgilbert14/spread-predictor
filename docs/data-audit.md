@@ -1,8 +1,8 @@
-_Generated file: written by scripts/audit.R on 2026-12-20 from cfb.sqlite (1,320 teams, 8,709 games, 28,153 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,318 game_stats). Do not edit by hand; rerun the script._
+_Generated file: written by scripts/audit.R on 2026-12-21 from cfb.sqlite (1,320 teams, 8,709 games, 28,156 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,318 game_stats). Do not edit by hand; rerun the script._
 
 # Data audit
 
-Checked on 2026-12-20. Rows checked: 1,320 teams, 8,709 games, 28,153 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,318 game_stats.
+Checked on 2026-12-21. Rows checked: 1,320 teams, 8,709 games, 28,156 lines, 7,433 ratings, 1,318 talent, 1,307 returning_production, 17,318 game_stats.
 
 No check that could corrupt the model found anything.
 6 other check(s) flagged rows worth a look.
@@ -138,7 +138,7 @@ Neutral-site games per season, so a sudden change stands out.
 ### lines_null_spread (info)
 
 Line rows with no spread (skipped by the pipeline).
-Showing the first 25 of 56 rows.
+Showing the first 25 of 57 rows.
 
 | game_id | provider | season | home_team | away_team |
 |---|---|---|---|---|
