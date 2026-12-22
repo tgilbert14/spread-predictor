@@ -2604,165 +2604,165 @@
 373227,2027,"regular","2026-12-21T01:30:00.000Z","final",1,151,"Loyola Chicago",189,"Nevada",86,89,1839,1891,1838,1892,6.75
 378268,2027,"regular","2026-12-21T02:30:00.000Z","final",0,327,"UTEP",114,"Howard",80,67,1678,1596,1690,1584,-6.5
 378269,2027,"regular","2026-12-21T03:00:00.000Z","final",0,108,"Hawai'i",308,"UC Irvine",70,72,1730,1742,1723,1750,-1.75
-373235,2027,"regular","2026-12-21T16:00:00.000Z","scheduled",0,161,"Massachusetts",585,"Massachusetts-Boston",0,0,1639,1500,,,
-376072,2027,"regular","2026-12-21T17:00:00.000Z","scheduled",0,320,"UNC Greensboro",646,"Carolina University",0,0,1568,992,,,
-376075,2027,"regular","2026-12-21T17:00:00.000Z","scheduled",0,120,"Incarnate Word",193,"New Orleans",0,0,1424,1355,,,-2
-376099,2027,"regular","2026-12-21T17:00:00.000Z","scheduled",0,354,"Winthrop",577,"Toccoa Falls",0,0,1575,1054,,,
-376083,2027,"regular","2026-12-21T18:00:00.000Z","scheduled",0,168,"Miami",268,"South Carolina Upstate",0,0,2157,1410,,,-40.5
-376087,2027,"regular","2026-12-21T18:00:00.000Z","scheduled",0,181,"Morehead State",590,"Kentucky Christian",0,0,1566,936,,,
-378270,2027,"regular","2026-12-21T18:00:00.000Z","scheduled",0,302,"Troy",560,"William Carey",0,0,1430,1500,,,
-378275,2027,"regular","2026-12-21T18:00:00.000Z","scheduled",0,324,"UT Arlington",742,"Arlington Baptist",0,0,1650,1357,,,
-376084,2027,"regular","2026-12-21T19:00:00.000Z","scheduled",0,21,"Bellarmine",492,"IU Columbus",0,0,1637,1317,,,
-376090,2027,"regular","2026-12-21T19:00:00.000Z","scheduled",0,293,"Texas A&M",203,"North Florida",0,0,1989,1729,,,-32.5
-376093,2027,"regular","2026-12-21T19:00:00.000Z","scheduled",0,213,"Notre Dame",140,"Le Moyne",0,0,1822,1485,,,-27.5
-376100,2027,"regular","2026-12-21T19:00:00.000Z","scheduled",0,154,"Maine",166,"Merrimack",0,0,1428,1535,,,6.5
-378274,2027,"regular","2026-12-21T19:00:00.000Z","scheduled",0,103,"Grambling",9,"App State",0,0,1594,1885,,,4
-378743,2027,"regular","2026-12-21T19:00:00.000Z","scheduled",0,89,"Florida International",521,"Trinity Baptist",0,0,1701,1021,,,
+373235,2027,"regular","2026-12-21T16:00:00.000Z","final",0,161,"Massachusetts",585,"Massachusetts-Boston",105,51,1639,1500,1847,1292,
+376072,2027,"regular","2026-12-21T17:00:00.000Z","final",0,320,"UNC Greensboro",646,"Carolina University",97,61,1568,992,1591,969,
+376075,2027,"regular","2026-12-21T17:00:00.000Z","final",0,120,"Incarnate Word",193,"New Orleans",68,62,1424,1355,1421,1359,-2.5
+376099,2027,"regular","2026-12-21T17:00:00.000Z","final",0,354,"Winthrop",577,"Toccoa Falls",105,58,1575,1054,1638,991,
+376083,2027,"regular","2026-12-21T18:00:00.000Z","final",0,168,"Miami",268,"South Carolina Upstate",97,69,2157,1410,2137,1430,-40.75
+376087,2027,"regular","2026-12-21T18:00:00.000Z","final",0,181,"Morehead State",590,"Kentucky Christian",119,56,1566,936,1664,839,
+378270,2027,"regular","2026-12-21T18:00:00.000Z","final",0,302,"Troy",560,"William Carey",81,67,1430,1500,1481,1449,
+378275,2027,"regular","2026-12-21T18:00:00.000Z","final",0,324,"UT Arlington",742,"Arlington Baptist",91,63,1650,1357,1703,1304,
+376084,2027,"regular","2026-12-21T19:00:00.000Z","final",0,21,"Bellarmine",492,"IU Columbus",100,49,1637,1317,1736,1218,
+376090,2027,"regular","2026-12-21T19:00:00.000Z","final",0,293,"Texas A&M",203,"North Florida",95,73,1989,1729,2008,1710,-31.75
+376093,2027,"regular","2026-12-21T19:00:00.000Z","final",0,213,"Notre Dame",140,"Le Moyne",81,66,1822,1485,1813,1495,-26.5
+376100,2027,"regular","2026-12-21T19:00:00.000Z","final",0,154,"Maine",166,"Merrimack",56,72,1428,1535,1382,1581,6.75
+378274,2027,"regular","2026-12-21T19:00:00.000Z","final",0,103,"Grambling",9,"App State",68,62,1594,1885,1620,1859,4.5
+378743,2027,"regular","2026-12-21T19:00:00.000Z","final",0,89,"Florida International",521,"Trinity Baptist",123,48,1701,1021,1906,817,
 373238,2027,"regular","2026-12-21T20:00:00.000Z","scheduled",0,20,"Baylor",1238,"University of The Ozarks",0,0,1841,1500,,,
-373245,2027,"regular","2026-12-21T20:00:00.000Z","scheduled",0,2,"Air Force",78,"Eastern Kentucky",0,0,1567,1667,,,-5.5
-376085,2027,"regular","2026-12-21T20:00:00.000Z","scheduled",0,130,"Kansas City",247,"SIU Edwardsville",0,0,1690,1888,,,-3.5
-376095,2027,"regular","2026-12-21T20:00:00.000Z","scheduled",0,305,"UAB",319,"UNC Asheville",0,0,1630,1495,,,-12.5
-378276,2027,"regular","2026-12-21T20:00:00.000Z","scheduled",0,176,"Missouri State",315,"UIC",0,0,1531,1861,,,8.75
-376073,2027,"regular","2026-12-21T21:00:00.000Z","scheduled",0,170,"Michigan",69,"Detroit Mercy",0,0,1764,1418,,,-36.25
-376098,2027,"regular","2026-12-21T21:00:00.000Z","scheduled",1,259,"San Francisco",304,"Tulsa",0,0,1821,2049,,,3.75
+373245,2027,"regular","2026-12-21T20:00:00.000Z","final",0,2,"Air Force",78,"Eastern Kentucky",111,95,1567,1667,1610,1624,-6.25
+376085,2027,"regular","2026-12-21T20:00:00.000Z","final",0,130,"Kansas City",247,"SIU Edwardsville",64,60,1690,1888,1702,1877,-3.5
+376095,2027,"regular","2026-12-21T20:00:00.000Z","final",0,305,"UAB",319,"UNC Asheville",65,55,1630,1495,1629,1496,-10.5
+378276,2027,"regular","2026-12-21T20:00:00.000Z","final",0,176,"Missouri State",315,"UIC",49,71,1531,1861,1491,1901,9.5
+376073,2027,"regular","2026-12-21T21:00:00.000Z","final",0,170,"Michigan",69,"Detroit Mercy",106,74,1764,1418,1803,1379,-35.25
+376098,2027,"regular","2026-12-21T21:00:00.000Z","final",1,259,"San Francisco",304,"Tulsa",48,77,1821,2049,1761,2109,3.75
 376101,2027,"regular","2026-12-21T21:00:00.000Z","cancelled",0,74,"East Carolina",584,"Virginia-Lynchburg",0,0,1585,222,,,
-376081,2027,"regular","2026-12-21T22:00:00.000Z","scheduled",0,336,"Vanderbilt",172,"Milwaukee",0,0,2196,1510,,,-32
-378272,2027,"regular","2026-12-21T22:00:00.000Z","scheduled",0,349,"Western Illinois",688,"East-West University",0,0,1599,964,,,
-376102,2027,"regular","2026-12-21T22:30:00.000Z","scheduled",1,25,"Boise State",261,"Santa Clara",0,0,1943,1703,,,-4.25
-373237,2027,"regular","2026-12-21T23:00:00.000Z","scheduled",0,125,"Iowa State",206,"Northern Arizona",0,0,1992,1608,,,-28.5
-376091,2027,"regular","2026-12-21T23:00:00.000Z","scheduled",0,340,"Virginia Tech",334,"VMI",0,0,1858,1850,,,-27.5
-376092,2027,"regular","2026-12-21T23:00:00.000Z","scheduled",0,236,"Purdue",39,"California Baptist",0,0,1793,1409,,,-22
-373246,2027,"regular","2026-12-21T23:30:00.000Z","scheduled",1,96,"George Washington",329,"Utah State",0,0,1886,2257,,,9.25
-376088,2027,"regular","2026-12-21T23:30:00.000Z","scheduled",0,79,"Eastern Michigan",1009,"Grace Christian",0,0,1674,1347,,,
-373234,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,242,"Richmond",138,"Lafayette",0,0,1711,1576,,,-13.5
-373240,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,229,"Pittsburgh",53,"Cleveland State",0,0,1854,1614,,,-25.5
-373241,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",1,72,"Duke",298,"Texas Tech",0,0,2008,2022,,,-3.5
-373243,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,87,"Florida",85,"Florida A&M",0,0,1860,1137,,,-48.5
-373244,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",1,5,"Alabama",124,"Iowa",0,0,1851,1880,,,-1.75
-376076,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,110,"Hofstra",32,"Bucknell",0,0,1553,1672,,,-6.5
-376077,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,228,"Pepperdine",238,"Quinnipiac",0,0,1909,1334,,,-14.5
-376078,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,209,"Northern Iowa",29,"Bradley",0,0,1542,1577,,,-4.5
-376080,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,197,"North Alabama",1073,"West Florida",0,0,1577,1809,,,-4.5
-376082,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,347,"West Virginia",267,"South Carolina State",0,0,2063,1449,,,-36.5
-376094,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,352,"Wichita State",128,"Jacksonville State",0,0,1948,1690,,,-15.25
-376096,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,88,"Florida Gulf Coast",1,"Abilene Christian",0,0,1737,1823,,,-5
-376103,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,178,"Monmouth",60,"Cornell",0,0,1374,1780,,,-0.25
-376104,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,283,"Stetson",288,"Tarleton State",0,0,1635,1610,,,1.5
-376106,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,109,"High Point",152,"Loyola Maryland",0,0,2031,1392,,,-30.5
-376107,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",0,346,"West Georgia",362,"Queens University",0,0,1637,1604,,,6.5
-378750,2027,"regular","2026-12-22T00:00:00.000Z","scheduled",1,114,"Howard",221,"Omaha",0,0,1584,1578,,,
-376086,2027,"regular","2026-12-22T00:30:00.000Z","scheduled",0,76,"East Texas A&M",162,"McNeese",0,0,1390,1833,,,10.5
-376089,2027,"regular","2026-12-22T00:30:00.000Z","scheduled",0,211,"Northwestern State",246,"SE Louisiana",0,0,1731,1481,,,-2.5
-376108,2027,"regular","2026-12-22T00:30:00.000Z","scheduled",0,326,"UT Rio Grande Valley",139,"Lamar",0,0,1671,1792,,,-2.5
-373233,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,200,"North Carolina",299,"The Citadel",0,0,1675,1587,,,-27.25
-373236,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,132,"Kansas State",366,"Lindenwood",0,0,1514,2001,,,-17.5
-373242,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,295,"Texas",232,"Prairie View A&M",0,0,2071,1768,,,-38.5
-376074,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,294,"Texas A&M-Corpus Christi",282,"Stephen F. Austin",0,0,1723,1808,,,1.5
-376097,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,17,"Austin Peay",143,"Lipscomb",0,0,1551,1481,,,-5.5
-376110,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,332,"Utah Valley",716,"Justice College",0,0,1532,1232,,,
-378271,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",1,224,"Oregon State",191,"New Mexico",0,0,1929,1716,,,1.5
-378273,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,270,"South Dakota State",105,"Green Bay",0,0,1937,1625,,,-5.5
-378277,2027,"regular","2026-12-22T01:00:00.000Z","scheduled",0,365,"Southern Indiana",1559,"Wright State - Lake",0,0,1556,1216,,,
-378744,2027,"regular","2026-12-22T01:30:00.000Z","scheduled",0,192,"New Mexico State",1577,"Nelson American Indian",0,0,1746,1459,,,
-373239,2027,"regular","2026-12-22T02:00:00.000Z","scheduled",0,11,"Arizona",208,"Northern Illinois",0,0,2069,1744,,,-26.5
-376079,2027,"regular","2026-12-22T02:00:00.000Z","scheduled",0,119,"Illinois State",22,"Belmont",0,0,1773,1753,,,-7.75
-376105,2027,"regular","2026-12-22T02:00:00.000Z","scheduled",0,179,"Montana",1282,"Great Falls",0,0,1578,1500,,,
-378749,2027,"regular","2026-12-22T02:00:00.000Z","scheduled",0,327,"UTEP",134,"Kent State",0,0,1690,1784,,,-4
-373256,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",0,115,"IU Indianapolis",47,"Charleston Southern",0,0,1758,1757,,,
+376081,2027,"regular","2026-12-21T22:00:00.000Z","final",0,336,"Vanderbilt",172,"Milwaukee",93,62,2196,1510,2191,1515,-32
+378272,2027,"regular","2026-12-21T22:00:00.000Z","final",0,349,"Western Illinois",688,"East-West University",112,71,1599,964,1630,933,
+376102,2027,"regular","2026-12-21T22:30:00.000Z","final",1,25,"Boise State",261,"Santa Clara",75,83,1943,1703,1902,1744,-4.5
+373237,2027,"regular","2026-12-21T23:00:00.000Z","final",0,125,"Iowa State",206,"Northern Arizona",75,52,1992,1608,1999,1601,-27.5
+376091,2027,"regular","2026-12-21T23:00:00.000Z","final",0,340,"Virginia Tech",334,"VMI",77,54,1858,1850,1911,1798,-27
+376092,2027,"regular","2026-12-21T23:00:00.000Z","final",0,236,"Purdue",39,"California Baptist",108,70,1793,1409,1845,1357,-22.75
+373246,2027,"regular","2026-12-21T23:30:00.000Z","final",1,96,"George Washington",329,"Utah State",78,66,1886,2257,1962,2181,9.5
+376088,2027,"regular","2026-12-21T23:30:00.000Z","final",0,79,"Eastern Michigan",1009,"Grace Christian",101,34,1674,1347,1907,1113,
+373234,2027,"regular","2026-12-22T00:00:00.000Z","final",0,242,"Richmond",138,"Lafayette",100,76,1711,1576,1751,1536,-13.25
+373240,2027,"regular","2026-12-22T00:00:00.000Z","final",0,229,"Pittsburgh",53,"Cleveland State",92,49,1854,1614,1939,1529,-25.5
+373241,2027,"regular","2026-12-22T00:00:00.000Z","final",1,72,"Duke",298,"Texas Tech",68,48,2008,2022,2070,1960,-3.5
+373243,2027,"regular","2026-12-22T00:00:00.000Z","final",0,87,"Florida",85,"Florida A&M",109,48,1860,1137,1941,1057,-48
+373244,2027,"regular","2026-12-22T00:00:00.000Z","final",1,5,"Alabama",124,"Iowa",69,76,1851,1880,1839,1892,-2.5
+376076,2027,"regular","2026-12-22T00:00:00.000Z","final",0,110,"Hofstra",32,"Bucknell",68,72,1553,1672,1546,1679,-6.5
+376077,2027,"regular","2026-12-22T00:00:00.000Z","final",0,228,"Pepperdine",238,"Quinnipiac",88,63,1909,1334,1900,1343,-14.5
+376078,2027,"regular","2026-12-22T00:00:00.000Z","final",0,209,"Northern Iowa",29,"Bradley",69,66,1542,1577,1541,1578,-3.5
+376080,2027,"regular","2026-12-22T00:00:00.000Z","final",0,197,"North Alabama",1073,"West Florida",87,77,1577,1809,1613,1773,-3.25
+376082,2027,"regular","2026-12-22T00:00:00.000Z","final",0,347,"West Virginia",267,"South Carolina State",89,64,2063,1449,2050,1462,-34.5
+376094,2027,"regular","2026-12-22T00:00:00.000Z","final",0,352,"Wichita State",128,"Jacksonville State",79,80,1948,1690,1936,1702,-14.75
+376096,2027,"regular","2026-12-22T00:00:00.000Z","final",0,88,"Florida Gulf Coast",1,"Abilene Christian",66,74,1737,1823,1716,1844,-4.5
+376103,2027,"regular","2026-12-22T00:00:00.000Z","final",0,178,"Monmouth",60,"Cornell",70,66,1374,1780,1401,1753,1.25
+376104,2027,"regular","2026-12-22T00:00:00.000Z","final",0,283,"Stetson",288,"Tarleton State",76,83,1635,1610,1607,1638,-1.25
+376106,2027,"regular","2026-12-22T00:00:00.000Z","final",0,109,"High Point",152,"Loyola Maryland",88,66,2031,1392,2007,1416,-29.5
+376107,2027,"regular","2026-12-22T00:00:00.000Z","final",0,346,"West Georgia",362,"Queens University",98,92,1637,1604,1636,1605,6.5
+378750,2027,"regular","2026-12-22T00:00:00.000Z","final",1,114,"Howard",221,"Omaha",68,63,1584,1578,1593,1569,-3.5
+376086,2027,"regular","2026-12-22T00:30:00.000Z","final",0,76,"East Texas A&M",162,"McNeese",69,78,1390,1833,1397,1825,11.25
+376089,2027,"regular","2026-12-22T00:30:00.000Z","final",0,211,"Northwestern State",246,"SE Louisiana",81,55,1731,1481,1764,1449,-3.75
+376108,2027,"regular","2026-12-22T00:30:00.000Z","final",0,326,"UT Rio Grande Valley",139,"Lamar",70,72,1671,1792,1669,1795,-2
+373233,2027,"regular","2026-12-22T01:00:00.000Z","final",0,200,"North Carolina",299,"The Citadel",85,54,1675,1587,1742,1520,-26
+373236,2027,"regular","2026-12-22T01:00:00.000Z","final",0,132,"Kansas State",366,"Lindenwood",89,62,1514,2001,1638,1877,-18.5
+373242,2027,"regular","2026-12-22T01:00:00.000Z","final",0,295,"Texas",232,"Prairie View A&M",117,55,2071,1768,2205,1634,-39.25
+376074,2027,"regular","2026-12-22T01:00:00.000Z","final",0,294,"Texas A&M-Corpus Christi",282,"Stephen F. Austin",81,78,1723,1808,1725,1806,-0.25
+376097,2027,"regular","2026-12-22T01:00:00.000Z","final",0,17,"Austin Peay",143,"Lipscomb",86,78,1551,1481,1551,1481,-4.5
+376110,2027,"regular","2026-12-22T01:00:00.000Z","final",0,332,"Utah Valley",716,"Justice College",101,52,1532,1232,1685,1080,
+378271,2027,"regular","2026-12-22T01:00:00.000Z","final",1,224,"Oregon State",191,"New Mexico",79,83,1929,1716,1908,1737,2
+378273,2027,"regular","2026-12-22T01:00:00.000Z","final",0,270,"South Dakota State",105,"Green Bay",77,76,1937,1625,1926,1636,-5.5
+378277,2027,"regular","2026-12-22T01:00:00.000Z","final",0,365,"Southern Indiana",1559,"Wright State - Lake",107,62,1556,1216,1682,1090,
+378744,2027,"regular","2026-12-22T01:30:00.000Z","final",0,192,"New Mexico State",1577,"Nelson American Indian",121,56,1746,1459,1978,1227,
+373239,2027,"regular","2026-12-22T02:00:00.000Z","final",0,11,"Arizona",208,"Northern Illinois",91,60,2069,1744,2108,1706,-25.5
+376079,2027,"regular","2026-12-22T02:00:00.000Z","final",0,119,"Illinois State",22,"Belmont",75,67,1773,1753,1777,1749,-7.5
+376105,2027,"regular","2026-12-22T02:00:00.000Z","final",0,179,"Montana",1282,"Great Falls",97,52,1578,1500,1754,1324,
+378749,2027,"regular","2026-12-22T02:30:00.000Z","final",0,327,"UTEP",134,"Kent State",61,65,1690,1784,1681,1793,-3.5
+373256,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",0,115,"IU Indianapolis",47,"Charleston Southern",0,0,1758,1757,,,-4
 376111,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",0,272,"Southeast Missouri State",776,"Saint Mary of the Woods College",0,0,1569,1177,,,
-376143,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",1,303,"Tulane",350,"Western Kentucky",0,0,1624,1776,,,
-376147,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",0,353,"William & Mary",54,"Coastal Carolina",0,0,1745,1632,,,
-376118,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,190,"New Hampshire",83,"Fairfield",0,0,1453,1560,,,
-376123,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,135,"Kentucky",250,"Sacred Heart",0,0,1851,1436,,,
-376125,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,312,"UCF",301,"Towson",0,0,1741,1808,,,
-376146,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,185,"NC State",4,"Alabama A&M",0,0,1823,1739,,,
+376143,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",1,303,"Tulane",350,"Western Kentucky",0,0,1624,1776,,,9.5
+376147,2027,"regular","2026-12-22T17:00:00.000Z","scheduled",0,353,"William & Mary",54,"Coastal Carolina",0,0,1745,1632,,,-7.5
+376118,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,190,"New Hampshire",83,"Fairfield",0,0,1453,1560,,,4.5
+376123,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,135,"Kentucky",250,"Sacred Heart",0,0,1851,1436,,,-29.5
+376125,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,312,"UCF",301,"Towson",0,0,1741,1808,,,-10.5
+376146,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,185,"NC State",4,"Alabama A&M",0,0,1823,1739,,,-29.5
 378278,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,328,"UTSA",1007,"Huston-Tillotson",0,0,1480,1500,,,
 378279,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,100,"Georgia State",609,"Coastal Georgia",0,0,1682,1453,,,
 378283,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,254,"Saint Peter's",825,"Kean",0,0,1410,1500,,,
 378284,2027,"regular","2026-12-22T18:00:00.000Z","scheduled",0,219,"Old Dominion",759,"Apprentice School",0,0,1755,1246,,,
 373260,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,28,"Bowling Green",1424,"Cornerstone University",0,0,1606,1259,,,
 376115,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,204,"North Texas",805,"University of The Southwest",0,0,1710,1233,,,
-376148,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,52,"Clemson",55,"Colgate",0,0,1650,1733,,,
-376152,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,63,"Davidson",325,"UT Martin",0,0,1860,1957,,,
-376153,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,241,"Rice",296,"Texas Southern",0,0,1701,1168,,,
-373262,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,56,"Colorado",201,"North Dakota",0,0,1764,1577,,,
-376130,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,149,"Louisiana Tech",126,"Jackson State",0,0,1686,1240,,,
-376154,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,77,"Eastern Illinois",688,"East-West University",0,0,1338,964,,,
+376148,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,52,"Clemson",55,"Colgate",0,0,1650,1733,,,-14.5
+376152,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,63,"Davidson",325,"UT Martin",0,0,1860,1957,,,-9.5
+376153,2027,"regular","2026-12-22T19:00:00.000Z","scheduled",0,241,"Rice",296,"Texas Southern",0,0,1701,1168,,,-14.5
+373262,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,56,"Colorado",201,"North Dakota",0,0,1764,1577,,,-19.75
+376130,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,149,"Louisiana Tech",126,"Jackson State",0,0,1686,1240,,,-13.5
+376154,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,77,"Eastern Illinois",688,"East-West University",0,0,1338,933,,,
 376155,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,180,"Montana State",566,"Northwest University",0,0,1854,1244,,,
-376156,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,129,"James Madison",59,"Coppin State",0,0,1931,1505,,,
+376156,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,129,"James Madison",59,"Coppin State",0,0,1931,1505,,,-18.5
 377905,2027,"regular","2026-12-22T20:00:00.000Z","scheduled",0,37,"Cal State Fullerton",1553,"Grace University",0,0,1670,880,,,
-373247,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,216,"Ohio State",175,"Mississippi Valley State",0,0,1920,1237,,,
-373263,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,342,"Wake Forest",233,"Presbyterian",0,0,1938,1821,,,
-373264,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,286,"Syracuse",24,"Binghamton",0,0,1998,1606,,,
-373269,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,30,"Brown",285,"Stony Brook",0,0,1716,1977,,,
-376112,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,313,"UCLA",309,"UC Riverside",0,0,2141,1599,,,
-376114,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,142,"Liberty",159,"Maryland Eastern Shore",0,0,1971,1186,,,
-376121,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,266,"South Carolina",199,"North Carolina Central",0,0,1750,1509,,,
-376158,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,258,"San Diego",36,"Cal State Bakersfield",0,0,1743,1749,,,
-378281,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",1,220,"Ole Miss",275,"Southern Miss",0,0,2051,1551,,,
-376159,2027,"regular","2026-12-22T22:00:00.000Z","scheduled",0,145,"Long Beach State",230,"Portland",0,0,1482,1512,,,
-373249,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,227,"Pennsylvania",8,"American University",0,0,1709,1620,,,
-373250,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,356,"Wofford",348,"Western Carolina",0,0,1681,1868,,,
-373259,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,240,"Rhode Island",33,"Buffalo",0,0,1717,1819,,,
-373261,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,131,"Kansas",122,"Indiana State",0,0,1995,1704,,,
-373265,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,90,"Florida State",23,"Bethune-Cookman",0,0,1904,1532,,,
-376113,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,71,"Drexel",196,"Norfolk State",0,0,1460,1480,,,
-376116,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,169,"Michigan State",214,"Oakland",0,0,1879,1237,,,
-376122,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,136,"LSU",148,"Louisiana",0,0,2111,1620,,,
-376128,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,48,"Charlotte",198,"North Carolina A&T",0,0,1847,1629,,,
-376140,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,257,"San Diego State",146,"Long Island University",0,0,1859,1330,,,
-376149,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,40,"California",205,"Northeastern",0,0,1879,1437,,,
-376163,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,153,"Loyola Marymount",358,"Wyoming",0,0,1558,1902,,,
-376135,2027,"regular","2026-12-22T23:30:00.000Z","scheduled",0,338,"Villanova",235,"Providence",0,0,1732,1796,,,
-373248,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,121,"Indiana",84,"Fairleigh Dickinson",0,0,2078,1637,,,
-373251,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,49,"Chattanooga",256,"Samford",0,0,1872,1836,,,
-373253,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,75,"East Tennessee State",93,"Furman",0,0,1625,1987,,,
-373257,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,167,"Miami (OH)",357,"Wright State",0,0,1796,2021,,,
-373258,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,12,"Arkansas",45,"Central Michigan",0,0,1869,1396,,,
-373266,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,26,"Boston College",284,"Stonehill",0,0,1830,1751,,,
-376120,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,70,"Drake",273,"Southern Illinois",0,0,1670,1767,,,
-376126,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,51,"Cincinnati",156,"Marist",0,0,1909,1494,,,
-376129,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,239,"Radford",81,"Elon",0,0,1778,1680,,,
-376137,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,101,"Georgia Tech",147,"Longwood",0,0,1542,1618,,,
-376139,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,95,"George Mason",31,"Bryant",0,0,1884,1548,,,
-376144,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,46,"Charleston",271,"South Florida",0,0,1844,1765,,,
-376151,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",1,226,"Penn State",251,"Saint Joseph's",0,0,1720,1793,,,
-376160,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,234,"Princeton",289,"Temple",0,0,1707,1914,,,
-376161,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,333,"VCU",182,"Morgan State",0,0,1880,1216,,,
+373247,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,216,"Ohio State",175,"Mississippi Valley State",0,0,1920,1237,,,-34.5
+373263,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,342,"Wake Forest",233,"Presbyterian",0,0,1938,1821,,,-18.5
+373264,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,286,"Syracuse",24,"Binghamton",0,0,1998,1606,,,-29.5
+373269,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,30,"Brown",285,"Stony Brook",0,0,1716,1977,,,5.5
+376112,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,313,"UCLA",309,"UC Riverside",0,0,2141,1599,,,-28.75
+376114,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,142,"Liberty",159,"Maryland Eastern Shore",0,0,1971,1186,,,-25.5
+376121,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,266,"South Carolina",199,"North Carolina Central",0,0,1750,1509,,,-27.5
+376158,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",0,258,"San Diego",36,"Cal State Bakersfield",0,0,1743,1749,,,-9.5
+378281,2027,"regular","2026-12-22T21:00:00.000Z","scheduled",1,220,"Ole Miss",275,"Southern Miss",0,0,2051,1551,,,-27.5
+376159,2027,"regular","2026-12-22T22:00:00.000Z","scheduled",0,145,"Long Beach State",230,"Portland",0,0,1482,1512,,,-1.5
+373249,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,227,"Pennsylvania",8,"American University",0,0,1709,1620,,,-4.5
+373250,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,356,"Wofford",348,"Western Carolina",0,0,1681,1868,,,-1.25
+373259,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,240,"Rhode Island",33,"Buffalo",0,0,1717,1819,,,-6.5
+373261,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,131,"Kansas",122,"Indiana State",0,0,1995,1704,,,-31.5
+373265,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,90,"Florida State",23,"Bethune-Cookman",0,0,1904,1532,,,-21.5
+376113,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,71,"Drexel",196,"Norfolk State",0,0,1460,1480,,,-8.5
+376116,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,169,"Michigan State",214,"Oakland",0,0,1879,1237,,,-26.25
+376122,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,136,"LSU",148,"Louisiana",0,0,2111,1620,,,-27.5
+376128,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,48,"Charlotte",198,"North Carolina A&T",0,0,1847,1629,,,-14.75
+376140,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,257,"San Diego State",146,"Long Island University",0,0,1859,1330,,,-28.5
+376149,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,40,"California",205,"Northeastern",0,0,1879,1437,,,-16.75
+376163,2027,"regular","2026-12-22T23:00:00.000Z","scheduled",0,153,"Loyola Marymount",358,"Wyoming",0,0,1558,1902,,,7.25
+376135,2027,"regular","2026-12-22T23:30:00.000Z","scheduled",0,338,"Villanova",235,"Providence",0,0,1732,1796,,,-1.5
+373248,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,121,"Indiana",84,"Fairleigh Dickinson",0,0,2078,1637,,,-35.5
+373251,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,49,"Chattanooga",256,"Samford",0,0,1872,1836,,,-3.5
+373253,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,75,"East Tennessee State",93,"Furman",0,0,1625,1987,,,-1.25
+373257,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,167,"Miami (OH)",357,"Wright State",0,0,1796,2021,,,-4.25
+373258,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,12,"Arkansas",45,"Central Michigan",0,0,1869,1396,,,-28.75
+373266,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,26,"Boston College",284,"Stonehill",0,0,1830,1751,,,-23.5
+376120,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,70,"Drake",273,"Southern Illinois",0,0,1670,1767,,,-4.25
+376126,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,51,"Cincinnati",156,"Marist",0,0,1909,1494,,,-30
+376129,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,239,"Radford",81,"Elon",0,0,1778,1680,,,1.5
+376137,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,101,"Georgia Tech",147,"Longwood",0,0,1542,1618,,,-10.5
+376139,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,95,"George Mason",31,"Bryant",0,0,1884,1548,,,-18.5
+376144,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,46,"Charleston",271,"South Florida",0,0,1844,1765,,,2.5
+376151,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",1,226,"Penn State",251,"Saint Joseph's",0,0,1720,1793,,,1.25
+376160,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,234,"Princeton",289,"Temple",0,0,1707,1914,,,1.25
+376161,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,333,"VCU",182,"Morgan State",0,0,1880,1216,,,-34.5
 377903,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,133,"Kennesaw State",1026,"Paine",0,0,1782,1288,,,
-378282,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,92,"Fresno State",311,"UC Santa Barbara",0,0,1528,1917,,,
-373252,2027,"regular","2026-12-23T00:30:00.000Z","scheduled",0,291,"Tennessee Tech",164,"Mercer",0,0,2221,1659,,,
-373255,2027,"regular","2026-12-23T00:30:00.000Z","scheduled",0,260,"San José State",310,"UC San Diego",0,0,1638,1511,,,
-373267,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,65,"DePaul",42,"Canisius",0,0,1921,1170,,,
-373270,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,104,"Grand Canyon",317,"UMBC",0,0,1805,1463,,,
-376131,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,355,"Wisconsin",237,"Purdue Fort Wayne",0,0,1760,1687,,,
-376132,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,281,"Stanford",280,"St. Thomas-Minnesota",0,0,1703,1919,,,
-376141,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,177,"Missouri",50,"Chicago State",0,0,1733,1359,,,
-376142,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,287,"TCU",112,"Houston Christian",0,0,1967,1736,,,
-376145,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,163,"Memphis",144,"Little Rock",0,0,1688,1585,,,
+378282,2027,"regular","2026-12-23T00:00:00.000Z","scheduled",0,92,"Fresno State",311,"UC Santa Barbara",0,0,1528,1917,,,5.25
+373252,2027,"regular","2026-12-23T00:30:00.000Z","scheduled",0,291,"Tennessee Tech",164,"Mercer",0,0,2221,1659,,,-14.5
+373255,2027,"regular","2026-12-23T00:30:00.000Z","scheduled",0,260,"San José State",310,"UC San Diego",0,0,1638,1511,,,-7.5
+373267,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,65,"DePaul",42,"Canisius",0,0,1921,1170,,,-36.25
+373270,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,104,"Grand Canyon",317,"UMBC",0,0,1805,1463,,,-29.5
+376131,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,355,"Wisconsin",237,"Purdue Fort Wayne",0,0,1760,1687,,,-25.5
+376132,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,281,"Stanford",280,"St. Thomas-Minnesota",0,0,1703,1919,,,-10.5
+376141,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,177,"Missouri",50,"Chicago State",0,0,1733,1359,,,-30.5
+376142,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,287,"TCU",112,"Houston Christian",0,0,1967,1736,,,-24.5
+376145,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,163,"Memphis",144,"Little Rock",0,0,1688,1585,,,-16.5
 378285,2027,"regular","2026-12-23T01:00:00.000Z","scheduled",0,222,"Oral Roberts",1006,"Central Baptist College",0,0,1756,1244,,,
-373268,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,248,"SMU",217,"Oklahoma",0,0,1939,1786,,,
-376133,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,16,"Auburn",141,"Lehigh",0,0,1969,1799,,,
-376136,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,359,"Xavier",61,"Creighton",0,0,1815,1795,,,
+373268,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,248,"SMU",217,"Oklahoma",0,0,1939,1786,,,-3.25
+376133,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,16,"Auburn",141,"Lehigh",0,0,1969,1799,,,-31.5
+376136,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,359,"Xavier",61,"Creighton",0,0,1815,1795,,,-4.5
 378280,2027,"regular","2026-12-23T01:30:00.000Z","scheduled",0,13,"Arkansas State",660,"Crowley's Ridge",0,0,1798,1500,,,
-376119,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,335,"Valparaiso",82,"Evansville",0,0,1846,1698,,,
-376124,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,331,"Utah",276,"Southern Utah",0,0,1497,1475,,,
-376127,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,18,"BYU",137,"La Salle",0,0,2020,1669,,,
-376150,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,253,"Saint Mary's",107,"Harvard",0,0,1830,1471,,,
-373254,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,262,"Seattle U",307,"UC Davis",0,0,1979,1618,,,
-376134,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",1,80,"Eastern Washington",344,"Washington State",0,0,1642,1594,,,
-376138,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,322,"UNLV",35,"Cal Poly",0,0,1657,1456,,,
-376162,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,38,"Cal State Northridge",202,"North Dakota State",0,0,1814,1564,,,
-376164,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,249,"Sacramento State",225,"Pacific",0,0,1536,1788,,,
-377904,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,323,"USC",351,"Western Michigan",0,0,2081,1925,,,
-376117,2027,"regular","2026-12-23T04:59:00.000Z","scheduled",0,108,"Hawai'i",6,"Alabama State",0,0,1723,1193,,,
+376119,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,335,"Valparaiso",82,"Evansville",0,0,1846,1698,,,-10.5
+376124,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,331,"Utah",276,"Southern Utah",0,0,1497,1475,,,-15.25
+376127,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,18,"BYU",137,"La Salle",0,0,2020,1669,,,-28
+376150,2027,"regular","2026-12-23T02:00:00.000Z","scheduled",0,253,"Saint Mary's",107,"Harvard",0,0,1830,1471,,,-17.5
+373254,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,262,"Seattle U",307,"UC Davis",0,0,1979,1618,,,-15.75
+376134,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",1,80,"Eastern Washington",344,"Washington State",0,0,1642,1594,,,4.75
+376138,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,322,"UNLV",35,"Cal Poly",0,0,1657,1456,,,-11.5
+376162,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,38,"Cal State Northridge",202,"North Dakota State",0,0,1814,1564,,,-6.5
+376164,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,249,"Sacramento State",225,"Pacific",0,0,1536,1788,,,2
+377904,2027,"regular","2026-12-23T03:00:00.000Z","scheduled",0,323,"USC",351,"Western Michigan",0,0,2081,1925,,,-21.5
+376117,2027,"regular","2026-12-23T04:59:00.000Z","scheduled",0,108,"Hawai'i",6,"Alabama State",0,0,1723,1193,,,-23.5
 376166,2027,"regular","2026-12-23T18:00:00.000Z","scheduled",0,341,"Wagner",186,"NJIT",0,0,1533,1254,,,
 378287,2027,"regular","2026-12-23T19:00:00.000Z","scheduled",0,244,"Robert Morris",215,"Ohio",0,0,1321,1865,,,
 376168,2027,"regular","2026-12-23T20:00:00.000Z","scheduled",0,314,"UConn",97,"Georgetown",0,0,1949,1738,,,
-378286,2027,"regular","2026-12-23T20:30:00.000Z","scheduled",1,25,"Boise State",191,"New Mexico",0,0,1943,1716,,,
+378286,2027,"regular","2026-12-23T20:30:00.000Z","scheduled",1,25,"Boise State",191,"New Mexico",0,0,1902,1737,,,
 376170,2027,"regular","2026-12-23T23:00:00.000Z","scheduled",0,34,"Butler",157,"Marquette",0,0,1765,2110,,,
-376171,2027,"regular","2026-12-23T23:00:00.000Z","scheduled",1,224,"Oregon State",261,"Santa Clara",0,0,1929,1703,,,
-373271,2027,"regular","2026-12-24T00:00:00.000Z","scheduled",0,64,"Dayton",246,"SE Louisiana",0,0,1695,1481,,,
+376171,2027,"regular","2026-12-23T23:00:00.000Z","scheduled",1,224,"Oregon State",261,"Santa Clara",0,0,1908,1744,,,
+373271,2027,"regular","2026-12-24T00:00:00.000Z","scheduled",0,64,"Dayton",246,"SE Louisiana",0,0,1695,1449,,,
 376167,2027,"regular","2026-12-24T00:00:00.000Z","scheduled",0,158,"Marshall",856,"WVU Tech",0,0,1694,1347,,,
 376165,2027,"regular","2026-12-24T01:00:00.000Z","scheduled",0,10,"Arizona State",117,"Idaho",0,0,1860,1811,,,
 376169,2027,"regular","2026-12-24T01:00:00.000Z","scheduled",0,263,"Seton Hall",279,"St. John's",0,0,1861,2004,,,
@@ -2770,3 +2770,24 @@
 373272,2027,"regular","2026-12-27T20:00:00.000Z","scheduled",0,252,"Saint Louis",915,"Missouri Baptist",0,0,1801,1202,,,
 378288,2027,"regular","2026-12-27T20:30:00.000Z","scheduled",0,255,"Sam Houston",732,"Our Lady Of The Lake",0,0,1730,1348,,,
 376173,2027,"regular","2026-12-27T21:00:00.000Z","scheduled",0,95,"George Mason",1011,"McDaniel",0,0,1884,1360,,,
+376218,2027,"regular","2026-12-28T17:00:00.000Z","scheduled",0,84,"Fairleigh Dickinson",809,"Manhattanville",0,0,1637,1500,,,
+378293,2027,"regular","2026-12-28T17:00:00.000Z","scheduled",0,71,"Drexel",1409,"Philadelphia Biblical University",0,0,1460,1500,,,
+376174,2027,"regular","2026-12-28T18:00:00.000Z","scheduled",0,86,"Florida Atlantic",1046,"St. Thomas (FL)",0,,1608,1500,,,
+373276,2027,"regular","2026-12-28T19:00:00.000Z","scheduled",0,277,"St. Bonaventure",891,"Roberts Wesleyan",0,0,1754,1272,,,
+376175,2027,"regular","2026-12-28T19:00:00.000Z","scheduled",0,268,"South Carolina Upstate",584,"Virginia-Lynchburg",0,0,1430,222,,,
+376177,2027,"regular","2026-12-28T19:00:00.000Z","scheduled",0,88,"Florida Gulf Coast",714,"Florida Tech",0,0,1716,1500,,,
+376181,2027,"regular","2026-12-28T19:00:00.000Z","scheduled",0,127,"Jacksonville",797,"Fort Lauderdale",0,0,1635,1288,,,
+378291,2027,"regular","2026-12-28T19:00:00.000Z","scheduled",0,199,"North Carolina Central",657,"Truett-McConnell",0,0,1509,1500,,,
+376183,2027,"regular","2026-12-28T20:00:00.000Z","scheduled",0,354,"Winthrop",507,"Morris College",0,0,1638,1338,,,
+378290,2027,"regular","2026-12-28T20:00:00.000Z","scheduled",0,103,"Grambling",520,"College Of Biblical Studies",0,0,1620,1067,,,
+378294,2027,"regular","2026-12-28T20:00:00.000Z","scheduled",0,274,"Southern",561,"Southern-New Orleans",0,0,1419,1378,,,
+373275,2027,"regular","2026-12-28T22:00:00.000Z","scheduled",0,219,"Old Dominion",47,"Charleston Southern",0,0,1755,1757,,,
+376184,2027,"regular","2026-12-28T22:00:00.000Z","scheduled",0,147,"Longwood",529,"Lynchburg",0,0,1618,1500,,,
+376185,2027,"regular","2026-12-28T22:00:00.000Z","scheduled",0,230,"Portland",605,"Evergreen State",0,0,1512,1328,,,
+378295,2027,"regular","2026-12-28T22:00:00.000Z","scheduled",0,321,"UNC Wilmington",765,"Columbia College (SC)",0,0,1956,1321,,,
+378292,2027,"regular","2026-12-28T23:00:00.000Z","scheduled",0,301,"Towson",1474,"Johns Hopkins University",0,0,1808,1500,,,
+373274,2027,"regular","2026-12-29T00:00:00.000Z","scheduled",0,135,"Kentucky",94,"Gardner-Webb",0,0,1851,1453,,,
+376180,2027,"regular","2026-12-29T00:00:00.000Z","scheduled",0,220,"Ole Miss",126,"Jackson State",0,0,2051,1240,,,
+376187,2027,"regular","2026-12-29T00:00:00.000Z","scheduled",0,109,"High Point",535,"Pfeiffer",0,0,2007,1256,,,
+378297,2027,"regular","2026-12-29T00:00:00.000Z","scheduled",0,129,"James Madison",510,"Notre Dame (Md)",0,0,1931,1176,,,
+378298,2027,"regular","2026-12-29T00:00:00.000Z","scheduled",0,233,"Presbyterian",517,"Columbia International",0,0,1821,1327,,,
