@@ -915,10 +915,10 @@
 401874409,2026,1,"postseason","2026-12-22T18:30:00.000Z",TRUE,TRUE,193,"Miami (OH)","fbs",28,1337,48,"Delaware","fbs",9,1383
 401874410,2026,1,"postseason","2026-12-22T22:00:00.000Z",TRUE,TRUE,290,"Georgia Southern","fbs",21,1764,2649,"Toledo","fbs",13,1549
 401874411,2026,1,"postseason","2026-12-23T01:30:00.000Z",TRUE,TRUE,264,"Washington","fbs",41,1753,9,"Arizona State","fbs",23,1481
-401874412,2026,1,"postseason","2026-12-23T19:00:00.000Z",FALSE,TRUE,55,"Jacksonville State","fbs",,1523,309,"Louisiana","fbs",,1503
-401874413,2026,1,"postseason","2026-12-23T22:30:00.000Z",FALSE,TRUE,2005,"Air Force","fbs",,1541,2636,"UTSA","fbs",,1534
-401915245,2026,1,"postseason","2026-12-24T00:30:00.000Z",FALSE,TRUE,204,"Oregon State","fbs",,1614,24,"Stanford","fbs",,1271
-401874414,2026,1,"postseason","2026-12-24T02:00:00.000Z",FALSE,TRUE,167,"New Mexico","fbs",,1724,2335,"Liberty","fbs",,1793
+401874412,2026,1,"postseason","2026-12-23T19:00:00.000Z",TRUE,TRUE,55,"Jacksonville State","fbs",25,1523,309,"Louisiana","fbs",31,1503
+401874413,2026,1,"postseason","2026-12-23T22:30:00.000Z",TRUE,TRUE,2005,"Air Force","fbs",31,1541,2636,"UTSA","fbs",7,1534
+401915245,2026,1,"postseason","2026-12-24T00:30:00.000Z",TRUE,TRUE,204,"Oregon State","fbs",35,1614,24,"Stanford","fbs",50,1271
+401874414,2026,1,"postseason","2026-12-24T02:00:00.000Z",TRUE,TRUE,167,"New Mexico","fbs",34,1724,2335,"Liberty","fbs",20,1793
 401874415,2026,1,"postseason","2026-12-24T19:30:00.000Z",FALSE,TRUE,2655,"Tulane","fbs",,1291,2751,"Wyoming","fbs",,1385
 401874416,2026,1,"postseason","2026-12-25T00:00:00.000Z",FALSE,TRUE,2439,"UNLV","fbs",,1515,21,"San Diego State","fbs",,1346
 401874417,2026,1,"postseason","2026-12-26T17:00:00.000Z",FALSE,TRUE,77,"Northwestern","fbs",,1743,258,"Virginia","fbs",,1605
